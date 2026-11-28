@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:16:00Z",
+ "updated": "2026-11-28T21:08:00Z",
  "events": [
   {
    "s": "indy",
@@ -9094,7 +9094,144 @@
    "s": "f1",
    "start": "2026-11-28T18:00:00Z",
    "title": "Clasificación",
-   "sub": "GP Qatar"
+   "sub": "GP Qatar",
+   "res": {
+    "head": "Pole: George Russell",
+    "rows": [
+     [
+      "1",
+      "G. Russell",
+      "Mercedes",
+      "1:21.695"
+     ],
+     [
+      "2",
+      "K. Antonelli",
+      "Mercedes",
+      "1:21.823"
+     ],
+     [
+      "3",
+      "L. Norris",
+      "McLaren",
+      "1:22.175"
+     ],
+     [
+      "4",
+      "O. Piastri",
+      "McLaren",
+      "1:22.245"
+     ],
+     [
+      "5",
+      "I. Hadjar",
+      "Red Bull Racing",
+      "1:22.291"
+     ],
+     [
+      "6",
+      "M. Verstappen",
+      "Red Bull Racing",
+      "1:22.332"
+     ],
+     [
+      "7",
+      "C. Leclerc",
+      "Ferrari",
+      "1:22.955"
+     ],
+     [
+      "8",
+      "A. Lindblad",
+      "Racing Bulls",
+      "1:23.032"
+     ],
+     [
+      "9",
+      "L. Hamilton",
+      "Ferrari",
+      "1:23.108"
+     ],
+     [
+      "10",
+      "L. Lawson",
+      "Racing Bulls",
+      "1:23.134"
+     ],
+     [
+      "11",
+      "O. Bearman",
+      "Haas F1 Team",
+      "1:23.367"
+     ],
+     [
+      "12",
+      "P. Gasly",
+      "Alpine",
+      "1:23.568"
+     ],
+     [
+      "13",
+      "G. Bortoleto",
+      "Audi",
+      "1:23.654"
+     ],
+     [
+      "14",
+      "F. Colapinto",
+      "Alpine",
+      "1:23.659"
+     ],
+     [
+      "15",
+      "R. Camara",
+      "Haas F1 Team",
+      "1:23.863"
+     ],
+     [
+      "16",
+      "N. Hulkenberg",
+      "Audi",
+      "1:23.899"
+     ],
+     [
+      "17",
+      "C. Sainz",
+      "Williams",
+      "1:24.370"
+     ],
+     [
+      "18",
+      "A. Albon",
+      "Williams",
+      "1:24.552"
+     ],
+     [
+      "19",
+      "F. Alonso",
+      "Aston Martin",
+      "1:24.710"
+     ],
+     [
+      "20",
+      "L. Stroll",
+      "Aston Martin",
+      "1:25.250"
+     ],
+     [
+      "21",
+      "V. Bottas",
+      "Cadillac",
+      "1:25.363"
+     ],
+     [
+      "22",
+      "S. Perez",
+      "Cadillac",
+      "1:25.799"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
