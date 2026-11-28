@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:27:00Z",
+ "updated": "2026-11-28T18:17:00Z",
  "events": [
   {
    "s": "indy",
@@ -9422,13 +9422,6 @@
    ]
   },
   {
-   "s": "padel",
-   "date": "2026-11-29",
-   "tbc": true,
-   "title": "Final",
-   "sub": "Mexico Major (fecha estimada)"
-  },
-  {
    "s": "nfl",
    "start": "2026-11-30T01:20:00Z",
    "title": "Cleveland Browns – Las Vegas Raiders",
@@ -9457,6 +9450,13 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
    ]
+  },
+  {
+   "s": "padel",
+   "date": "2026-11-30",
+   "tbc": true,
+   "title": "Final",
+   "sub": "Mexico Major (fecha estimada)"
   },
   {
    "s": "nhl",
