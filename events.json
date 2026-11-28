@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:17:00Z",
+ "updated": "2026-11-28T20:16:00Z",
  "events": [
   {
    "s": "indy",
@@ -9085,7 +9085,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-   ]
+   ],
+   "res": {
+    "head": "Elche 2 – 3 Atlético Madrid"
+   }
   },
   {
    "s": "f1",
@@ -9420,6 +9423,32 @@
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
    ]
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-29T22:00:00Z",
+   "title": "Coello / Tapia – Bergamini / Bautista",
+   "sub": "Semifinal masculino, Mexico Major"
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-29T22:00:00Z",
+   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
+   "sub": "Semifinal femenino, Mexico Major",
+   "nb": true
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-29T23:30:00Z",
+   "title": "Libaak / Alfonso – Esbri / Jofre",
+   "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-30T01:00:00Z",
+   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
+   "sub": "Semifinal femenino, Mexico Major",
+   "nb": true
   },
   {
    "s": "nfl",
