@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:08:00Z",
+ "updated": "2026-11-28T21:55:00Z",
  "events": [
   {
    "s": "indy",
@@ -9241,7 +9241,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Madrid 1 – 2 Alavés"
+   }
   },
   {
    "s": "nhl",
