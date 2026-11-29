@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:55:00Z",
+ "updated": "2026-11-29T14:16:00Z",
  "events": [
   {
    "s": "f1",
@@ -9128,7 +9128,138 @@
    "s": "motogp",
    "start": "2026-11-29T13:00:00Z",
    "title": "Carrera",
-   "sub": "GP Valencia, Cheste (horario previsto)"
+   "sub": "GP Valencia, Cheste (horario previsto)",
+   "res": {
+    "head": "Ganador: Raul Fernandez",
+    "rows": [
+     [
+      "1",
+      "R. Fernandez",
+      "SuperFile Trackhouse MotoGP Team",
+      "40:46.900"
+     ],
+     [
+      "2",
+      "M. Marquez",
+      "Ducati Lenovo Team",
+      "+2.200"
+     ],
+     [
+      "3",
+      "P. Acosta",
+      "Red Bull KTM Factory Racing",
+      "+2.418"
+     ],
+     [
+      "4",
+      "M. Bezzecchi",
+      "Aprilia Racing",
+      "+3.660"
+     ],
+     [
+      "5",
+      "J. Martin",
+      "Aprilia Racing",
+      "+7.555"
+     ],
+     [
+      "6",
+      "A. Ogura",
+      "SuperFile Trackhouse MotoGP Team",
+      "+10.309"
+     ],
+     [
+      "7",
+      "F. Aldeguer",
+      "BK8 Gresini Racing MotoGP",
+      "+11.687"
+     ],
+     [
+      "8",
+      "E. Bastianini",
+      "Red Bull KTM Tech3",
+      "+16.274"
+     ],
+     [
+      "9",
+      "F. Di Giannantonio",
+      "Pertamina Enduro VR46 Racing Team",
+      "+18.593"
+     ],
+     [
+      "10",
+      "J. Mir",
+      "Honda HRC Castrol",
+      "+20.308"
+     ],
+     [
+      "11",
+      "P. Espargaro",
+      "Red Bull KTM Tech3",
+      "+23.544"
+     ],
+     [
+      "12",
+      "D. Moreira",
+      "Pro Honda LCR",
+      "+24.271"
+     ],
+     [
+      "13",
+      "J. Zarco",
+      "Castrol Honda LCR",
+      "+24.687"
+     ],
+     [
+      "14",
+      "F. Quartararo",
+      "Monster Energy Yamaha MotoGP Team",
+      "+24.776"
+     ],
+     [
+      "15",
+      "L. Marini",
+      "Honda HRC Castrol",
+      "+28.310"
+     ],
+     [
+      "16",
+      "F. Morbidelli",
+      "Pertamina Enduro VR46 Racing Team",
+      "+33.048"
+     ],
+     [
+      "17",
+      "B. Binder",
+      "Red Bull KTM Factory Racing",
+      "+36.166"
+     ],
+     [
+      "18",
+      "A. Rins",
+      "Monster Energy Yamaha MotoGP Team",
+      "+42.980"
+     ],
+     [
+      "19",
+      "A. Fernandez",
+      "Prima Pramac Yamaha MotoGP",
+      "+43.320"
+     ],
+     [
+      "20",
+      "J. Miller",
+      "Prima Pramac Yamaha MotoGP",
+      "+58.364"
+     ],
+     [
+      "–",
+      "I. Lecuona",
+      "Ducati Lenovo Team",
+      "08:30.404"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
