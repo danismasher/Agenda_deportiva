@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:51:00Z",
+ "updated": "2026-11-29T05:55:00Z",
  "events": [
   {
    "s": "f1",
@@ -9109,7 +9109,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Kraken 2 – 3 Edmonton Oilers (prórroga)"
+   }
   },
   {
    "s": "laliga",
