@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:41:00Z",
+ "updated": "2026-11-29T02:41:00Z",
  "events": [
   {
    "s": "f1",
@@ -8972,7 +8972,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Red Wings 2 – 3 Nashville Predators"
+   }
   },
   {
    "s": "nhl",
@@ -8982,7 +8985,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New Jersey Devils 2 – 1 Winnipeg Jets"
+   }
   },
   {
    "s": "nhl",
@@ -8992,7 +8998,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 1 – 0 Calgary Flames"
+   }
   },
   {
    "s": "nhl",
@@ -9012,7 +9021,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Hurricanes 3 – 2 Ottawa Senators"
+   }
   },
   {
    "s": "nhl",
@@ -9022,7 +9034,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "St. Louis Blues 1 – 4 Washington Capitals"
+   }
   },
   {
    "s": "nhl",
