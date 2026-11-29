@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:06:00Z",
+ "updated": "2026-11-29T17:30:00Z",
  "events": [
   {
    "s": "f1",
@@ -9272,7 +9272,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-   ]
+   ],
+   "res": {
+    "head": "Deportivo 1 – 5 Barcelona"
+   }
   },
   {
    "s": "f1",
