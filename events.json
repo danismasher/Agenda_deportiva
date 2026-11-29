@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:20:00Z",
+ "updated": "2026-11-29T22:14:00Z",
  "events": [
   {
    "s": "f1",
@@ -9436,26 +9436,6 @@
   {
    "s": "nfl",
    "start": "2026-11-29T18:00:00Z",
-   "title": "Miami Dolphins – New York Jets",
-   "sub": "Hard Rock",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
-   "title": "Houston Texans – Baltimore Ravens",
-   "sub": "Reliant",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
    "title": "Cincinnati Bengals – New Orleans Saints",
    "sub": "Paycor",
    "ic": [
@@ -9477,6 +9457,19 @@
    ],
    "res": {
     "head": "Indianapolis Colts 30 – 34 New York Giants"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Miami Dolphins – New York Jets",
+   "sub": "Hard Rock",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+   ],
+   "res": {
+    "head": "Miami Dolphins 12 – 23 New York Jets"
    }
   },
   {
@@ -9506,6 +9499,19 @@
    }
   },
   {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Houston Texans – Baltimore Ravens",
+   "sub": "Reliant",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+   ],
+   "res": {
+    "head": "Houston Texans 26 – 23 Baltimore Ravens"
+   }
+  },
+  {
    "s": "nhl",
    "start": "2026-11-29T19:00:00Z",
    "title": "Chicago Blackhawks – Minnesota Wild",
@@ -9513,7 +9519,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Blackhawks 3 – 2 Minnesota Wild"
+   }
   },
   {
    "s": "laliga",
@@ -9523,7 +9532,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Sociedad 2 – 4 Sevilla"
+   }
   },
   {
    "s": "nfl",
