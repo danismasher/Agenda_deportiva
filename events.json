@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:25:00Z",
+ "updated": "2026-11-29T21:20:00Z",
  "events": [
   {
    "s": "f1",
@@ -9436,51 +9436,11 @@
   {
    "s": "nfl",
    "start": "2026-11-29T18:00:00Z",
-   "title": "Cincinnati Bengals – New Orleans Saints",
-   "sub": "Paycor",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
-   "title": "Indianapolis Colts – New York Giants",
-   "sub": "Lucas Oil",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
    "title": "Miami Dolphins – New York Jets",
    "sub": "Hard Rock",
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
-   "title": "Minnesota Vikings – Atlanta Falcons",
-   "sub": "U.S. Bank",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-29T18:00:00Z",
-   "title": "Jacksonville Jaguars – Tennessee Titans",
-   "sub": "EverBank",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
    ]
   },
   {
@@ -9492,6 +9452,58 @@
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
    ]
+  },
+  {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Cincinnati Bengals – New Orleans Saints",
+   "sub": "Paycor",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+   ],
+   "res": {
+    "head": "Cincinnati Bengals 19 – 9 New Orleans Saints"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Indianapolis Colts – New York Giants",
+   "sub": "Lucas Oil",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+   ],
+   "res": {
+    "head": "Indianapolis Colts 30 – 34 New York Giants"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Minnesota Vikings – Atlanta Falcons",
+   "sub": "U.S. Bank",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+   ],
+   "res": {
+    "head": "Minnesota Vikings 28 – 14 Atlanta Falcons"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-11-29T18:00:00Z",
+   "title": "Jacksonville Jaguars – Tennessee Titans",
+   "sub": "EverBank",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+   ],
+   "res": {
+    "head": "Jacksonville Jaguars 37 – 20 Tennessee Titans"
+   }
   },
   {
    "s": "nhl",
