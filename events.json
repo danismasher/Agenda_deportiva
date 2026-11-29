@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:30:00Z",
+ "updated": "2026-11-29T19:25:00Z",
  "events": [
   {
    "s": "f1",
@@ -9281,7 +9281,144 @@
    "s": "f1",
    "start": "2026-11-29T16:00:00Z",
    "title": "Carrera",
-   "sub": "GP Qatar"
+   "sub": "GP Qatar",
+   "res": {
+    "head": "Ganador: Kimi Antonelli",
+    "rows": [
+     [
+      "1",
+      "K. Antonelli",
+      "Mercedes",
+      "1:23:58.209"
+     ],
+     [
+      "2",
+      "G. Russell",
+      "Mercedes",
+      "+31.476s"
+     ],
+     [
+      "3",
+      "O. Piastri",
+      "McLaren",
+      "+33.017s"
+     ],
+     [
+      "4",
+      "M. Verstappen",
+      "Red Bull Racing",
+      "+34.254s"
+     ],
+     [
+      "5",
+      "L. Norris",
+      "McLaren",
+      "+39.131s"
+     ],
+     [
+      "6",
+      "L. Hamilton",
+      "Ferrari",
+      "+57.518s"
+     ],
+     [
+      "7",
+      "C. Leclerc",
+      "Ferrari",
+      "+58.001s"
+     ],
+     [
+      "8",
+      "I. Hadjar",
+      "Red Bull Racing",
+      "+59.323s"
+     ],
+     [
+      "9",
+      "L. Lawson",
+      "Racing Bulls",
+      "+1 lap"
+     ],
+     [
+      "10",
+      "G. Bortoleto",
+      "Audi",
+      "+1 lap"
+     ],
+     [
+      "11",
+      "O. Bearman",
+      "Haas F1 Team",
+      "+1 lap"
+     ],
+     [
+      "12",
+      "N. Hulkenberg",
+      "Audi",
+      "+1 lap"
+     ],
+     [
+      "13",
+      "F. Colapinto",
+      "Alpine",
+      "+1 lap"
+     ],
+     [
+      "14",
+      "P. Gasly",
+      "Alpine",
+      "+1 lap"
+     ],
+     [
+      "15",
+      "C. Sainz",
+      "Williams",
+      "+1 lap"
+     ],
+     [
+      "16",
+      "R. Camara",
+      "Haas F1 Team",
+      "+1 lap"
+     ],
+     [
+      "17",
+      "A. Albon",
+      "Williams",
+      "+2 laps"
+     ],
+     [
+      "18",
+      "S. Perez",
+      "Cadillac",
+      "+2 laps"
+     ],
+     [
+      "19",
+      "V. Bottas",
+      "Cadillac",
+      "+3 laps"
+     ],
+     [
+      "NC",
+      "F. Alonso",
+      "Aston Martin",
+      "DNF"
+     ],
+     [
+      "NC",
+      "L. Stroll",
+      "Aston Martin",
+      "DNF"
+     ],
+     [
+      "NC",
+      "A. Lindblad",
+      "Racing Bulls",
+      "DNF"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
@@ -9291,7 +9428,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
-   ]
+   ],
+   "res": {
+    "head": "Celta Vigo 1 – 2 Villarreal"
+   }
   },
   {
    "s": "nfl",
@@ -9415,27 +9555,20 @@
   },
   {
    "s": "padel",
-   "start": "2026-11-29T22:00:00Z",
+   "start": "2026-11-30T00:00:00Z",
    "title": "Coello / Tapia – Bergamini / Bautista",
    "sub": "Semifinal masculino, Mexico Major"
   },
   {
    "s": "padel",
-   "start": "2026-11-29T22:00:00Z",
-   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Mexico Major",
-   "nb": true
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-29T23:30:00Z",
-   "title": "Libaak / Alfonso – Esbri / Jofre",
-   "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T01:00:00Z",
+   "start": "2026-11-30T00:00:00Z",
    "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
+   "sub": "Semifinal femenino, Mexico Major"
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-30T00:00:00Z",
+   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
    "sub": "Semifinal femenino, Mexico Major",
    "nb": true
   },
@@ -9448,6 +9581,12 @@
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
    ]
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-30T01:30:00Z",
+   "title": "Libaak / Alfonso – Esbri / Jofre",
+   "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
   },
   {
    "s": "nhl",
