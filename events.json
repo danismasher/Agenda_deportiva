@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:14:00Z",
+ "updated": "2026-11-29T01:41:00Z",
  "events": [
   {
    "s": "f1",
@@ -8953,7 +8953,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Florida Panthers 1 – 2 Tampa Bay Lightning"
+   }
   },
   {
    "s": "padel",
