@@ -1,295 +1,7 @@
 {
- "updated": "2026-11-22T13:55:00Z",
+ "updated": "2026-11-29T00:14:00Z",
  "fmt": 2,
  "events": [
-  {
-   "s": "motogp",
-   "date": "2026-08-29",
-   "tbc": true,
-   "title": "Carrera sprint",
-   "sub": "GP Spain",
-   "res": {
-    "head": "Ganador: Marc Marquez",
-    "rows": [
-     [
-      "1",
-      "M. Marquez",
-      "Ducati Lenovo Team",
-      "19:37.995"
-     ],
-     [
-      "2",
-      "A. Marquez",
-      "BK8 Gresini Racing MotoGP",
-      "+1.140"
-     ],
-     [
-      "3",
-      "M. Bezzecchi",
-      "Aprilia Racing",
-      "+2.089"
-     ],
-     [
-      "4",
-      "P. Acosta",
-      "Red Bull KTM Factory Racing",
-      "+2.648"
-     ],
-     [
-      "5",
-      "J. Martin",
-      "Aprilia Racing",
-      "+6.237"
-     ],
-     [
-      "6",
-      "F. Aldeguer",
-      "BK8 Gresini Racing MotoGP",
-      "+10.475"
-     ],
-     [
-      "7",
-      "D. Moreira",
-      "Pro Honda LCR",
-      "+11.071"
-     ],
-     [
-      "8",
-      "R. Fernandez",
-      "SuperFile Trackhouse MotoGP Team",
-      "+11.213"
-     ],
-     [
-      "9",
-      "J. Zarco",
-      "Castrol Honda LCR",
-      "+12.021"
-     ],
-     [
-      "10",
-      "J. Miller",
-      "Prima Pramac Yamaha MotoGP",
-      "+12.166"
-     ],
-     [
-      "11",
-      "F. Bagnaia",
-      "Ducati Lenovo Team",
-      "+14.575"
-     ],
-     [
-      "12",
-      "A. Rins",
-      "Monster Energy Yamaha MotoGP Team",
-      "+14.648"
-     ],
-     [
-      "13",
-      "T. Razgatlioglu",
-      "Prima Pramac Yamaha MotoGP",
-      "+15.776"
-     ],
-     [
-      "14",
-      "E. Bastianini",
-      "Red Bull KTM Tech3",
-      "+16.051"
-     ],
-     [
-      "15",
-      "B. Binder",
-      "Red Bull KTM Factory Racing",
-      "+16.761"
-     ],
-     [
-      "16",
-      "J. Mir",
-      "Honda HRC Castrol",
-      "+19.845"
-     ],
-     [
-      "17",
-      "P. Espargaro",
-      "Red Bull KTM Tech3",
-      "+23.160"
-     ],
-     [
-      "18",
-      "F. Morbidelli",
-      "Pertamina Enduro VR46 Racing Team",
-      "+25.074"
-     ],
-     [
-      "19",
-      "L. Savadori",
-      "SuperFile Trackhouse MotoGP Team",
-      "+27.798"
-     ],
-     [
-      "–",
-      "F. Quartararo",
-      "Monster Energy Yamaha MotoGP Team",
-      "07:19.131"
-     ],
-     [
-      "–",
-      "F. Di Giannantonio",
-      "Pertamina Enduro VR46 Racing Team",
-      "01:51.730"
-     ],
-     [
-      "–",
-      "L. Marini",
-      "Honda HRC Castrol",
-      ""
-     ]
-    ]
-   }
-  },
-  {
-   "s": "motogp",
-   "date": "2026-08-30",
-   "tbc": true,
-   "title": "Carrera",
-   "sub": "GP Spain",
-   "res": {
-    "head": "Ganador: Marc Marquez",
-    "rows": [
-     [
-      "1",
-      "M. Marquez",
-      "Ducati Lenovo Team",
-      "41:10.969"
-     ],
-     [
-      "2",
-      "P. Acosta",
-      "Red Bull KTM Factory Racing",
-      "+1.754"
-     ],
-     [
-      "3",
-      "M. Bezzecchi",
-      "Aprilia Racing",
-      "+3.629"
-     ],
-     [
-      "4",
-      "A. Marquez",
-      "BK8 Gresini Racing MotoGP",
-      "+8.687"
-     ],
-     [
-      "5",
-      "J. Martin",
-      "Aprilia Racing",
-      "+12.572"
-     ],
-     [
-      "6",
-      "F. Aldeguer",
-      "BK8 Gresini Racing MotoGP",
-      "+17.687"
-     ],
-     [
-      "7",
-      "F. Di Giannantonio",
-      "Pertamina Enduro VR46 Racing Team",
-      "+23.136"
-     ],
-     [
-      "8",
-      "E. Bastianini",
-      "Red Bull KTM Tech3",
-      "+25.741"
-     ],
-     [
-      "9",
-      "D. Moreira",
-      "Pro Honda LCR",
-      "+25.899"
-     ],
-     [
-      "10",
-      "B. Binder",
-      "Red Bull KTM Factory Racing",
-      "+26.441"
-     ],
-     [
-      "11",
-      "J. Miller",
-      "Prima Pramac Yamaha MotoGP",
-      "+27.206"
-     ],
-     [
-      "12",
-      "J. Mir",
-      "Honda HRC Castrol",
-      "+27.999"
-     ],
-     [
-      "13",
-      "A. Rins",
-      "Monster Energy Yamaha MotoGP Team",
-      "+28.276"
-     ],
-     [
-      "14",
-      "L. Marini",
-      "Honda HRC Castrol",
-      "+29.794"
-     ],
-     [
-      "15",
-      "J. Zarco",
-      "Castrol Honda LCR",
-      "+30.003"
-     ],
-     [
-      "16",
-      "P. Espargaro",
-      "Red Bull KTM Tech3",
-      "+35.874"
-     ],
-     [
-      "17",
-      "L. Savadori",
-      "SuperFile Trackhouse MotoGP Team",
-      "+49.761"
-     ],
-     [
-      "18",
-      "F. Quartararo",
-      "Monster Energy Yamaha MotoGP Team",
-      "+51.657"
-     ],
-     [
-      "–",
-      "T. Razgatlioglu",
-      "Prima Pramac Yamaha MotoGP",
-      "36:16.419"
-     ],
-     [
-      "–",
-      "R. Fernandez",
-      "SuperFile Trackhouse MotoGP Team",
-      "11:16.917"
-     ],
-     [
-      "–",
-      "F. Morbidelli",
-      "Pertamina Enduro VR46 Racing Team",
-      "09:07.915"
-     ],
-     [
-      "–",
-      "F. Bagnaia",
-      "Ducati Lenovo Team",
-      "09:05.926"
-     ]
-    ]
-   }
-  },
   {
    "s": "motogp",
    "date": "2026-09-12",
@@ -2329,9 +2041,154 @@
      ]
     ]
    }
+  },
+  {
+   "s": "motogp",
+   "date": "2026-11-28",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Spain",
+   "res": {
+    "head": "Ganador: Marco Bezzecchi",
+    "rows": [
+     [
+      "1",
+      "M. Bezzecchi",
+      "Aprilia Racing",
+      "18:01.139"
+     ],
+     [
+      "2",
+      "J. Martin",
+      "Aprilia Racing",
+      "+2.924"
+     ],
+     [
+      "3",
+      "E. Bastianini",
+      "Red Bull KTM Tech3",
+      "+3.759"
+     ],
+     [
+      "4",
+      "A. Ogura",
+      "SuperFile Trackhouse MotoGP Team",
+      "+3.946"
+     ],
+     [
+      "5",
+      "F. Di Giannantonio",
+      "Pertamina Enduro VR46 Racing Team",
+      "+5.062"
+     ],
+     [
+      "6",
+      "A. Marquez",
+      "BK8 Gresini Racing MotoGP",
+      "+5.375"
+     ],
+     [
+      "7",
+      "P. Acosta",
+      "Red Bull KTM Factory Racing",
+      "+8.030"
+     ],
+     [
+      "8",
+      "B. Binder",
+      "Red Bull KTM Factory Racing",
+      "+9.404"
+     ],
+     [
+      "9",
+      "P. Espargaro",
+      "Red Bull KTM Tech3",
+      "+10.664"
+     ],
+     [
+      "10",
+      "J. Mir",
+      "Honda HRC Castrol",
+      "+11.365"
+     ],
+     [
+      "11",
+      "F. Quartararo",
+      "Monster Energy Yamaha MotoGP Team",
+      "+11.959"
+     ],
+     [
+      "12",
+      "D. Moreira",
+      "Pro Honda LCR",
+      "+12.534"
+     ],
+     [
+      "13",
+      "M. Marquez",
+      "Ducati Lenovo Team",
+      "+12.697"
+     ],
+     [
+      "14",
+      "L. Marini",
+      "Honda HRC Castrol",
+      "+13.081"
+     ],
+     [
+      "15",
+      "J. Zarco",
+      "Castrol Honda LCR",
+      "+13.210"
+     ],
+     [
+      "16",
+      "J. Miller",
+      "Prima Pramac Yamaha MotoGP",
+      "+15.026"
+     ],
+     [
+      "17",
+      "A. Rins",
+      "Monster Energy Yamaha MotoGP Team",
+      "+15.158"
+     ],
+     [
+      "18",
+      "I. Lecuona",
+      "Ducati Lenovo Team",
+      "+15.401"
+     ],
+     [
+      "19",
+      "F. Morbidelli",
+      "Pertamina Enduro VR46 Racing Team",
+      "+18.456"
+     ],
+     [
+      "20",
+      "A. Fernandez",
+      "Prima Pramac Yamaha MotoGP",
+      "+22.645"
+     ],
+     [
+      "21",
+      "R. Fernandez",
+      "SuperFile Trackhouse MotoGP Team",
+      "+22.753"
+     ],
+     [
+      "–",
+      "F. Aldeguer",
+      "BK8 Gresini Racing MotoGP",
+      "13:34.902"
+     ]
+    ]
+   }
   }
  ],
  "tried": [
-  "2026-10-25|Carrera"
+  "2026-10-25|Carrera",
+  "2026-11-29|Carrera"
  ]
 }

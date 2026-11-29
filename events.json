@@ -1,314 +1,6 @@
 {
- "updated": "2026-11-28T21:55:00Z",
+ "updated": "2026-11-29T00:14:00Z",
  "events": [
-  {
-   "s": "indy",
-   "date": "2026-08-30",
-   "tbc": true,
-   "title": "Carrera",
-   "sub": "Snap-on Milwaukee Mile 250",
-   "res": {
-    "head": "Ganador: Pato O'Ward",
-    "rows": [
-     [
-      "1",
-      "P. O'Ward",
-      "Arrow McLaren",
-      "01:57:50.2411"
-     ],
-     [
-      "2",
-      "S. McLaughlin",
-      "Team Penske",
-      "+0.7916"
-     ],
-     [
-      "3",
-      "C. Lundgaard",
-      "Arrow McLaren",
-      "+2.7457"
-     ],
-     [
-      "4",
-      "D. Malukas",
-      "Team Penske",
-      "+3.2885"
-     ],
-     [
-      "5",
-      "A. Palou",
-      "Chip Ganassi Racing",
-      "+12.0439"
-     ],
-     [
-      "6",
-      "K. Kirkwood",
-      "Andretti Global w/ Curb-Agajanian",
-      "+17.5310"
-     ],
-     [
-      "7",
-      "R. VeeKay",
-      "Juncos Hollinger Racing",
-      "+18.7000"
-     ],
-     [
-      "8",
-      "C. Rasmussen",
-      "ECR",
-      "+22.7837"
-     ],
-     [
-      "9",
-      "M. Ericsson",
-      "Andretti Global",
-      "+24.0838"
-     ],
-     [
-      "10",
-      "L. Foster",
-      "Rahal Letterman Lanigan Racing",
-      "+26.8617"
-     ],
-     [
-      "11",
-      "A. Rossi",
-      "ECR",
-      "+1 v."
-     ],
-     [
-      "12",
-      "S. Ferrucci",
-      "A.J. Foyt Enterprises",
-      "+1 v."
-     ],
-     [
-      "13",
-      "M. Schumacher",
-      "Rahal Letterman Lanigan Racing",
-      "+1 v."
-     ],
-     [
-      "14",
-      "W. Power",
-      "Andretti Global",
-      "+1 v."
-     ],
-     [
-      "15",
-      "S. Dixon",
-      "Chip Ganassi Racing",
-      "+1 v."
-     ],
-     [
-      "16",
-      "M. Armstrong",
-      "Meyer Shank w/ Curb-Agajanian",
-      "+1 v."
-     ],
-     [
-      "17",
-      "N. Siegel",
-      "Arrow McLaren",
-      "+1 v."
-     ],
-     [
-      "18",
-      "S. Ray Robb",
-      "Juncos Hollinger Racing",
-      "+2 v."
-     ],
-     [
-      "19",
-      "K. Simpson",
-      "Chip Ganassi Racing",
-      "+2 v."
-     ],
-     [
-      "20",
-      "F. Rosenqvist",
-      "Meyer Shank w/ Curb-Agajanian",
-      "+2 v."
-     ],
-     [
-      "21",
-      "D. Hauger",
-      "Dale Coyne Racing",
-      "+2 v."
-     ],
-     [
-      "22",
-      "G. Rahal",
-      "Rahal Letterman Lanigan Racing",
-      "+3 v."
-     ],
-     [
-      "23",
-      "C. Collet",
-      "A.J. Foyt Enterprises",
-      "+4 v."
-     ],
-     [
-      "24",
-      "R. Grosjean",
-      "Dale Coyne Racing",
-      "Contact"
-     ],
-     [
-      "25",
-      "J. Newgarden",
-      "Team Penske",
-      "Contact"
-     ]
-    ]
-   },
-   "sid": "6738",
-   "d": "2026-08-30"
-  },
-  {
-   "s": "motogp",
-   "date": "2026-08-30",
-   "tbc": true,
-   "title": "Carrera",
-   "sub": "GP Spain",
-   "res": {
-    "head": "Ganador: Marc Marquez",
-    "rows": [
-     [
-      "1",
-      "M. Marquez",
-      "Ducati Lenovo Team",
-      "41:10.969"
-     ],
-     [
-      "2",
-      "P. Acosta",
-      "Red Bull KTM Factory Racing",
-      "+1.754"
-     ],
-     [
-      "3",
-      "M. Bezzecchi",
-      "Aprilia Racing",
-      "+3.629"
-     ],
-     [
-      "4",
-      "A. Marquez",
-      "BK8 Gresini Racing MotoGP",
-      "+8.687"
-     ],
-     [
-      "5",
-      "J. Martin",
-      "Aprilia Racing",
-      "+12.572"
-     ],
-     [
-      "6",
-      "F. Aldeguer",
-      "BK8 Gresini Racing MotoGP",
-      "+17.687"
-     ],
-     [
-      "7",
-      "F. Di Giannantonio",
-      "Pertamina Enduro VR46 Racing Team",
-      "+23.136"
-     ],
-     [
-      "8",
-      "E. Bastianini",
-      "Red Bull KTM Tech3",
-      "+25.741"
-     ],
-     [
-      "9",
-      "D. Moreira",
-      "Pro Honda LCR",
-      "+25.899"
-     ],
-     [
-      "10",
-      "B. Binder",
-      "Red Bull KTM Factory Racing",
-      "+26.441"
-     ],
-     [
-      "11",
-      "J. Miller",
-      "Prima Pramac Yamaha MotoGP",
-      "+27.206"
-     ],
-     [
-      "12",
-      "J. Mir",
-      "Honda HRC Castrol",
-      "+27.999"
-     ],
-     [
-      "13",
-      "A. Rins",
-      "Monster Energy Yamaha MotoGP Team",
-      "+28.276"
-     ],
-     [
-      "14",
-      "L. Marini",
-      "Honda HRC Castrol",
-      "+29.794"
-     ],
-     [
-      "15",
-      "J. Zarco",
-      "Castrol Honda LCR",
-      "+30.003"
-     ],
-     [
-      "16",
-      "P. Espargaro",
-      "Red Bull KTM Tech3",
-      "+35.874"
-     ],
-     [
-      "17",
-      "L. Savadori",
-      "SuperFile Trackhouse MotoGP Team",
-      "+49.761"
-     ],
-     [
-      "18",
-      "F. Quartararo",
-      "Monster Energy Yamaha MotoGP Team",
-      "+51.657"
-     ],
-     [
-      "–",
-      "T. Razgatlioglu",
-      "Prima Pramac Yamaha MotoGP",
-      "36:16.419"
-     ],
-     [
-      "–",
-      "R. Fernandez",
-      "SuperFile Trackhouse MotoGP Team",
-      "11:16.917"
-     ],
-     [
-      "–",
-      "F. Morbidelli",
-      "Pertamina Enduro VR46 Racing Team",
-      "09:07.915"
-     ],
-     [
-      "–",
-      "F. Bagnaia",
-      "Ducati Lenovo Team",
-      "09:05.926"
-     ]
-    ]
-   }
-  },
   {
    "s": "f1",
    "start": "2026-09-05T14:00:00Z",
@@ -6252,162 +5944,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Boston Bruins – Minnesota Wild",
-   "sub": "TD Garden",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
-   ],
-   "res": {
-    "head": "Boston Bruins 2 – 6 Minnesota Wild"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Toronto Maple Leafs – Edmonton Oilers",
-   "sub": "Scotiabank Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "Toronto Maple Leafs 0 – 1 Edmonton Oilers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Montréal Canadiens – Colorado Avalanche",
-   "sub": "Centre Bell",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ],
-   "res": {
-    "head": "Montréal Canadiens 1 – 4 Colorado Avalanche"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Tampa Bay Lightning – Detroit Red Wings",
-   "sub": "International Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ],
-   "res": {
-    "head": "Tampa Bay Lightning 0 – 2 Detroit Red Wings"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Pittsburgh Penguins – Ottawa Senators",
-   "sub": "PPG Paints",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-   ],
-   "res": {
-    "head": "Pittsburgh Penguins 1 – 4 Ottawa Senators"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Washington Capitals – New Jersey Devils",
-   "sub": "Capital One",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ],
-   "res": {
-    "head": "Washington Capitals 4 – 7 New Jersey Devils"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "Columbus Blue Jackets – Philadelphia Flyers",
-   "sub": "Nationwide",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ],
-   "res": {
-    "head": "Columbus Blue Jackets 3 – 4 Philadelphia Flyers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T00:00:00Z",
-   "title": "St. Louis Blues – Florida Panthers",
-   "sub": "Enterprise Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-   ],
-   "res": {
-    "head": "St. Louis Blues 1 – 4 Florida Panthers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T01:00:00Z",
-   "title": "Dallas Stars – Buffalo Sabres",
-   "sub": "American Airlines",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ],
-   "res": {
-    "head": "Dallas Stars 2 – 0 Buffalo Sabres"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T02:00:00Z",
-   "title": "Utah Mammoth – San Jose Sharks",
-   "sub": "Delta Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ],
-   "res": {
-    "head": "Utah Mammoth 5 – 6 San Jose Sharks (penaltis)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T03:00:00Z",
-   "title": "Anaheim Ducks – New York Islanders",
-   "sub": "Honda Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ],
-   "res": {
-    "head": "Anaheim Ducks 2 – 6 New York Islanders"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-15T03:00:00Z",
-   "title": "Los Angeles Kings – Calgary Flames",
-   "sub": "Crypto.com",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ],
-   "res": {
-    "head": "Los Angeles Kings 2 – 3 Calgary Flames"
-   }
-  },
-  {
    "s": "padel",
    "start": "2026-11-15T14:00:00Z",
    "title": "Libaak / Alfonso – Lebron / Augsburger",
@@ -9062,7 +8598,144 @@
    "s": "motogp",
    "start": "2026-11-28T14:00:00Z",
    "title": "Carrera sprint",
-   "sub": "GP Valencia, Cheste (horario previsto)"
+   "sub": "GP Valencia, Cheste (horario previsto)",
+   "res": {
+    "head": "Ganador: Marco Bezzecchi",
+    "rows": [
+     [
+      "1",
+      "M. Bezzecchi",
+      "Aprilia Racing",
+      "18:01.139"
+     ],
+     [
+      "2",
+      "J. Martin",
+      "Aprilia Racing",
+      "+2.924"
+     ],
+     [
+      "3",
+      "E. Bastianini",
+      "Red Bull KTM Tech3",
+      "+3.759"
+     ],
+     [
+      "4",
+      "A. Ogura",
+      "SuperFile Trackhouse MotoGP Team",
+      "+3.946"
+     ],
+     [
+      "5",
+      "F. Di Giannantonio",
+      "Pertamina Enduro VR46 Racing Team",
+      "+5.062"
+     ],
+     [
+      "6",
+      "A. Marquez",
+      "BK8 Gresini Racing MotoGP",
+      "+5.375"
+     ],
+     [
+      "7",
+      "P. Acosta",
+      "Red Bull KTM Factory Racing",
+      "+8.030"
+     ],
+     [
+      "8",
+      "B. Binder",
+      "Red Bull KTM Factory Racing",
+      "+9.404"
+     ],
+     [
+      "9",
+      "P. Espargaro",
+      "Red Bull KTM Tech3",
+      "+10.664"
+     ],
+     [
+      "10",
+      "J. Mir",
+      "Honda HRC Castrol",
+      "+11.365"
+     ],
+     [
+      "11",
+      "F. Quartararo",
+      "Monster Energy Yamaha MotoGP Team",
+      "+11.959"
+     ],
+     [
+      "12",
+      "D. Moreira",
+      "Pro Honda LCR",
+      "+12.534"
+     ],
+     [
+      "13",
+      "M. Marquez",
+      "Ducati Lenovo Team",
+      "+12.697"
+     ],
+     [
+      "14",
+      "L. Marini",
+      "Honda HRC Castrol",
+      "+13.081"
+     ],
+     [
+      "15",
+      "J. Zarco",
+      "Castrol Honda LCR",
+      "+13.210"
+     ],
+     [
+      "16",
+      "J. Miller",
+      "Prima Pramac Yamaha MotoGP",
+      "+15.026"
+     ],
+     [
+      "17",
+      "A. Rins",
+      "Monster Energy Yamaha MotoGP Team",
+      "+15.158"
+     ],
+     [
+      "18",
+      "I. Lecuona",
+      "Ducati Lenovo Team",
+      "+15.401"
+     ],
+     [
+      "19",
+      "F. Morbidelli",
+      "Pertamina Enduro VR46 Racing Team",
+      "+18.456"
+     ],
+     [
+      "20",
+      "A. Fernandez",
+      "Prima Pramac Yamaha MotoGP",
+      "+22.645"
+     ],
+     [
+      "21",
+      "R. Fernandez",
+      "SuperFile Trackhouse MotoGP Team",
+      "+22.753"
+     ],
+     [
+      "–",
+      "F. Aldeguer",
+      "BK8 Gresini Racing MotoGP",
+      "13:34.902"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
@@ -9254,7 +8927,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vegas Golden Knights 6 – 2 Montréal Canadiens"
+   }
   },
   {
    "s": "padel",
@@ -16228,6 +15904,146 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-30T18:00:00Z",
+   "title": "Philadelphia Flyers – Winnipeg Jets",
+   "sub": "Xfinity Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-30T20:30:00Z",
+   "title": "St. Louis Blues – Vancouver Canucks",
+   "sub": "Enterprise Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-30T20:30:00Z",
+   "title": "Calgary Flames – New Jersey Devils",
+   "sub": "Saddledome",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-30T21:00:00Z",
+   "title": "San Jose Sharks – Chicago Blackhawks",
+   "sub": "SAP Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-30T22:00:00Z",
+   "title": "Colorado Avalanche – Buffalo Sabres",
+   "sub": "Ball Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Boston Bruins – Toronto Maple Leafs",
+   "sub": "TD Garden",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Ottawa Senators – New York Rangers",
+   "sub": "Canadian Tire Centre",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Tampa Bay Lightning – New York Islanders",
+   "sub": "International Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Carolina Hurricanes – Los Angeles Kings",
+   "sub": "Lenovo Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Columbus Blue Jackets – Detroit Red Wings",
+   "sub": "Nationwide",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T00:00:00Z",
+   "title": "Edmonton Oilers – Montréal Canadiens",
+   "sub": "Rogers Place",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T02:00:00Z",
+   "title": "Minnesota Wild – Dallas Stars",
+   "sub": "Grand Casino",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T03:00:00Z",
+   "title": "Vegas Golden Knights – Washington Capitals",
+   "sub": "T-Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T03:00:00Z",
+   "title": "Anaheim Ducks – Nashville Predators",
+   "sub": "Honda Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
    ]
   },
   {

@@ -1,42 +1,6 @@
 {
- "updated": "2026-11-28T20:15:00Z",
+ "updated": "2026-11-29T00:13:00Z",
  "events": [
-  {
-   "s": "padel",
-   "start": "2026-11-14T12:00:00Z",
-   "title": "Libaak / Alfonso – Garrido / De Pascual",
-   "sub": "Semifinal masculino, Dubai P1",
-   "res": {
-    "head": "Ganan Libaak / Alfonso: 6-1 6-4"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-14T12:00:00Z",
-   "title": "Abbate / Dal Bianco – Lebron / Augsburger",
-   "sub": "Semifinal masculino, Dubai P1",
-   "res": {
-    "head": "Ganan Lebron / Augsburger: 6-4 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-14T12:00:00Z",
-   "title": "Icardo Alcorisa / Jensen – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Semifinal femenino, Dubai P1",
-   "res": {
-    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-3 6-1"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-14T12:00:00Z",
-   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Dubai P1",
-   "res": {
-    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-4 7-5"
-   }
-  },
   {
    "s": "padel",
    "start": "2026-11-15T14:00:00Z",
