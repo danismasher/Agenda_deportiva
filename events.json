@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:43:00Z",
+ "updated": "2026-11-29T04:51:00Z",
  "events": [
   {
    "s": "f1",
@@ -9063,7 +9063,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Dallas Stars 7 – 4 Utah Mammoth"
+   }
   },
   {
    "s": "padel",
@@ -9080,7 +9083,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 6 – 3 San Jose Sharks"
+   }
   },
   {
    "s": "nhl",
@@ -9090,7 +9096,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Kings 5 – 4 Anaheim Ducks"
+   }
   },
   {
    "s": "nhl",
