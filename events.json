@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:41:00Z",
+ "updated": "2026-11-29T03:43:00Z",
  "events": [
   {
    "s": "f1",
@@ -9011,7 +9011,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 3 – 2 Toronto Maple Leafs (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -9047,7 +9050,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Flyers 1 – 2 New York Islanders"
+   }
   },
   {
    "s": "nhl",
