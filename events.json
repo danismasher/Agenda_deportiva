@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:16:00Z",
+ "updated": "2026-11-29T15:06:00Z",
  "events": [
   {
    "s": "f1",
@@ -9122,7 +9122,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-   ]
+   ],
+   "res": {
+    "head": "Valencia 1 – 1 Osasuna"
+   }
   },
   {
    "s": "motogp",
