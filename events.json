@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:14:00Z",
+ "updated": "2026-11-30T01:02:00Z",
  "events": [
   {
    "s": "f1",
@@ -6106,93 +6106,6 @@
   },
   {
    "s": "nhl",
-   "start": "2026-11-16T00:30:00Z",
-   "title": "Philadelphia Flyers – Edmonton Oilers",
-   "sub": "Xfinity Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "Philadelphia Flyers 2 – 5 Edmonton Oilers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-16T01:00:00Z",
-   "title": "Dallas Stars – Florida Panthers",
-   "sub": "American Airlines",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-   ],
-   "res": {
-    "head": "Dallas Stars 2 – 1 Florida Panthers (prórroga)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-16T01:00:00Z",
-   "title": "Anaheim Ducks – Calgary Flames",
-   "sub": "Honda Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ],
-   "res": {
-    "head": "Anaheim Ducks 6 – 1 Calgary Flames"
-   }
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-16T01:20:00Z",
-   "title": "Cincinnati Bengals – Pittsburgh Steelers",
-   "sub": "Paycor",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
-   ],
-   "res": {
-    "head": "Cincinnati Bengals 38 – 18 Pittsburgh Steelers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-16T02:00:00Z",
-   "title": "Vegas Golden Knights – Vancouver Canucks",
-   "sub": "T-Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ],
-   "res": {
-    "head": "Vegas Golden Knights 3 – 6 Vancouver Canucks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-16T02:00:00Z",
-   "title": "San Jose Sharks – Nashville Predators",
-   "sub": "SAP Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ],
-   "res": {
-    "head": "San Jose Sharks 4 – 2 Nashville Predators"
-   }
-  },
-  {
-   "s": "tenis",
-   "start": "2026-11-16T13:10:00Z",
-   "title": "F. Tiafoe – C. Alcaraz",
-   "sub": "Nitto ATP Finals, Group Stage",
-   "res": {
-    "head": "Gana C. Alcaraz: 6-2 6-2"
-   }
-  },
-  {
-   "s": "nhl",
    "start": "2026-11-17T00:30:00Z",
    "title": "New York Rangers – Montréal Canadiens",
    "sub": "MSG",
@@ -6371,15 +6284,6 @@
    ],
    "res": {
     "head": "San Jose Sharks 2 – 5 Calgary Flames"
-   }
-  },
-  {
-   "s": "tenis",
-   "start": "2026-11-18T13:10:00Z",
-   "title": "D. Medvedev – C. Alcaraz",
-   "sub": "Nitto ATP Finals, Group Stage",
-   "res": {
-    "head": "Gana C. Alcaraz: 6-2 6-4"
    }
   },
   {
@@ -6591,15 +6495,6 @@
    }
   },
   {
-   "s": "tenis",
-   "start": "2026-11-20T13:10:00Z",
-   "title": "F. Cobolli – C. Alcaraz",
-   "sub": "Nitto ATP Finals, Group Stage",
-   "res": {
-    "head": "Gana C. Alcaraz: 6-4 6-1"
-   }
-  },
-  {
    "s": "laliga",
    "start": "2026-11-20T20:00:00Z",
    "title": "Athletic Club – Espanyol",
@@ -6766,15 +6661,6 @@
    ],
    "res": {
     "head": "Alavés 3 – 1 Deportivo"
-   }
-  },
-  {
-   "s": "tenis",
-   "start": "2026-11-21T13:40:00Z",
-   "title": "B. Shelton – C. Alcaraz",
-   "sub": "Nitto ATP Finals, Semifinal",
-   "res": {
-    "head": "Gana C. Alcaraz: 3-6 6-3 7-6"
    }
   },
   {
@@ -7445,15 +7331,6 @@
    ],
    "res": {
     "head": "Racing Santander 3 – 2 Real Sociedad"
-   }
-  },
-  {
-   "s": "tenis",
-   "start": "2026-11-22T17:15:00Z",
-   "title": "C. Alcaraz – A. Zverev",
-   "sub": "Nitto ATP Finals, Final",
-   "res": {
-    "head": "Gana C. Alcaraz: 6-2 7-6"
    }
   },
   {
@@ -8942,8 +8819,7 @@
    "s": "padel",
    "start": "2026-11-28T22:00:00Z",
    "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Mexico Major",
-   "nb": true
+   "sub": "Semifinal femenino, Mexico Major"
   },
   {
    "s": "nhl",
@@ -9545,7 +9421,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Chargers 10 – 35 New England Patriots"
+   }
   },
   {
    "s": "nfl",
@@ -9555,7 +9434,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-   ]
+   ],
+   "res": {
+    "head": "Arizona Cardinals 17 – 27 Washington Commanders"
+   }
   },
   {
    "s": "nfl",
@@ -9565,7 +9447,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
-   ]
+   ],
+   "res": {
+    "head": "San Francisco 49ers 20 – 17 Seattle Seahawks"
+   }
   },
   {
    "s": "nhl",
@@ -9575,7 +9460,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 4 – 3 Vancouver Canucks (prórroga)"
+   }
   },
   {
    "s": "padel",
@@ -9586,15 +9474,8 @@
   {
    "s": "padel",
    "start": "2026-11-30T00:00:00Z",
-   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Semifinal femenino, Mexico Major"
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T00:00:00Z",
    "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Mexico Major",
-   "nb": true
+   "sub": "Semifinal femenino, Mexico Major"
   },
   {
    "s": "nfl",
@@ -9611,6 +9492,12 @@
    "start": "2026-11-30T01:30:00Z",
    "title": "Libaak / Alfonso – Esbri / Jofre",
    "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-30T02:00:00Z",
+   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
+   "sub": "Semifinal femenino, Mexico Major (hora aproximada)"
   },
   {
    "s": "nhl",
@@ -16389,6 +16276,16 @@
    "sub": ""
   },
   {
+   "s": "nhl",
+   "start": "2027-01-31T17:00:00Z",
+   "title": "Pittsburgh Penguins – Philadelphia Flyers",
+   "sub": "PPG Paints",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+   ]
+  },
+  {
    "s": "laliga",
    "start": "2027-01-31T20:00:00Z",
    "title": "Atlético Madrid – Espanyol",
@@ -16486,6 +16383,26 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-01-31T21:00:00Z",
+   "title": "Seattle Kraken – New Jersey Devils",
+   "sub": "Climate Pledge",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-01T01:00:00Z",
+   "title": "Utah Mammoth – Nashville Predators",
+   "sub": "Delta Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
    ]
   },
   {
