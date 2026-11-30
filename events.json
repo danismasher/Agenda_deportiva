@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:02:00Z",
+ "updated": "2026-11-30T03:40:00Z",
  "events": [
   {
    "s": "f1",
@@ -8812,14 +8812,17 @@
   {
    "s": "padel",
    "start": "2026-11-28T22:00:00Z",
-   "title": "Coello / Tapia – Bergamini / Bautista",
+   "title": "Libaak / Alfonso – Esbri / Jofre",
    "sub": "Semifinal masculino, Mexico Major"
   },
   {
    "s": "padel",
    "start": "2026-11-28T22:00:00Z",
    "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Mexico Major"
+   "sub": "Semifinal femenino, Mexico Major",
+   "res": {
+    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-2 6-7 6-3"
+   }
   },
   {
    "s": "nhl",
@@ -8837,7 +8840,7 @@
   {
    "s": "padel",
    "start": "2026-11-28T23:30:00Z",
-   "title": "Libaak / Alfonso – Esbri / Jofre",
+   "title": "Coello / Tapia – Bergamini / Bautista",
    "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
   },
   {
@@ -9468,14 +9471,23 @@
   {
    "s": "padel",
    "start": "2026-11-30T00:00:00Z",
-   "title": "Coello / Tapia – Bergamini / Bautista",
+   "title": "Libaak / Alfonso – Esbri / Jofre",
    "sub": "Semifinal masculino, Mexico Major"
   },
   {
    "s": "padel",
    "start": "2026-11-30T00:00:00Z",
-   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
+   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
    "sub": "Semifinal femenino, Mexico Major"
+  },
+  {
+   "s": "padel",
+   "start": "2026-11-30T00:00:00Z",
+   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
+   "sub": "Semifinal femenino, Mexico Major",
+   "res": {
+    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-2 6-7 6-3"
+   }
   },
   {
    "s": "nfl",
@@ -9490,14 +9502,8 @@
   {
    "s": "padel",
    "start": "2026-11-30T01:30:00Z",
-   "title": "Libaak / Alfonso – Esbri / Jofre",
+   "title": "Coello / Tapia – Bergamini / Bautista",
    "sub": "Semifinal masculino, Mexico Major (hora aproximada)"
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T02:00:00Z",
-   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Semifinal femenino, Mexico Major (hora aproximada)"
   },
   {
    "s": "nhl",
