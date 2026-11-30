@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:45:00Z",
+ "updated": "2026-11-30T22:54:00Z",
  "events": [
   {
    "s": "f1",
@@ -9546,7 +9546,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-   ]
+   ],
+   "res": {
+    "head": "Espanyol 0 – 0 Getafe"
+   }
   },
   {
    "s": "nhl",
