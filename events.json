@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:39:00Z",
+ "updated": "2026-12-01T05:53:00Z",
  "events": [
   {
    "s": "f1",
@@ -9587,7 +9587,10 @@
    "s": "padel",
    "start": "2026-12-01T00:00:00Z",
    "title": "Coello / Tapia – Esbri / Jofre",
-   "sub": "Final masculino, Mexico Major"
+   "sub": "Final masculino, Mexico Major",
+   "res": {
+    "head": "Ganan Coello / Tapia: 6-2 4-6 6-3"
+   }
   },
   {
    "s": "padel",
@@ -9632,7 +9635,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Buccaneers 20 – 38 Carolina Panthers"
+   }
   },
   {
    "s": "nhl",
@@ -9642,7 +9648,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Utah Mammoth 1 – 0 Montréal Canadiens (prórroga)"
+   }
   },
   {
    "s": "nhl",

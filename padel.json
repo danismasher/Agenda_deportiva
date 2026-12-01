@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:39:00Z",
+ "updated": "2026-12-01T05:53:00Z",
  "events": [
   {
    "s": "padel",
@@ -149,7 +149,10 @@
    "s": "padel",
    "start": "2026-12-01T00:00:00Z",
    "title": "Coello / Tapia – Esbri / Jofre",
-   "sub": "Final masculino, Mexico Major"
+   "sub": "Final masculino, Mexico Major",
+   "res": {
+    "head": "Ganan Coello / Tapia: 6-2 4-6 6-3"
+   }
   },
   {
    "s": "padel",
