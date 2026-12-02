@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:55:00Z",
+ "updated": "2026-12-02T21:18:00Z",
  "events": [
   {
    "s": "f1",
@@ -7877,7 +7877,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Sociedad 0 – 4 Real Madrid"
+   }
   },
   {
    "s": "laliga",
