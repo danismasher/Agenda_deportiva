@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:24:00Z",
+ "updated": "2026-12-02T05:44:00Z",
  "events": [
   {
    "s": "f1",
@@ -7812,7 +7812,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 3 – 6 Colorado Avalanche"
+   }
   },
   {
    "s": "nhl",
@@ -7822,7 +7825,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Edmonton Oilers 3 – 2 Buffalo Sabres (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -7832,7 +7838,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Kraken 2 – 4 Dallas Stars"
+   }
   },
   {
    "s": "nhl",
@@ -7842,7 +7851,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Anaheim Ducks 4 – 5 Minnesota Wild (prórroga)"
+   }
   },
   {
    "s": "nhl",
