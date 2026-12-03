@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:11:00Z",
+ "updated": "2026-12-03T01:17:00Z",
  "events": [
   {
    "s": "f1",
@@ -4362,45 +4362,6 @@
    "sub": "Nitto ATP Finals, Group Stage",
    "res": {
     "head": "Gana C. Alcaraz: 6-2 6-4"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-19T00:30:00Z",
-   "title": "Detroit Red Wings – Boston Bruins",
-   "sub": "Little Caesars",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
-   ],
-   "res": {
-    "head": "Detroit Red Wings 1 – 4 Boston Bruins"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-19T00:30:00Z",
-   "title": "New Jersey Devils – Montréal Canadiens",
-   "sub": "Prudential",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ],
-   "res": {
-    "head": "New Jersey Devils 2 – 3 Montréal Canadiens"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-19T03:00:00Z",
-   "title": "Utah Mammoth – Colorado Avalanche",
-   "sub": "Delta Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ],
-   "res": {
-    "head": "Utah Mammoth 4 – 1 Colorado Avalanche"
    }
   },
   {
@@ -14662,6 +14623,86 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T00:00:00Z",
+   "title": "Buffalo Sabres – New York Islanders",
+   "sub": "KeyBank",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T00:00:00Z",
+   "title": "Florida Panthers – Washington Capitals",
+   "sub": "Amerant",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T00:30:00Z",
+   "title": "New York Rangers – Winnipeg Jets",
+   "sub": "MSG",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T00:30:00Z",
+   "title": "Philadelphia Flyers – Tampa Bay Lightning",
+   "sub": "Xfinity Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T02:00:00Z",
+   "title": "Calgary Flames – Utah Mammoth",
+   "sub": "Saddledome",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T02:00:00Z",
+   "title": "Edmonton Oilers – Vegas Golden Knights",
+   "sub": "Rogers Place",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T02:00:00Z",
+   "title": "Vancouver Canucks – New Jersey Devils",
+   "sub": "Rogers Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-04T02:40:00Z",
+   "title": "Seattle Kraken – Montréal Canadiens",
+   "sub": "Climate Pledge",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
    ]
   },
   {
