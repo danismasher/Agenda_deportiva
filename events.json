@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:57:00Z",
+ "updated": "2026-12-03T06:18:00Z",
  "events": [
   {
    "s": "f1",
@@ -7890,7 +7890,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Utah Mammoth 6 – 5 Winnipeg Jets (penaltis)"
+   }
   },
   {
    "s": "nhl",
