@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:55:00Z",
+ "updated": "2026-12-04T22:38:00Z",
  "events": [
   {
    "s": "f1",
@@ -7903,7 +7903,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-   ]
+   ],
+   "res": {
+    "head": "Alavés 2 – 2 Espanyol"
+   }
   },
   {
    "s": "nhl",
