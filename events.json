@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:00:00Z",
+ "updated": "2026-12-04T19:55:00Z",
  "events": [
   {
    "s": "f1",
@@ -9869,6 +9869,16 @@
    ]
   },
   {
+   "s": "laliga",
+   "start": "2026-12-20T17:30:00Z",
+   "title": "Getafe – Levante",
+   "sub": "Coliseum",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+   ]
+  },
+  {
    "s": "nfl",
    "start": "2026-12-20T18:00:00Z",
    "title": "Green Bay Packers – Miami Dolphins",
@@ -9966,16 +9976,6 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2026-12-20T20:00:00Z",
-   "title": "Getafe – Levante",
-   "sub": "Coliseum",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
    ]
   },
   {
