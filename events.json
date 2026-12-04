@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:44:00Z",
+ "updated": "2026-12-04T04:57:00Z",
  "events": [
   {
    "s": "f1",
@@ -7851,7 +7851,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Rams 10 – 17 Kansas City Chiefs"
+   }
   },
   {
    "s": "nhl",
