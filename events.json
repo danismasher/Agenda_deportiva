@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:05:00Z",
+ "updated": "2026-12-04T03:44:00Z",
  "events": [
   {
    "s": "f1",
@@ -7734,7 +7734,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Toronto Maple Leafs 1 – 2 Florida Panthers"
+   }
   },
   {
    "s": "nhl",
@@ -7744,7 +7747,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Ottawa Senators 1 – 5 New Jersey Devils"
+   }
   },
   {
    "s": "nhl",
@@ -7754,7 +7760,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Red Wings 0 – 4 Colorado Avalanche"
+   }
   },
   {
    "s": "nhl",
@@ -7764,7 +7773,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 10 – 3 San Jose Sharks"
+   }
   },
   {
    "s": "nhl",
@@ -7774,7 +7786,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Hurricanes 2 – 3 Columbus Blue Jackets"
+   }
   },
   {
    "s": "nhl",
@@ -7784,7 +7799,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Flyers 2 – 3 New York Islanders"
+   }
   },
   {
    "s": "nhl",
@@ -7794,7 +7812,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Nashville Predators 6 – 0 Chicago Blackhawks"
+   }
   },
   {
    "s": "nhl",
@@ -7804,7 +7825,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Calgary Flames 0 – 4 Buffalo Sabres"
+   }
   },
   {
    "s": "nhl",
@@ -7814,7 +7838,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Edmonton Oilers 4 – 2 Washington Capitals"
+   }
   },
   {
    "s": "nfl",
