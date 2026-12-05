@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:42:00Z",
+ "updated": "2026-12-05T03:28:00Z",
  "events": [
   {
    "s": "f1",
@@ -7295,7 +7295,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Islanders 2 – 3 San Jose Sharks"
+   }
   },
   {
    "s": "nhl",
