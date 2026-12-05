@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:31:00Z",
+ "updated": "2026-12-05T17:23:00Z",
  "events": [
   {
    "s": "f1",
@@ -7356,7 +7356,144 @@
    "s": "f1",
    "start": "2026-12-05T14:00:00Z",
    "title": "Clasificación",
-   "sub": "GP Abu Dhabi"
+   "sub": "GP Abu Dhabi",
+   "res": {
+    "head": "Pole: Isack Hadjar",
+    "rows": [
+     [
+      "1",
+      "I. Hadjar",
+      "Red Bull Racing",
+      "1:23.956"
+     ],
+     [
+      "2",
+      "K. Antonelli",
+      "Mercedes",
+      "1:24.073"
+     ],
+     [
+      "3",
+      "G. Russell",
+      "Mercedes",
+      "1:24.160"
+     ],
+     [
+      "4",
+      "M. Verstappen",
+      "Red Bull Racing",
+      "1:24.164"
+     ],
+     [
+      "5",
+      "O. Piastri",
+      "McLaren",
+      "1:24.222"
+     ],
+     [
+      "6",
+      "L. Hamilton",
+      "Ferrari",
+      "1:24.225"
+     ],
+     [
+      "7",
+      "L. Norris",
+      "McLaren",
+      "1:24.309"
+     ],
+     [
+      "8",
+      "C. Leclerc",
+      "Ferrari",
+      "1:24.390"
+     ],
+     [
+      "9",
+      "A. Lindblad",
+      "Racing Bulls",
+      "1:24.966"
+     ],
+     [
+      "10",
+      "L. Lawson",
+      "Racing Bulls",
+      "1:25.219"
+     ],
+     [
+      "11",
+      "P. Gasly",
+      "Alpine",
+      "1:25.169"
+     ],
+     [
+      "12",
+      "N. Hulkenberg",
+      "Audi",
+      "1:25.210"
+     ],
+     [
+      "13",
+      "F. Colapinto",
+      "Alpine",
+      "1:25.320"
+     ],
+     [
+      "14",
+      "O. Bearman",
+      "Haas F1 Team",
+      "1:25.548"
+     ],
+     [
+      "15",
+      "C. Sainz",
+      "Williams",
+      "1:25.801"
+     ],
+     [
+      "16",
+      "G. Bortoleto",
+      "Audi",
+      "DNF"
+     ],
+     [
+      "17",
+      "A. Albon",
+      "Williams",
+      "1:26.102"
+     ],
+     [
+      "18",
+      "R. Camara",
+      "Haas F1 Team",
+      "1:26.458"
+     ],
+     [
+      "19",
+      "F. Alonso",
+      "Aston Martin",
+      "1:26.513"
+     ],
+     [
+      "20",
+      "L. Stroll",
+      "Aston Martin",
+      "1:26.810"
+     ],
+     [
+      "21",
+      "V. Bottas",
+      "Cadillac",
+      "1:26.851"
+     ],
+     [
+      "22",
+      "S. Perez",
+      "Cadillac",
+      "1:26.994"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
@@ -7366,7 +7503,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-   ]
+   ],
+   "res": {
+    "head": "Rayo Vallecano 2 – 1 Levante"
+   }
   },
   {
    "s": "laliga",
