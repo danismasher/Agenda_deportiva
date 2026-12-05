@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:59:00Z",
+ "updated": "2026-12-05T22:47:00Z",
  "events": [
   {
    "s": "f1",
@@ -7568,7 +7568,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-   ]
+   ],
+   "res": {
+    "head": "Barcelona 4 – 1 Celta Vigo"
+   }
   },
   {
    "s": "nhl",
