@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:35:00Z",
+ "updated": "2026-12-05T05:36:00Z",
  "events": [
   {
    "s": "f1",
@@ -7321,7 +7321,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vancouver Canucks 4 – 6 Buffalo Sabres"
+   }
   },
   {
    "s": "nhl",
