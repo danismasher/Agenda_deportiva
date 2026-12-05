@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:56:00Z",
+ "updated": "2026-12-05T15:31:00Z",
  "events": [
   {
    "s": "f1",
@@ -7347,7 +7347,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
-   ]
+   ],
+   "res": {
+    "head": "Racing Santander 1 – 2 Deportivo"
+   }
   },
   {
    "s": "f1",
