@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:15:00Z",
+ "updated": "2026-12-05T21:10:00Z",
  "events": [
   {
    "s": "f1",
@@ -7529,7 +7529,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 6 – 3 Detroit Red Wings"
+   }
   },
   {
    "s": "nhl",
@@ -7539,7 +7542,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Montréal Canadiens 4 – 2 Florida Panthers"
+   }
   },
   {
    "s": "nhl",
