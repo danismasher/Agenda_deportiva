@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:23:00Z",
+ "updated": "2026-12-05T20:15:00Z",
  "events": [
   {
    "s": "f1",
@@ -7516,7 +7516,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-   ]
+   ],
+   "res": {
+    "head": "Villarreal 3 – 1 Real Sociedad"
+   }
   },
   {
    "s": "nhl",
