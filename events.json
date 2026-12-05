@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:10:00Z",
+ "updated": "2026-12-05T21:59:00Z",
  "events": [
   {
    "s": "f1",
@@ -7555,7 +7555,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Nashville Predators 1 – 2 Columbus Blue Jackets"
+   }
   },
   {
    "s": "laliga",
