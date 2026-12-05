@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:28:00Z",
+ "updated": "2026-12-05T04:35:00Z",
  "events": [
   {
    "s": "f1",
@@ -7308,7 +7308,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "St. Louis Blues 3 – 0 Chicago Blackhawks"
+   }
   },
   {
    "s": "nhl",
