@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:34:00Z",
+ "updated": "2026-12-05T13:56:00Z",
  "events": [
   {
    "s": "f1",
@@ -10373,6 +10373,36 @@
    ]
   },
   {
+   "s": "laliga",
+   "start": "2027-01-02T13:00:00Z",
+   "title": "Rayo Vallecano – Atlético Madrid",
+   "sub": "Vallecas",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-02T15:15:00Z",
+   "title": "Levante – Valencia",
+   "sub": "Ciutat de València",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-02T17:30:00Z",
+   "title": "Real Sociedad – Osasuna",
+   "sub": "Reale Arena",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+   ]
+  },
+  {
    "s": "nhl",
    "start": "2027-01-02T18:00:00Z",
    "title": "Florida Panthers – Montréal Canadiens",
@@ -10380,6 +10410,16 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-02T20:00:00Z",
+   "title": "Espanyol – Barcelona",
+   "sub": "RCDE Stadium",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
    ]
   },
   {
@@ -10553,6 +10593,46 @@
    ]
   },
   {
+   "s": "laliga",
+   "start": "2027-01-03T13:00:00Z",
+   "title": "Villarreal – Sevilla",
+   "sub": "La Cerámica",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-03T15:15:00Z",
+   "title": "Real Madrid – Getafe",
+   "sub": "Bernabéu",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-03T17:30:00Z",
+   "title": "Málaga – Elche",
+   "sub": "La Rosaleda",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-03T17:30:00Z",
+   "title": "Racing Santander – Athletic Club",
+   "sub": "Sardineros",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   ]
+  },
+  {
    "s": "nfl",
    "start": "2027-01-03T18:00:00Z",
    "title": "Atlanta Falcons – New Orleans Saints",
@@ -10633,96 +10713,6 @@
    ]
   },
   {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Espanyol – Barcelona",
-   "sub": "RCDE Stadium",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Levante – Valencia",
-   "sub": "Ciutat de València",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Málaga – Elche",
-   "sub": "La Rosaleda",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Racing Santander – Athletic Club",
-   "sub": "Sardineros",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Rayo Vallecano – Atlético Madrid",
-   "sub": "Vallecas",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Real Betis – Alavés",
-   "sub": "La Cartuja",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Real Madrid – Getafe",
-   "sub": "Bernabéu",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Real Sociedad – Osasuna",
-   "sub": "Reale Arena",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-03T20:00:00Z",
-   "title": "Villarreal – Sevilla",
-   "sub": "La Cerámica",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
-   ]
-  },
-  {
    "s": "nhl",
    "start": "2027-01-03T20:00:00Z",
    "title": "Pittsburgh Penguins – Edmonton Oilers",
@@ -10800,6 +10790,16 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-04T20:00:00Z",
+   "title": "Real Betis – Alavés",
+   "sub": "La Cartuja",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
    ]
   },
   {
