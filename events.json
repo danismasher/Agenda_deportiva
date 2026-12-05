@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:47:00Z",
+ "updated": "2026-12-05T23:29:00Z",
  "events": [
   {
    "s": "f1",
@@ -7581,7 +7581,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 4 – 7 New Jersey Devils"
+   }
   },
   {
    "s": "nhl",
@@ -7591,7 +7594,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Calgary Flames 3 – 10 Washington Capitals"
+   }
   },
   {
    "s": "nhl",
