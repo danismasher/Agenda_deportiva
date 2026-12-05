@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:36:00Z",
+ "updated": "2026-12-05T06:34:00Z",
  "events": [
   {
    "s": "f1",
@@ -7334,7 +7334,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Anaheim Ducks 7 – 4 Seattle Kraken"
+   }
   },
   {
    "s": "laliga",
