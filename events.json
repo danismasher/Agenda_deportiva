@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:55:00Z",
+ "updated": "2026-12-06T21:33:00Z",
  "events": [
   {
    "s": "f1",
@@ -7443,7 +7443,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-   ]
+   ],
+   "res": {
+    "head": "Atlanta Falcons 12 – 20 Detroit Lions"
+   }
   },
   {
    "s": "nfl",
@@ -7453,7 +7456,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Bears 27 – 9 Jacksonville Jaguars"
+   }
   },
   {
    "s": "nfl",
@@ -7463,7 +7469,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-   ]
+   ],
+   "res": {
+    "head": "Cleveland Browns 27 – 10 Cincinnati Bengals"
+   }
   },
   {
    "s": "nfl",
@@ -7473,7 +7482,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-   ]
+   ],
+   "res": {
+    "head": "Tennessee Titans 27 – 20 Washington Commanders"
+   }
   },
   {
    "s": "nfl",
@@ -7483,7 +7495,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-   ]
+   ],
+   "res": {
+    "head": "New Orleans Saints 20 – 33 Green Bay Packers"
+   }
   },
   {
    "s": "nfl",
@@ -7493,7 +7508,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-   ]
+   ],
+   "res": {
+    "head": "New York Giants 23 – 33 San Francisco 49ers"
+   }
   },
   {
    "s": "nfl",
@@ -7503,7 +7521,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Buccaneers 20 – 12 Los Angeles Chargers"
+   }
   },
   {
    "s": "laliga",
