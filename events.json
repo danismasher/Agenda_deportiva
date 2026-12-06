@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:26:00Z",
+ "updated": "2026-12-06T16:22:00Z",
  "events": [
   {
    "s": "f1",
@@ -7257,7 +7257,144 @@
    "s": "f1",
    "start": "2026-12-06T13:00:00Z",
    "title": "Carrera",
-   "sub": "GP Abu Dhabi"
+   "sub": "GP Abu Dhabi",
+   "res": {
+    "head": "Ganador: Max Verstappen",
+    "rows": [
+     [
+      "1",
+      "M. Verstappen",
+      "Red Bull Racing",
+      "1:27:36.635"
+     ],
+     [
+      "2",
+      "O. Piastri",
+      "McLaren",
+      "+1.672s"
+     ],
+     [
+      "3",
+      "K. Antonelli",
+      "Mercedes",
+      "+2.315s"
+     ],
+     [
+      "4",
+      "L. Norris",
+      "McLaren",
+      "+8.790s"
+     ],
+     [
+      "5",
+      "G. Russell",
+      "Mercedes",
+      "+9.533s"
+     ],
+     [
+      "6",
+      "L. Hamilton",
+      "Ferrari",
+      "+15.802s"
+     ],
+     [
+      "7",
+      "C. Leclerc",
+      "Ferrari",
+      "+17.050s"
+     ],
+     [
+      "8",
+      "I. Hadjar",
+      "Red Bull Racing",
+      "+23.772s"
+     ],
+     [
+      "9",
+      "P. Gasly",
+      "Alpine",
+      "+74.443s"
+     ],
+     [
+      "10",
+      "O. Bearman",
+      "Haas F1 Team",
+      "+83.174s"
+     ],
+     [
+      "11",
+      "F. Colapinto",
+      "Alpine",
+      "+85.366s"
+     ],
+     [
+      "12",
+      "N. Hulkenberg",
+      "Audi",
+      "+86.310s"
+     ],
+     [
+      "13",
+      "L. Lawson",
+      "Racing Bulls",
+      "+86.852s"
+     ],
+     [
+      "14",
+      "C. Sainz",
+      "Williams",
+      "+1 lap"
+     ],
+     [
+      "15",
+      "R. Camara",
+      "Haas F1 Team",
+      "+1 lap"
+     ],
+     [
+      "16",
+      "F. Alonso",
+      "Aston Martin",
+      "+1 lap"
+     ],
+     [
+      "17",
+      "A. Albon",
+      "Williams",
+      "+1 lap"
+     ],
+     [
+      "18",
+      "L. Stroll",
+      "Aston Martin",
+      "+1 lap"
+     ],
+     [
+      "19",
+      "S. Perez",
+      "Cadillac",
+      "+2 laps"
+     ],
+     [
+      "NC",
+      "G. Bortoleto",
+      "Audi",
+      "DNF"
+     ],
+     [
+      "NC",
+      "V. Bottas",
+      "Cadillac",
+      "DNF"
+     ],
+     [
+      "NC",
+      "A. Lindblad",
+      "Racing Bulls",
+      "DNF"
+     ]
+    ]
+   }
   },
   {
    "s": "laliga",
