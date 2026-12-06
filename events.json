@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:33:00Z",
+ "updated": "2026-12-06T22:28:00Z",
  "events": [
   {
    "s": "f1",
@@ -7534,7 +7534,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-   ]
+   ],
+   "res": {
+    "head": "Atlético Madrid 5 – 6 Real Betis"
+   }
   },
   {
    "s": "nhl",
