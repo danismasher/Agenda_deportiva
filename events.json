@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:19:00Z",
+ "updated": "2026-12-06T03:44:00Z",
  "events": [
   {
    "s": "f1",
@@ -7170,7 +7170,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Ottawa Senators 4 – 0 Tampa Bay Lightning"
+   }
   },
   {
    "s": "nhl",
@@ -7180,7 +7183,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 3 – 4 Colorado Avalanche (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -7190,7 +7196,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Hurricanes 4 – 3 Toronto Maple Leafs (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -7200,7 +7209,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vegas Golden Knights 3 – 2 Winnipeg Jets"
+   }
   },
   {
    "s": "nhl",
@@ -7210,7 +7222,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 2 – 1 Philadelphia Flyers"
+   }
   },
   {
    "s": "nhl",
