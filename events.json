@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:22:00Z",
+ "updated": "2026-12-06T17:18:00Z",
  "events": [
   {
    "s": "f1",
@@ -7417,7 +7417,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-   ]
+   ],
+   "res": {
+    "head": "Athletic Club 1 – 1 Real Madrid"
+   }
   },
   {
    "s": "laliga",
