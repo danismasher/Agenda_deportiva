@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:28:00Z",
+ "updated": "2026-12-06T23:19:00Z",
  "events": [
   {
    "s": "f1",
@@ -7547,7 +7547,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 3 – 2 San Jose Sharks (prórroga)"
+   }
   },
   {
    "s": "nfl",
