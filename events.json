@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:58:00Z",
+ "updated": "2026-12-07T21:34:00Z",
  "events": [
   {
    "s": "f1",
@@ -7638,7 +7638,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Islanders 1 – 2 Colorado Avalanche (penaltis)"
+   }
   },
   {
    "s": "laliga",
