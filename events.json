@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:08:00Z",
+ "updated": "2026-12-07T01:25:00Z",
  "events": [
   {
    "s": "f1",
@@ -7521,7 +7521,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
-   ]
+   ],
+   "res": {
+    "head": "Arizona Cardinals 39 – 38 Philadelphia Eagles"
+   }
   },
   {
    "s": "nfl",
@@ -7531,7 +7534,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Vikings 30 – 17 Carolina Panthers"
+   }
   },
   {
    "s": "nfl",
@@ -7541,7 +7547,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-   ]
+   ],
+   "res": {
+    "head": "New England Patriots 26 – 24 Buffalo Bills"
+   }
   },
   {
    "s": "nhl",
@@ -7551,7 +7560,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "St. Louis Blues 5 – 4 Nashville Predators (prórroga)"
+   }
   },
   {
    "s": "nhl",
