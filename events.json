@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:19:00Z",
+ "updated": "2026-12-07T00:08:00Z",
  "events": [
   {
    "s": "f1",
@@ -4355,58 +4355,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-11-23T00:00:00Z",
-   "title": "St. Louis Blues – Edmonton Oilers",
-   "sub": "Enterprise Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "St. Louis Blues 5 – 4 Edmonton Oilers (penaltis)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-23T00:00:00Z",
-   "title": "Dallas Stars – Pittsburgh Penguins",
-   "sub": "American Airlines",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
-   ],
-   "res": {
-    "head": "Dallas Stars 1 – 0 Pittsburgh Penguins"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-23T01:00:00Z",
-   "title": "Vancouver Canucks – Chicago Blackhawks",
-   "sub": "Rogers Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
-   ],
-   "res": {
-    "head": "Vancouver Canucks 3 – 6 Chicago Blackhawks"
-   }
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-23T01:20:00Z",
-   "title": "San Francisco 49ers – Minnesota Vikings",
-   "sub": "Banorte",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
-   ],
-   "res": {
-    "head": "San Francisco 49ers 35 – 10 Minnesota Vikings"
-   }
-  },
-  {
    "s": "laliga",
    "start": "2026-11-23T20:00:00Z",
    "title": "Levante – Elche",
@@ -7560,7 +7508,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
-   ]
+   ],
+   "res": {
+    "head": "Denver Broncos 41 – 10 Miami Dolphins"
+   }
   },
   {
    "s": "nfl",
