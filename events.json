@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:34:00Z",
+ "updated": "2026-12-07T22:36:00Z",
  "events": [
   {
    "s": "f1",
@@ -7651,7 +7651,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-   ]
+   ],
+   "res": {
+    "head": "Sevilla 6 – 1 Málaga"
+   }
   },
   {
    "s": "nhl",
