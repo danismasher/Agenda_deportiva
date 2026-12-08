@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:36:00Z",
+ "updated": "2026-12-08T20:52:00Z",
  "events": [
   {
    "s": "f1",
@@ -7612,7 +7612,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/510.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
-   ]
+   ],
+   "res": {
+    "head": "Viking FK 3 – 2 Feyenoord Rotterdam"
+   }
   },
   {
    "s": "champions",
@@ -7622,7 +7625,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png"
-   ]
+   ],
+   "res": {
+    "head": "Villarreal 4 – 2 Sabah FK"
+   }
   },
   {
    "s": "champions",
