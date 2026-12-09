@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:23:00Z",
+ "updated": "2026-12-09T19:18:00Z",
  "events": [
   {
    "s": "f1",
@@ -7833,7 +7833,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "San Jose Sharks 5 – 4 Seattle Kraken (prórroga)"
+   }
   },
   {
    "s": "champions",
