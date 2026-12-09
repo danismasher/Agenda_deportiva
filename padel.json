@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:53:00Z",
+ "updated": "2026-12-09T05:23:00Z",
  "events": [
   {
    "s": "padel",
@@ -165,10 +165,55 @@
   },
   {
    "s": "padel",
-   "date": "2026-12-11",
-   "tbc": true,
-   "title": "Cuartos de final",
-   "sub": "Premier Padel Finals (fecha estimada)"
+   "start": "2026-12-10T12:00:00Z",
+   "title": "Coello / Tapia – Navarro / Di Nenno",
+   "sub": "Cuartos de final masculino, Premier Padel Finals"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-10T12:00:00Z",
+   "title": "Josemaria Martin / Gonzalez Fernandez – Guinart España / Alonso De Villa",
+   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "nb": true
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-10T13:30:00Z",
+   "title": "Yanguas / Guerrero – Stupaczuk / Sanz",
+   "sub": "Cuartos de final masculino, Premier Padel Finals (hora aproximada)"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-10T16:00:00Z",
+   "title": "Araujo / Ortega Gallego – Salazar Bengoechea / Triay Pons",
+   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "nb": true
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T12:00:00Z",
+   "title": "Lebron / Augsburger – Tello / Arce Simo",
+   "sub": "Cuartos de final masculino, Premier Padel Finals"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T12:00:00Z",
+   "title": "Icardo Alcorisa / Jensen – Sanchez Fallada / Ustero Prieto",
+   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "nb": true
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T13:30:00Z",
+   "title": "Libaak / Alfonso – Galan / Chingotto",
+   "sub": "Cuartos de final masculino, Premier Padel Finals (hora aproximada)"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T16:00:00Z",
+   "title": "Fernandez Sanchez / Calvo Santamaria – Virseda / Osoro Ulrich",
+   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "nb": true
   },
   {
    "s": "padel",
