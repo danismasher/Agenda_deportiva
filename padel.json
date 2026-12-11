@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:53:00Z",
+ "updated": "2026-12-11T17:49:00Z",
  "events": [
   {
    "s": "padel",
@@ -203,14 +203,25 @@
    "s": "padel",
    "start": "2026-12-11T12:00:00Z",
    "title": "Lebron / Augsburger – Tello / Arce Simo",
-   "sub": "Cuartos de final masculino, Premier Padel Finals"
+   "sub": "Cuartos de final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Lebron / Augsburger: 6-4 7-6"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T12:00:00Z",
+   "title": "Fernandez Sanchez / Calvo Santamaria – Virseda / Osoro Ulrich",
+   "sub": "Cuartos de final femenino, Premier Padel Finals"
   },
   {
    "s": "padel",
    "start": "2026-12-11T12:00:00Z",
    "title": "Icardo Alcorisa / Jensen – Sanchez Fallada / Ustero Prieto",
    "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "nb": true
+   "res": {
+    "head": "Ganan Icardo Alcorisa / Jensen: 6-4 3-6 6-4"
+   }
   },
   {
    "s": "padel",
@@ -220,17 +231,29 @@
   },
   {
    "s": "padel",
-   "start": "2026-12-11T16:00:00Z",
-   "title": "Fernandez Sanchez / Calvo Santamaria – Virseda / Osoro Ulrich",
-   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "start": "2026-12-12T10:00:00Z",
+   "title": "Coello / Tapia – Stupaczuk / Sanz",
+   "sub": "Semifinal masculino, Premier Padel Finals"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-12T10:00:00Z",
+   "title": "Josemaria Martin / Gonzalez Fernandez – Araujo / Ortega Gallego",
+   "sub": "Semifinal femenino, Premier Padel Finals",
    "nb": true
   },
   {
    "s": "padel",
-   "date": "2026-12-12",
-   "tbc": true,
-   "title": "Semifinal",
-   "sub": "Premier Padel Finals (fecha estimada)"
+   "start": "2026-12-12T11:30:00Z",
+   "title": "Semifinal masculino",
+   "sub": "Semifinal masculino, Premier Padel Finals (hora aproximada)"
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Semifinal femenino",
+   "sub": "Semifinal femenino, Premier Padel Finals",
+   "nb": true
   },
   {
    "s": "padel",
