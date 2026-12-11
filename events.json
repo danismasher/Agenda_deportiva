@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:25:00Z",
+ "updated": "2026-12-11T01:53:00Z",
  "events": [
   {
    "s": "f1",
@@ -4628,19 +4628,6 @@
    }
   },
   {
-   "s": "nfl",
-   "start": "2026-11-27T01:20:00Z",
-   "title": "Buffalo Bills – Kansas City Chiefs",
-   "sub": "Highmark",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-   ],
-   "res": {
-    "head": "Buffalo Bills 13 – 10 Kansas City Chiefs"
-   }
-  },
-  {
    "s": "nhl",
    "start": "2026-11-27T18:00:00Z",
    "title": "Boston Bruins – Toronto Maple Leafs",
@@ -7816,27 +7803,37 @@
    "s": "padel",
    "start": "2026-12-10T12:00:00Z",
    "title": "Coello / Tapia – Navarro / Di Nenno",
-   "sub": "Cuartos de final masculino, Premier Padel Finals"
+   "sub": "Cuartos de final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Coello / Tapia: 6-1 6-2"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-10T12:00:00Z",
+   "title": "Yanguas / Guerrero – Stupaczuk / Sanz",
+   "sub": "Cuartos de final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Stupaczuk / Sanz: 6-2 6-4"
+   }
   },
   {
    "s": "padel",
    "start": "2026-12-10T12:00:00Z",
    "title": "Josemaria Martin / Gonzalez Fernandez – Guinart España / Alonso De Villa",
    "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "nb": true
+   "res": {
+    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 3-6 6-0 6-2"
+   }
   },
   {
    "s": "padel",
-   "start": "2026-12-10T13:30:00Z",
-   "title": "Yanguas / Guerrero – Stupaczuk / Sanz",
-   "sub": "Cuartos de final masculino, Premier Padel Finals (hora aproximada)"
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-10T16:00:00Z",
+   "start": "2026-12-10T12:00:00Z",
    "title": "Araujo / Ortega Gallego – Salazar Bengoechea / Triay Pons",
    "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "nb": true
+   "res": {
+    "head": "Ganan Salazar Bengoechea / Triay Pons: 3-2"
+   }
   },
   {
    "s": "nhl",
@@ -13885,6 +13882,46 @@
    ]
   },
   {
+   "s": "nhl",
+   "start": "2027-02-12T00:00:00Z",
+   "title": "Columbus Blue Jackets – Ottawa Senators",
+   "sub": "Nationwide",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-12T00:30:00Z",
+   "title": "Carolina Hurricanes – Minnesota Wild",
+   "sub": "Lenovo Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-12T03:00:00Z",
+   "title": "Anaheim Ducks – Chicago Blackhawks",
+   "sub": "Honda Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-12T03:00:00Z",
+   "title": "Los Angeles Kings – Detroit Red Wings",
+   "sub": "Crypto.com",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+   ]
+  },
+  {
    "s": "laliga",
    "start": "2027-02-14T20:00:00Z",
    "title": "Celta Vigo – Rayo Vallecano",
@@ -14388,6 +14425,106 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Atlético Madrid – Getafe",
+   "sub": "Metropolitano",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Celta Vigo – Real Madrid",
+   "sub": "Balaídos",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Espanyol – Athletic Club",
+   "sub": "RCDE Stadium",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Levante – Osasuna",
+   "sub": "Ciutat de València",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Racing Santander – Real Betis",
+   "sub": "Sardineros",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Rayo Vallecano – Barcelona",
+   "sub": "Vallecas",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Real Sociedad – Alavés",
+   "sub": "Reale Arena",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Sevilla – Elche",
+   "sub": "Sánchez Pizjuán",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Valencia – Deportivo",
+   "sub": "Mestalla",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Villarreal – Málaga",
+   "sub": "La Cerámica",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
    ]
   }
  ]
