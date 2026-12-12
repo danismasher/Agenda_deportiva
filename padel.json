@@ -1,78 +1,6 @@
 {
- "updated": "2026-12-11T17:49:00Z",
+ "updated": "2026-12-12T08:59:00Z",
  "events": [
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Bergamini / Bautista – Navarro / Di Nenno",
-   "sub": "Cuartos de final masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Bergamini / Bautista: 5-7 6-4 6-3"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Libaak / Alfonso – Leal / Guerrero",
-   "sub": "Cuartos de final masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Libaak / Alfonso: 7-6 7-5"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Coello / Tapia – Gil / Valenzuela",
-   "sub": "Cuartos de final masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Coello / Tapia: 6-4 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Esbri / Jofre – Lebron / Augsburger",
-   "sub": "Cuartos de final masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Esbri / Jofre: 6-2 6-7 7-6"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Araujo / Ortega Gallego – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Cuartos de final femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-2 6-1"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Sanchez Fallada / Ustero Prieto – Guinart España / Alonso De Villa",
-   "sub": "Cuartos de final femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Sanchez Fallada / Ustero Prieto: 6-3 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Triay Pons / Brea Senesi – Caldera Sanchez / Goenaga Garcia",
-   "sub": "Cuartos de final femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Triay Pons / Brea Senesi: 6-2 4-6 7-5"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-27T22:00:00Z",
-   "title": "Icardo Alcorisa / Jensen – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Cuartos de final femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-1 6-0"
-   }
-  },
   {
    "s": "padel",
    "start": "2026-11-28T22:00:00Z",
@@ -211,8 +139,20 @@
   {
    "s": "padel",
    "start": "2026-12-11T12:00:00Z",
+   "title": "Libaak / Alfonso – Galan / Chingotto",
+   "sub": "Cuartos de final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Galan / Chingotto: 6-0 6-2"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-11T12:00:00Z",
    "title": "Fernandez Sanchez / Calvo Santamaria – Virseda / Osoro Ulrich",
-   "sub": "Cuartos de final femenino, Premier Padel Finals"
+   "sub": "Cuartos de final femenino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-1 6-0"
+   }
   },
   {
    "s": "padel",
@@ -222,12 +162,6 @@
    "res": {
     "head": "Ganan Icardo Alcorisa / Jensen: 6-4 3-6 6-4"
    }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-11T13:30:00Z",
-   "title": "Libaak / Alfonso – Galan / Chingotto",
-   "sub": "Cuartos de final masculino, Premier Padel Finals (hora aproximada)"
   },
   {
    "s": "padel",
@@ -245,13 +179,13 @@
   {
    "s": "padel",
    "start": "2026-12-12T11:30:00Z",
-   "title": "Semifinal masculino",
+   "title": "Lebron / Augsburger – Galan / Chingotto",
    "sub": "Semifinal masculino, Premier Padel Finals (hora aproximada)"
   },
   {
    "s": "padel",
    "start": "2026-12-12T15:00:00Z",
-   "title": "Semifinal femenino",
+   "title": "Fernandez Sanchez / Calvo Santamaria – Icardo Alcorisa / Jensen",
    "sub": "Semifinal femenino, Premier Padel Finals",
    "nb": true
   },
