@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:05:00Z",
+ "updated": "2026-12-13T14:25:00Z",
  "events": [
   {
    "s": "f1",
@@ -7784,7 +7784,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Buffalo Sabres 3 – 2 Anaheim Ducks (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -7794,7 +7797,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Toronto Maple Leafs 4 – 3 Vegas Golden Knights (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -7804,7 +7810,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Ottawa Senators 0 – 1 Edmonton Oilers (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -7814,7 +7823,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Red Wings 4 – 5 Florida Panthers (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -7824,7 +7836,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Blackhawks 1 – 7 Utah Mammoth"
+   }
   },
   {
    "s": "nhl",
@@ -7834,7 +7849,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Dallas Stars 8 – 4 St. Louis Blues"
+   }
   },
   {
    "s": "nhl",
@@ -7844,7 +7862,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 0 – 2 Washington Capitals"
+   }
   },
   {
    "s": "nhl",
@@ -7854,7 +7875,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Kings 2 – 3 Vancouver Canucks"
+   }
   },
   {
    "s": "nhl",
@@ -7864,21 +7888,34 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Kraken 2 – 3 Nashville Predators (prórroga)"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-13T10:00:00Z",
+   "title": "Stupaczuk / Sanz – Galan / Chingotto",
+   "sub": "Final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Galan / Chingotto: 7-5 6-4"
+   }
   },
   {
    "s": "padel",
    "start": "2026-12-13T10:00:00Z",
    "title": "Araujo / Ortega Gallego – Icardo Alcorisa / Jensen",
    "sub": "Final femenino, Premier Padel Finals",
-   "nb": true
+   "res": {
+    "head": "Ganan Icardo Alcorisa / Jensen: 6-3 6-1"
+   }
   },
   {
    "s": "padel",
-   "start": "2026-12-13T12:00:00Z",
-   "title": "Stupaczuk / Sanz – Galan / Chingotto",
-   "sub": "Final masculino, Premier Padel Finals",
-   "nb": true
+   "start": "2026-12-13T11:30:00Z",
+   "title": "Coello / Tapia – Lebron / Augsburger",
+   "sub": "Final masculino, Premier Padel Finals (hora aproximada)"
   },
   {
    "s": "laliga",
@@ -7889,12 +7926,6 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
    ]
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-13T13:30:00Z",
-   "title": "Coello / Tapia – Lebron / Augsburger",
-   "sub": "Final masculino, Premier Padel Finals (hora aproximada)"
   },
   {
    "s": "laliga",
