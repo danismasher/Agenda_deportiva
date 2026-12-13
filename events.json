@@ -1,149 +1,6 @@
 {
- "updated": "2026-12-12T08:59:00Z",
+ "updated": "2026-12-13T01:05:00Z",
  "events": [
-  {
-   "s": "f1",
-   "start": "2026-09-13T13:00:00Z",
-   "title": "Carrera",
-   "sub": "GP Spanish",
-   "res": {
-    "head": "Ganador: Kimi Antonelli",
-    "rows": [
-     [
-      "1",
-      "K. Antonelli",
-      "Mercedes",
-      "1:34:23.754"
-     ],
-     [
-      "2",
-      "M. Verstappen",
-      "Red Bull Racing",
-      "+4.351s"
-     ],
-     [
-      "3",
-      "L. Norris",
-      "McLaren",
-      "+5.089s"
-     ],
-     [
-      "4",
-      "C. Leclerc",
-      "Ferrari",
-      "+29.116s"
-     ],
-     [
-      "5",
-      "G. Russell",
-      "Mercedes",
-      "+29.829s"
-     ],
-     [
-      "6",
-      "L. Lawson",
-      "Red Bull Racing",
-      "+86.746s"
-     ],
-     [
-      "7",
-      "F. Colapinto",
-      "Alpine",
-      "+94.281s"
-     ],
-     [
-      "8",
-      "O. Piastri",
-      "McLaren",
-      "+95.839s"
-     ],
-     [
-      "9",
-      "A. Lindblad",
-      "Racing Bulls",
-      "+1 lap"
-     ],
-     [
-      "10",
-      "N. Hulkenberg",
-      "Audi",
-      "+1 lap"
-     ],
-     [
-      "11",
-      "E. Ocon",
-      "Haas F1 Team",
-      "+1 lap"
-     ],
-     [
-      "12",
-      "P. Gasly",
-      "Alpine",
-      "+1 lap"
-     ],
-     [
-      "13",
-      "G. Bortoleto",
-      "Audi",
-      "+1 lap"
-     ],
-     [
-      "14",
-      "Y. Tsunoda",
-      "Racing Bulls",
-      "+1 lap"
-     ],
-     [
-      "15",
-      "A. Albon",
-      "Williams",
-      "+1 lap"
-     ],
-     [
-      "16",
-      "O. Bearman",
-      "Haas F1 Team",
-      "+1 lap"
-     ],
-     [
-      "17",
-      "F. Alonso",
-      "Aston Martin",
-      "+2 laps"
-     ],
-     [
-      "18",
-      "V. Bottas",
-      "Cadillac",
-      "+3 laps"
-     ],
-     [
-      "NC",
-      "C. Sainz",
-      "Williams",
-      "DNF"
-     ],
-     [
-      "NC",
-      "S. Perez",
-      "Cadillac",
-      "DNF"
-     ],
-     [
-      "NC",
-      "L. Stroll",
-      "Aston Martin",
-      "DNF"
-     ],
-     [
-      "NC",
-      "L. Hamilton",
-      "Ferrari",
-      "DNF"
-     ]
-    ]
-   }
-  },
   {
    "s": "f1",
    "start": "2026-09-25T12:00:00Z",
@@ -5151,149 +5008,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "Detroit Red Wings – Nashville Predators",
-   "sub": "Little Caesars",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ],
-   "res": {
-    "head": "Detroit Red Wings 2 – 3 Nashville Predators"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "New Jersey Devils – Winnipeg Jets",
-   "sub": "Prudential",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ],
-   "res": {
-    "head": "New Jersey Devils 2 – 1 Winnipeg Jets"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "New York Rangers – Calgary Flames",
-   "sub": "MSG",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ],
-   "res": {
-    "head": "New York Rangers 1 – 0 Calgary Flames"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "Pittsburgh Penguins – Toronto Maple Leafs",
-   "sub": "PPG Paints",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ],
-   "res": {
-    "head": "Pittsburgh Penguins 3 – 2 Toronto Maple Leafs (prórroga)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "Carolina Hurricanes – Ottawa Senators",
-   "sub": "Lenovo Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-   ],
-   "res": {
-    "head": "Carolina Hurricanes 3 – 2 Ottawa Senators"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:00:00Z",
-   "title": "St. Louis Blues – Washington Capitals",
-   "sub": "Enterprise Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ],
-   "res": {
-    "head": "St. Louis Blues 1 – 4 Washington Capitals"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T00:30:00Z",
-   "title": "Philadelphia Flyers – New York Islanders",
-   "sub": "Xfinity Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ],
-   "res": {
-    "head": "Philadelphia Flyers 1 – 2 New York Islanders"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T01:00:00Z",
-   "title": "Dallas Stars – Utah Mammoth",
-   "sub": "American Airlines",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-   ],
-   "res": {
-    "head": "Dallas Stars 7 – 4 Utah Mammoth"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T02:00:00Z",
-   "title": "Colorado Avalanche – San Jose Sharks",
-   "sub": "Ball Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ],
-   "res": {
-    "head": "Colorado Avalanche 6 – 3 San Jose Sharks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T02:00:00Z",
-   "title": "Los Angeles Kings – Anaheim Ducks",
-   "sub": "Crypto.com",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ],
-   "res": {
-    "head": "Los Angeles Kings 5 – 4 Anaheim Ducks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-11-29T03:00:00Z",
-   "title": "Seattle Kraken – Edmonton Oilers",
-   "sub": "Climate Pledge",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "Seattle Kraken 2 – 3 Edmonton Oilers (prórroga)"
-   }
-  },
-  {
    "s": "laliga",
    "start": "2026-11-29T13:00:00Z",
    "title": "Valencia – Osasuna",
@@ -7926,20 +7640,37 @@
    "s": "padel",
    "start": "2026-12-12T10:00:00Z",
    "title": "Coello / Tapia – Stupaczuk / Sanz",
-   "sub": "Semifinal masculino, Premier Padel Finals"
+   "sub": "Semifinal masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Coello / Tapia: 7-5 3-6 7-5"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-12T10:00:00Z",
+   "title": "Lebron / Augsburger – Galan / Chingotto",
+   "sub": "Semifinal masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Lebron / Augsburger: 4-6 6-4 6-2"
+   }
   },
   {
    "s": "padel",
    "start": "2026-12-12T10:00:00Z",
    "title": "Josemaria Martin / Gonzalez Fernandez – Araujo / Ortega Gallego",
    "sub": "Semifinal femenino, Premier Padel Finals",
-   "nb": true
+   "res": {
+    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 7-5 6-1"
+   }
   },
   {
    "s": "padel",
-   "start": "2026-12-12T11:30:00Z",
-   "title": "Lebron / Augsburger – Galan / Chingotto",
-   "sub": "Semifinal masculino, Premier Padel Finals (hora aproximada)"
+   "start": "2026-12-12T10:00:00Z",
+   "title": "Fernandez Sanchez / Calvo Santamaria – Icardo Alcorisa / Jensen",
+   "sub": "Semifinal femenino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-3 6-3"
+   }
   },
   {
    "s": "laliga",
@@ -7949,14 +7680,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
-   ]
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-12T15:00:00Z",
-   "title": "Fernandez Sanchez / Calvo Santamaria – Icardo Alcorisa / Jensen",
-   "sub": "Semifinal femenino, Premier Padel Finals",
-   "nb": true
+   ],
+   "res": {
+    "head": "Levante 3 – 3 Alavés"
+   }
   },
   {
    "s": "laliga",
@@ -7966,7 +7693,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-   ]
+   ],
+   "res": {
+    "head": "Villarreal 2 – 0 Rayo Vallecano"
+   }
   },
   {
    "s": "laliga",
@@ -7976,7 +7706,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-   ]
+   ],
+   "res": {
+    "head": "Málaga 0 – 6 Barcelona"
+   }
   },
   {
    "s": "nhl",
@@ -7986,7 +7719,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 3 – 5 New Jersey Devils"
+   }
   },
   {
    "s": "nhl",
@@ -7996,7 +7732,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Columbus Blue Jackets 2 – 5 Montréal Canadiens"
+   }
   },
   {
    "s": "laliga",
@@ -8006,7 +7745,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Betis 1 – 1 Racing Santander"
+   }
   },
   {
    "s": "nhl",
@@ -8016,7 +7758,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Lightning 1 – 2 Pittsburgh Penguins (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -8026,7 +7771,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 3 – 1 Winnipeg Jets"
+   }
   },
   {
    "s": "nhl",
@@ -8119,6 +7867,20 @@
    ]
   },
   {
+   "s": "padel",
+   "start": "2026-12-13T10:00:00Z",
+   "title": "Araujo / Ortega Gallego – Icardo Alcorisa / Jensen",
+   "sub": "Final femenino, Premier Padel Finals",
+   "nb": true
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-13T12:00:00Z",
+   "title": "Stupaczuk / Sanz – Galan / Chingotto",
+   "sub": "Final masculino, Premier Padel Finals",
+   "nb": true
+  },
+  {
    "s": "laliga",
    "start": "2026-12-13T13:00:00Z",
    "title": "Atlético Madrid – Valencia",
@@ -8129,6 +7891,12 @@
    ]
   },
   {
+   "s": "padel",
+   "start": "2026-12-13T13:30:00Z",
+   "title": "Coello / Tapia – Lebron / Augsburger",
+   "sub": "Final masculino, Premier Padel Finals (hora aproximada)"
+  },
+  {
    "s": "laliga",
    "start": "2026-12-13T15:15:00Z",
    "title": "Deportivo – Athletic Club",
@@ -8137,6 +7905,13 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
    ]
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-13T15:15:00Z",
+   "title": "Josemaria Martin / Gonzalez Fernandez – Fernandez Sanchez / Calvo Santamaria",
+   "sub": "Final femenino, Premier Padel Finals",
+   "nb": true
   },
   {
    "s": "laliga",
@@ -8297,13 +8072,6 @@
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
    ]
-  },
-  {
-   "s": "padel",
-   "date": "2026-12-13",
-   "tbc": true,
-   "title": "Final",
-   "sub": "Premier Padel Finals (fecha estimada)"
   },
   {
    "s": "nhl",
@@ -13879,6 +13647,156 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-13T18:00:00Z",
+   "title": "Montréal Canadiens – Washington Capitals",
+   "sub": "Centre Bell",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-13T18:00:00Z",
+   "title": "Nashville Predators – Anaheim Ducks",
+   "sub": "Bridgestone",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-13T21:00:00Z",
+   "title": "San Jose Sharks – Detroit Red Wings",
+   "sub": "SAP Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-13T23:00:00Z",
+   "title": "Florida Panthers – Dallas Stars",
+   "sub": "Amerant",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-13T23:00:00Z",
+   "title": "Los Angeles Kings – Chicago Blackhawks",
+   "sub": "Crypto.com",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "Boston Bruins – Columbus Blue Jackets",
+   "sub": "TD Garden",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "Ottawa Senators – Toronto Maple Leafs",
+   "sub": "Canadian Tire Centre",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "Tampa Bay Lightning – Colorado Avalanche",
+   "sub": "International Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "New York Islanders – Minnesota Wild",
+   "sub": "UBS Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "Carolina Hurricanes – Buffalo Sabres",
+   "sub": "Lenovo Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:00:00Z",
+   "title": "Edmonton Oilers – Pittsburgh Penguins",
+   "sub": "Rogers Place",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T00:30:00Z",
+   "title": "Philadelphia Flyers – New Jersey Devils",
+   "sub": "Xfinity Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T03:00:00Z",
+   "title": "Vancouver Canucks – Winnipeg Jets",
+   "sub": "Rogers Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T03:00:00Z",
+   "title": "Vegas Golden Knights – Calgary Flames",
+   "sub": "T-Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T03:00:00Z",
+   "title": "Seattle Kraken – St. Louis Blues",
+   "sub": "Climate Pledge",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
    ]
   },
   {
