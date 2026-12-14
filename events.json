@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:16:00Z",
+ "updated": "2026-12-14T22:58:00Z",
  "events": [
   {
    "s": "f1",
@@ -8161,7 +8161,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Ottawa Senators 3 – 4 Buffalo Sabres (prórroga)"
+   }
   },
   {
    "s": "laliga",
@@ -8171,7 +8174,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-   ]
+   ],
+   "res": {
+    "head": "Espanyol 1 – 1 Celta Vigo"
+   }
   },
   {
    "s": "nhl",
@@ -9174,6 +9180,16 @@
    ]
   },
   {
+   "s": "nfl",
+   "start": "2026-12-26T21:30:00Z",
+   "title": "Indianapolis Colts – Cincinnati Bengals",
+   "sub": "Lucas Oil",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+   ]
+  },
+  {
    "s": "nhl",
    "start": "2026-12-26T23:00:00Z",
    "title": "Florida Panthers – Tampa Bay Lightning",
@@ -9244,6 +9260,16 @@
    ]
   },
   {
+   "s": "nfl",
+   "start": "2026-12-27T01:00:00Z",
+   "title": "Minnesota Vikings – Washington Commanders",
+   "sub": "U.S. Bank",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+   ]
+  },
+  {
    "s": "nhl",
    "start": "2026-12-27T01:00:00Z",
    "title": "Washington Capitals – Columbus Blue Jackets",
@@ -9285,42 +9311,12 @@
   },
   {
    "s": "nfl",
-   "start": "2026-12-27T05:00:00Z",
+   "start": "2026-12-27T18:00:00Z",
    "title": "Atlanta Falcons – Tampa Bay Buccaneers",
    "sub": "Mercedes-Benz",
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-12-27T05:00:00Z",
-   "title": "Indianapolis Colts – Cincinnati Bengals",
-   "sub": "Lucas Oil",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-12-27T05:00:00Z",
-   "title": "Minnesota Vikings – Washington Commanders",
-   "sub": "U.S. Bank",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-   ]
-  },
-  {
-   "s": "nfl",
-   "start": "2026-12-27T05:00:00Z",
-   "title": "Pittsburgh Steelers – Carolina Panthers",
-   "sub": "Acrisure",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
    ]
   },
   {
@@ -9351,6 +9347,16 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+   ]
+  },
+  {
+   "s": "nfl",
+   "start": "2026-12-27T18:00:00Z",
+   "title": "Pittsburgh Steelers – Carolina Panthers",
+   "sub": "Acrisure",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
    ]
   },
   {
