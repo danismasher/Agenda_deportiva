@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:25:00Z",
+ "updated": "2026-12-14T05:16:00Z",
  "events": [
   {
    "s": "f1",
@@ -5483,55 +5483,6 @@
    }
   },
   {
-   "s": "padel",
-   "start": "2026-11-30T00:00:00Z",
-   "title": "Coello / Tapia – Bergamini / Bautista",
-   "sub": "Semifinal masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Coello / Tapia: 7-6 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T00:00:00Z",
-   "title": "Libaak / Alfonso – Esbri / Jofre",
-   "sub": "Semifinal masculino, Mexico Major",
-   "res": {
-    "head": "Ganan Esbri / Jofre: 3-6 7-6 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T00:00:00Z",
-   "title": "Triay Pons / Brea Senesi – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Semifinal femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-2 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-11-30T00:00:00Z",
-   "title": "Sanchez Fallada / Ustero Prieto – Josemaria Martin / Gonzalez Fernandez",
-   "sub": "Semifinal femenino, Mexico Major",
-   "res": {
-    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-2 6-7 6-3"
-   }
-  },
-  {
-   "s": "nfl",
-   "start": "2026-11-30T01:20:00Z",
-   "title": "Cleveland Browns – Las Vegas Raiders",
-   "sub": "Huntington Bank",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
-   ],
-   "res": {
-    "head": "Cleveland Browns 13 – 16 Las Vegas Raiders"
-   }
-  },
-  {
    "s": "nhl",
    "start": "2026-11-30T18:00:00Z",
    "title": "Nashville Predators – Ottawa Senators",
@@ -7905,6 +7856,15 @@
   {
    "s": "padel",
    "start": "2026-12-13T10:00:00Z",
+   "title": "Coello / Tapia – Lebron / Augsburger",
+   "sub": "Final masculino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Lebron / Augsburger: 7-5 6-7 7-6"
+   }
+  },
+  {
+   "s": "padel",
+   "start": "2026-12-13T10:00:00Z",
    "title": "Araujo / Ortega Gallego – Icardo Alcorisa / Jensen",
    "sub": "Final femenino, Premier Padel Finals",
    "res": {
@@ -7913,9 +7873,12 @@
   },
   {
    "s": "padel",
-   "start": "2026-12-13T11:30:00Z",
-   "title": "Coello / Tapia – Lebron / Augsburger",
-   "sub": "Final masculino, Premier Padel Finals (hora aproximada)"
+   "start": "2026-12-13T10:00:00Z",
+   "title": "Josemaria Martin / Gonzalez Fernandez – Fernandez Sanchez / Calvo Santamaria",
+   "sub": "Final femenino, Premier Padel Finals",
+   "res": {
+    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-4 6-2"
+   }
   },
   {
    "s": "laliga",
@@ -7925,7 +7888,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
-   ]
+   ],
+   "res": {
+    "head": "Atlético Madrid 2 – 2 Valencia"
+   }
   },
   {
    "s": "laliga",
@@ -7935,14 +7901,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
-   ]
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-13T15:15:00Z",
-   "title": "Josemaria Martin / Gonzalez Fernandez – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Final femenino, Premier Padel Finals",
-   "nb": true
+   ],
+   "res": {
+    "head": "Deportivo 1 – 1 Athletic Club"
+   }
   },
   {
    "s": "laliga",
@@ -7952,7 +7914,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Sociedad 2 – 0 Getafe"
+   }
   },
   {
    "s": "nfl",
@@ -7962,7 +7927,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
-   ]
+   ],
+   "res": {
+    "head": "Cincinnati Bengals 30 – 20 Kansas City Chiefs"
+   }
   },
   {
    "s": "nfl",
@@ -7972,7 +7940,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-   ]
+   ],
+   "res": {
+    "head": "Cleveland Browns 27 – 13 Atlanta Falcons"
+   }
   },
   {
    "s": "nfl",
@@ -7982,7 +7953,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Lions 31 – 24 Tennessee Titans"
+   }
   },
   {
    "s": "nfl",
@@ -7992,7 +7966,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-   ]
+   ],
+   "res": {
+    "head": "Miami Dolphins 23 – 29 Chicago Bears"
+   }
   },
   {
    "s": "nfl",
@@ -8002,7 +7979,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-   ]
+   ],
+   "res": {
+    "head": "New York Jets 22 – 24 Denver Broncos"
+   }
   },
   {
    "s": "nfl",
@@ -8012,7 +7992,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Eagles 0 – 27 Indianapolis Colts"
+   }
   },
   {
    "s": "nfl",
@@ -8022,7 +8005,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-   ]
+   ],
+   "res": {
+    "head": "Washington Commanders 22 – 19 Houston Texans"
+   }
   },
   {
    "s": "nfl",
@@ -8032,7 +8018,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Panthers 52 – 35 New Orleans Saints"
+   }
   },
   {
    "s": "nfl",
@@ -8042,7 +8031,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-   ]
+   ],
+   "res": {
+    "head": "Baltimore Ravens 32 – 33 Tampa Bay Buccaneers"
+   }
   },
   {
    "s": "nhl",
@@ -8052,7 +8044,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Hurricanes 4 – 1 Boston Bruins"
+   }
   },
   {
    "s": "laliga",
@@ -8062,7 +8057,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-   ]
+   ],
+   "res": {
+    "head": "Real Madrid 5 – 0 Osasuna"
+   }
   },
   {
    "s": "nfl",
@@ -8072,7 +8070,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-   ]
+   ],
+   "res": {
+    "head": "Las Vegas Raiders 18 – 41 Los Angeles Chargers"
+   }
   },
   {
    "s": "nfl",
@@ -8082,7 +8083,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
-   ]
+   ],
+   "res": {
+    "head": "San Francisco 49ers 27 – 12 Los Angeles Rams"
+   }
   },
   {
    "s": "nfl",
@@ -8092,7 +8096,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Seahawks 38 – 10 New York Giants"
+   }
   },
   {
    "s": "nhl",
@@ -8102,7 +8109,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 2 – 1 Columbus Blue Jackets"
+   }
   },
   {
    "s": "nhl",
@@ -8112,7 +8122,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Toronto Maple Leafs 3 – 4 Anaheim Ducks"
+   }
   },
   {
    "s": "nhl",
@@ -8122,7 +8135,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "St. Louis Blues 2 – 7 Tampa Bay Lightning"
+   }
   },
   {
    "s": "nfl",
@@ -8132,7 +8148,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-   ]
+   ],
+   "res": {
+    "head": "Green Bay Packers 37 – 40 Buffalo Bills"
+   }
   },
   {
    "s": "nhl",
@@ -13828,6 +13847,26 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T18:00:00Z",
+   "title": "Montréal Canadiens – New York Rangers",
+   "sub": "Centre Bell",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-14T18:00:00Z",
+   "title": "Washington Capitals – Utah Mammoth",
+   "sub": "Capital One",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
    ]
   },
   {
