@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:48:00Z",
+ "updated": "2026-12-17T00:33:00Z",
  "events": [
   {
    "s": "f1",
@@ -5632,45 +5632,6 @@
   },
   {
    "s": "nhl",
-   "start": "2026-12-03T00:30:00Z",
-   "title": "Montréal Canadiens – Tampa Bay Lightning",
-   "sub": "Centre Bell",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ],
-   "res": {
-    "head": "Montréal Canadiens 1 – 2 Tampa Bay Lightning"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-03T01:00:00Z",
-   "title": "St. Louis Blues – Pittsburgh Penguins",
-   "sub": "Enterprise Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
-   ],
-   "res": {
-    "head": "St. Louis Blues 2 – 3 Pittsburgh Penguins"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-03T02:30:00Z",
-   "title": "Utah Mammoth – Winnipeg Jets",
-   "sub": "Delta Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ],
-   "res": {
-    "head": "Utah Mammoth 6 – 5 Winnipeg Jets (penaltis)"
-   }
-  },
-  {
-   "s": "nhl",
    "start": "2026-12-04T00:00:00Z",
    "title": "Toronto Maple Leafs – Florida Panthers",
    "sub": "Scotiabank Arena",
@@ -10521,6 +10482,16 @@
    ]
   },
   {
+   "s": "laliga",
+   "start": "2027-01-08T20:00:00Z",
+   "title": "Elche – Getafe",
+   "sub": "Martínez Valero",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   ]
+  },
+  {
    "s": "nhl",
    "start": "2027-01-09T00:00:00Z",
    "title": "Columbus Blue Jackets – Buffalo Sabres",
@@ -10571,6 +10542,26 @@
    ]
   },
   {
+   "s": "laliga",
+   "start": "2027-01-09T13:00:00Z",
+   "title": "Atlético Madrid – Racing Santander",
+   "sub": "Metropolitano",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-09T15:15:00Z",
+   "title": "Deportivo – Rayo Vallecano",
+   "sub": "Riazor",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+   ]
+  },
+  {
    "s": "nhl",
    "start": "2027-01-09T17:00:00Z",
    "title": "New Jersey Devils – Chicago Blackhawks",
@@ -10578,6 +10569,26 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-09T17:30:00Z",
+   "title": "Valencia – Málaga",
+   "sub": "Mestalla",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-09T20:00:00Z",
+   "title": "Real Madrid – Levante",
+   "sub": "Bernabéu",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
    ]
   },
   {
@@ -10862,7 +10873,7 @@
   },
   {
    "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
+   "start": "2027-01-10T13:00:00Z",
    "title": "Alavés – Real Sociedad",
    "sub": "Mendizorrotza",
    "ic": [
@@ -10872,7 +10883,17 @@
   },
   {
    "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
+   "start": "2027-01-10T15:15:00Z",
+   "title": "Espanyol – Real Betis",
+   "sub": "RCDE Stadium",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-10T17:30:00Z",
    "title": "Athletic Club – Villarreal",
    "sub": "San Mamés",
    "ic": [
@@ -10883,81 +10904,11 @@
   {
    "s": "laliga",
    "start": "2027-01-10T20:00:00Z",
-   "title": "Atlético Madrid – Racing Santander",
-   "sub": "Metropolitano",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Deportivo – Rayo Vallecano",
-   "sub": "Riazor",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Elche – Getafe",
-   "sub": "Martínez Valero",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Espanyol – Real Betis",
-   "sub": "RCDE Stadium",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
    "title": "Osasuna – Barcelona",
    "sub": "El Sadar",
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Real Madrid – Levante",
-   "sub": "Bernabéu",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Sevilla – Celta Vigo",
-   "sub": "Sánchez Pizjuán",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
-   ]
-  },
-  {
-   "s": "laliga",
-   "start": "2027-01-10T20:00:00Z",
-   "title": "Valencia – Málaga",
-   "sub": "Mestalla",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
    ]
   },
   {
@@ -10988,6 +10939,16 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-01-11T20:00:00Z",
+   "title": "Sevilla – Celta Vigo",
+   "sub": "Sánchez Pizjuán",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
    ]
   },
   {
@@ -14070,6 +14031,66 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T00:30:00Z",
+   "title": "Chicago Blackhawks – St. Louis Blues",
+   "sub": "United Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T00:30:00Z",
+   "title": "Winnipeg Jets – Los Angeles Kings",
+   "sub": "Canada Life",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T02:00:00Z",
+   "title": "Utah Mammoth – Columbus Blue Jackets",
+   "sub": "Delta Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T02:00:00Z",
+   "title": "Calgary Flames – Boston Bruins",
+   "sub": "Saddledome",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T02:00:00Z",
+   "title": "Edmonton Oilers – Colorado Avalanche",
+   "sub": "Rogers Place",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-18T02:40:00Z",
+   "title": "Seattle Kraken – Ottawa Senators",
+   "sub": "Climate Pledge",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
    ]
   },
   {
