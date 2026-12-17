@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:33:00Z",
+ "updated": "2026-12-17T06:36:00Z",
  "events": [
   {
    "s": "f1",
@@ -8239,7 +8239,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Flyers 4 – 2 New York Rangers"
+   }
   },
   {
    "s": "nhl",
@@ -8249,7 +8252,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 5 – 3 New York Islanders"
+   }
   },
   {
    "s": "nhl",
@@ -8259,7 +8265,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Anaheim Ducks 4 – 2 Vancouver Canucks"
+   }
   },
   {
    "s": "nhl",
@@ -8269,7 +8278,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vegas Golden Knights 3 – 4 San Jose Sharks (penaltis)"
+   }
   },
   {
    "s": "nhl",
