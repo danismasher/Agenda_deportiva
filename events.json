@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:46:00Z",
+ "updated": "2026-12-18T07:23:00Z",
  "events": [
   {
    "s": "f1",
@@ -8122,7 +8122,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 3 – 5 St. Louis Blues"
+   }
   },
   {
    "s": "nhl",
@@ -8132,7 +8135,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Lightning 4 – 3 Calgary Flames (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8142,7 +8148,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 2 – 3 Los Angeles Kings (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8152,7 +8161,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Washington Capitals 1 – 4 Detroit Red Wings"
+   }
   },
   {
    "s": "nhl",
@@ -8162,7 +8174,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Columbus Blue Jackets 4 – 3 Seattle Kraken (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8172,7 +8187,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New Jersey Devils 2 – 1 Toronto Maple Leafs"
+   }
   },
   {
    "s": "nhl",
@@ -8182,7 +8200,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Edmonton Oilers 5 – 1 Dallas Stars"
+   }
   },
   {
    "s": "nfl",
@@ -8192,7 +8213,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Chargers 21 – 31 San Francisco 49ers"
+   }
   },
   {
    "s": "nhl",
@@ -8202,7 +8226,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Utah Mammoth 1 – 0 Carolina Hurricanes"
+   }
   },
   {
    "s": "nhl",
