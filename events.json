@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:23:00Z",
+ "updated": "2026-12-18T22:44:00Z",
  "events": [
   {
    "s": "f1",
@@ -8239,7 +8239,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Ottawa Senators 1 – 5 Chicago Blackhawks"
+   }
   },
   {
    "s": "nhl",
