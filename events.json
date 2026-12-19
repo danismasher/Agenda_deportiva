@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:36:00Z",
+ "updated": "2026-12-19T23:31:00Z",
  "events": [
   {
    "s": "f1",
@@ -8343,7 +8343,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Florida Panthers 4 – 1 Calgary Flames"
+   }
   },
   {
    "s": "laliga",
@@ -8353,7 +8356,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
-   ]
+   ],
+   "res": {
+    "head": "Barcelona 3 – 0 Real Sociedad"
+   }
   },
   {
    "s": "nhl",
@@ -8363,7 +8369,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Edmonton Oilers 3 – 2 Utah Mammoth (prórroga)"
+   }
   },
   {
    "s": "nfl",
