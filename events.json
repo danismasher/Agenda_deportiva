@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:45:00Z",
+ "updated": "2026-12-19T07:04:00Z",
  "events": [
   {
    "s": "f1",
@@ -8200,7 +8200,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 1 – 5 Nashville Predators"
+   }
   },
   {
    "s": "nhl",
@@ -8210,7 +8213,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Flyers 5 – 2 Detroit Red Wings"
+   }
   },
   {
    "s": "nhl",
@@ -8220,7 +8226,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 5 – 4 Seattle Kraken (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8230,7 +8239,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Buffalo Sabres 4 – 3 Montréal Canadiens (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8240,7 +8252,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 3 – 2 Anaheim Ducks"
+   }
   },
   {
    "s": "nhl",
@@ -8250,7 +8265,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 3 – 4 Carolina Hurricanes (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8260,7 +8278,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vegas Golden Knights 2 – 3 New York Islanders (prórroga)"
+   }
   },
   {
    "s": "laliga",
