@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T07:04:00Z",
+ "updated": "2026-12-19T17:43:00Z",
  "events": [
   {
    "s": "f1",
@@ -8291,7 +8291,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
-   ]
+   ],
+   "res": {
+    "head": "Sevilla 4 – 0 Racing Santander"
+   }
   },
   {
    "s": "laliga",
@@ -8301,7 +8304,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
-   ]
+   ],
+   "res": {
+    "head": "Valencia 0 – 2 Espanyol"
+   }
   },
   {
    "s": "nhl",
