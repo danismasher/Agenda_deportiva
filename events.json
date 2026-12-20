@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:22:00Z",
+ "updated": "2026-12-20T08:38:00Z",
  "events": [
   {
    "s": "f1",
@@ -8304,7 +8304,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Toronto Maple Leafs 1 – 5 Tampa Bay Lightning"
+   }
   },
   {
    "s": "nhl",
@@ -8314,7 +8317,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Washington Capitals 2 – 5 St. Louis Blues"
+   }
   },
   {
    "s": "nhl",
@@ -8324,7 +8330,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Columbus Blue Jackets 6 – 5 Los Angeles Kings (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -8334,7 +8343,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 3 – 4 Montréal Canadiens (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8344,7 +8356,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Winnipeg Jets 4 – 2 Dallas Stars"
+   }
   },
   {
    "s": "nfl",
@@ -8354,7 +8369,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-   ]
+   ],
+   "res": {
+    "head": "Buffalo Bills 34 – 28 Chicago Bears"
+   }
   },
   {
    "s": "nhl",
@@ -8364,7 +8382,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Vancouver Canucks 1 – 2 San Jose Sharks"
+   }
   },
   {
    "s": "laliga",
