@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:38:00Z",
+ "updated": "2026-12-20T19:08:00Z",
  "events": [
   {
    "s": "f1",
@@ -8395,7 +8395,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
-   ]
+   ],
+   "res": {
+    "head": "Rayo Vallecano 3 – 2 Málaga"
+   }
   },
   {
    "s": "nhl",
@@ -8405,7 +8408,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Blackhawks 2 – 5 Ottawa Senators"
+   }
   },
   {
    "s": "laliga",
@@ -8415,7 +8421,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
-   ]
+   ],
+   "res": {
+    "head": "Celta Vigo 0 – 2 Atlético Madrid"
+   }
   },
   {
    "s": "laliga",
