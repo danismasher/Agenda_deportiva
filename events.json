@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:08:00Z",
+ "updated": "2026-12-20T22:22:00Z",
  "events": [
   {
    "s": "f1",
@@ -8434,7 +8434,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
-   ]
+   ],
+   "res": {
+    "head": "Alavés 2 – 0 Elche"
+   }
   },
   {
    "s": "laliga",
@@ -8444,7 +8447,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-   ]
+   ],
+   "res": {
+    "head": "Getafe 1 – 0 Levante"
+   }
   },
   {
    "s": "nfl",
@@ -8454,7 +8460,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
-   ]
+   ],
+   "res": {
+    "head": "Green Bay Packers 28 – 7 Miami Dolphins"
+   }
   },
   {
    "s": "nfl",
@@ -8464,7 +8473,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
-   ]
+   ],
+   "res": {
+    "head": "Tennessee Titans 20 – 14 Indianapolis Colts"
+   }
   },
   {
    "s": "nfl",
@@ -8474,7 +8486,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-   ]
+   ],
+   "res": {
+    "head": "New York Giants 21 – 13 Cleveland Browns"
+   }
   },
   {
    "s": "nfl",
@@ -8484,7 +8499,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Steelers 13 – 13 Baltimore Ravens"
+   }
   },
   {
    "s": "nfl",
@@ -8494,7 +8512,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Buccaneers 20 – 32 New Orleans Saints"
+   }
   },
   {
    "s": "nfl",
@@ -8504,7 +8525,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-   ]
+   ],
+   "res": {
+    "head": "Washington Commanders 21 – 22 Atlanta Falcons"
+   }
   },
   {
    "s": "nfl",
@@ -8514,7 +8538,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Panthers 45 – 20 Cincinnati Bengals"
+   }
   },
   {
    "s": "nfl",
@@ -8524,7 +8551,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-   ]
+   ],
+   "res": {
+    "head": "Houston Texans 10 – 16 Jacksonville Jaguars"
+   }
   },
   {
    "s": "nhl",
@@ -8534,7 +8564,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 1 – 4 Philadelphia Flyers"
+   }
   },
   {
    "s": "laliga",
@@ -8544,7 +8577,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
-   ]
+   ],
+   "res": {
+    "head": "Deportivo 0 – 3 Real Madrid"
+   }
   },
   {
    "s": "nfl",
