@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:30:00Z",
+ "updated": "2026-12-21T07:48:00Z",
  "events": [
   {
    "s": "f1",
@@ -8590,7 +8590,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Buffalo Sabres 5 – 2 Los Angeles Kings"
+   }
   },
   {
    "s": "nhl",
@@ -8600,7 +8603,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New Jersey Devils 2 – 3 Nashville Predators"
+   }
   },
   {
    "s": "nhl",
@@ -8610,7 +8616,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Islanders 4 – 3 New York Rangers (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8620,7 +8629,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Edmonton Oilers 3 – 2 Anaheim Ducks"
+   }
   },
   {
    "s": "nhl",
@@ -8630,7 +8642,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 5 – 4 Seattle Kraken (prórroga)"
+   }
   },
   {
    "s": "nfl",
@@ -8640,7 +8655,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Vikings 24 – 27 Detroit Lions"
+   }
   },
   {
    "s": "nhl",
