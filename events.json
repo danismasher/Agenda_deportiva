@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:48:00Z",
+ "updated": "2026-12-21T23:42:00Z",
  "events": [
   {
    "s": "f1",
@@ -8668,7 +8668,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Toronto Maple Leafs 0 – 3 Washington Capitals"
+   }
   },
   {
    "s": "laliga",
@@ -8678,7 +8681,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-   ]
+   ],
+   "res": {
+    "head": "Athletic Club 2 – 1 Real Betis"
+   }
   },
   {
    "s": "nhl",
