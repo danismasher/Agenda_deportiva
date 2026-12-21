@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:22:00Z",
+ "updated": "2026-12-21T01:30:00Z",
  "events": [
   {
    "s": "f1",
@@ -6269,71 +6269,6 @@
   },
   {
    "s": "nhl",
-   "start": "2026-12-07T00:00:00Z",
-   "title": "Montréal Canadiens – Ottawa Senators",
-   "sub": "Centre Bell",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-   ],
-   "res": {
-    "head": "Montréal Canadiens 1 – 2 Ottawa Senators"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-07T00:00:00Z",
-   "title": "Chicago Blackhawks – Edmonton Oilers",
-   "sub": "United Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "Chicago Blackhawks 2 – 4 Edmonton Oilers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-07T01:00:00Z",
-   "title": "Anaheim Ducks – Winnipeg Jets",
-   "sub": "Honda Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ],
-   "res": {
-    "head": "Anaheim Ducks 4 – 3 Winnipeg Jets"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-07T01:00:00Z",
-   "title": "Seattle Kraken – Buffalo Sabres",
-   "sub": "Climate Pledge",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ],
-   "res": {
-    "head": "Seattle Kraken 5 – 3 Buffalo Sabres"
-   }
-  },
-  {
-   "s": "nfl",
-   "start": "2026-12-07T01:20:00Z",
-   "title": "Pittsburgh Steelers – Houston Texans",
-   "sub": "Acrisure",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-   ],
-   "res": {
-    "head": "Pittsburgh Steelers 13 – 10 Houston Texans"
-   }
-  },
-  {
-   "s": "nhl",
    "start": "2026-12-07T18:00:00Z",
    "title": "New York Islanders – Colorado Avalanche",
    "sub": "UBS Arena",
@@ -8590,7 +8525,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
-   ]
+   ],
+   "res": {
+    "head": "Arizona Cardinals 14 – 35 New York Jets"
+   }
   },
   {
    "s": "nfl",
@@ -8600,7 +8538,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
-   ]
+   ],
+   "res": {
+    "head": "Las Vegas Raiders 30 – 31 Denver Broncos"
+   }
   },
   {
    "s": "nfl",
@@ -8610,7 +8551,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Rams 30 – 23 Dallas Cowboys"
+   }
   },
   {
    "s": "nhl",
@@ -8620,7 +8564,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Red Wings 4 – 1 Tampa Bay Lightning"
+   }
   },
   {
    "s": "nhl",
@@ -8630,7 +8577,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Winnipeg Jets 3 – 5 Dallas Stars"
+   }
   },
   {
    "s": "nhl",
@@ -14195,6 +14145,16 @@
    ]
   },
   {
+   "s": "nhl",
+   "start": "2027-02-21T18:00:00Z",
+   "title": "Carolina Hurricanes – New York Rangers",
+   "sub": "Lenovo Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
+   ]
+  },
+  {
    "s": "laliga",
    "start": "2027-02-21T20:00:00Z",
    "title": "Alavés – Racing Santander",
@@ -14292,6 +14252,86 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T20:30:00Z",
+   "title": "Detroit Red Wings – Buffalo Sabres",
+   "sub": "Little Caesars",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T22:00:00Z",
+   "title": "Winnipeg Jets – Pittsburgh Penguins",
+   "sub": "Canada Life",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T23:00:00Z",
+   "title": "Chicago Blackhawks – New Jersey Devils",
+   "sub": "United Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T23:00:00Z",
+   "title": "Florida Panthers – San Jose Sharks",
+   "sub": "Amerant",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T23:00:00Z",
+   "title": "Washington Capitals – Nashville Predators",
+   "sub": "Capital One",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-21T23:00:00Z",
+   "title": "St. Louis Blues – Utah Mammoth",
+   "sub": "Enterprise Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-22T00:00:00Z",
+   "title": "Calgary Flames – Ottawa Senators",
+   "sub": "Saddledome",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-22T01:00:00Z",
+   "title": "Vancouver Canucks – Boston Bruins",
+   "sub": "Rogers Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
    ]
   },
   {
