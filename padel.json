@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:47:00Z",
+ "updated": "2026-12-22T23:50:00Z",
  "events": [
   {
    "s": "padel",
@@ -144,6 +144,27 @@
    "res": {
     "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-4 6-2"
    }
+  },
+  {
+   "s": "padel",
+   "date": "2027-02-19",
+   "tbc": true,
+   "title": "Cuartos de final",
+   "sub": "Abu Dhabi P1 (fecha estimada)"
+  },
+  {
+   "s": "padel",
+   "date": "2027-02-20",
+   "tbc": true,
+   "title": "Semifinal",
+   "sub": "Abu Dhabi P1 (fecha estimada)"
+  },
+  {
+   "s": "padel",
+   "date": "2027-02-21",
+   "tbc": true,
+   "title": "Final",
+   "sub": "Abu Dhabi P1 (fecha estimada)"
   }
  ]
 }
