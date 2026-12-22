@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:42:00Z",
+ "updated": "2026-12-22T04:24:00Z",
  "events": [
   {
    "s": "f1",
@@ -6294,58 +6294,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-12-08T00:00:00Z",
-   "title": "Tampa Bay Lightning – Columbus Blue Jackets",
-   "sub": "International Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ],
-   "res": {
-    "head": "Tampa Bay Lightning 2 – 3 Columbus Blue Jackets (penaltis)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-08T00:00:00Z",
-   "title": "New York Rangers – New Jersey Devils",
-   "sub": "MSG",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ],
-   "res": {
-    "head": "New York Rangers 2 – 9 New Jersey Devils"
-   }
-  },
-  {
-   "s": "nfl",
-   "start": "2026-12-08T01:15:00Z",
-   "title": "Seattle Seahawks – Dallas Cowboys",
-   "sub": "Lumen Field",
-   "ic": [
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-   ],
-   "res": {
-    "head": "Seattle Seahawks 36 – 10 Dallas Cowboys"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-08T02:00:00Z",
-   "title": "Vancouver Canucks – Washington Capitals",
-   "sub": "Rogers Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ],
-   "res": {
-    "head": "Vancouver Canucks 2 – 4 Washington Capitals"
-   }
-  },
-  {
    "s": "champions",
    "start": "2026-12-08T17:45:00Z",
    "title": "Viking FK – Feyenoord Rotterdam",
@@ -8694,7 +8642,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Florida Panthers 5 – 7 St. Louis Blues"
+   }
   },
   {
    "s": "nhl",
@@ -8704,7 +8655,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Flyers 3 – 4 Columbus Blue Jackets (prórroga)"
+   }
   },
   {
    "s": "nfl",
@@ -8714,7 +8668,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-   ]
+   ],
+   "res": {
+    "head": "Kansas City Chiefs 20 – 23 New England Patriots"
+   }
   },
   {
    "s": "nhl",
@@ -14355,6 +14312,56 @@
    "sub": "Rogers Arena",
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-22T19:00:00Z",
+   "title": "Philadelphia Flyers – Montréal Canadiens",
+   "sub": "Xfinity Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-23T00:00:00Z",
+   "title": "Columbus Blue Jackets – New York Islanders",
+   "sub": "Nationwide",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-23T00:30:00Z",
+   "title": "Edmonton Oilers – Ottawa Senators",
+   "sub": "Rogers Place",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-23T02:00:00Z",
+   "title": "Colorado Avalanche – Vegas Golden Knights",
+   "sub": "Ball Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-23T02:40:00Z",
+   "title": "Seattle Kraken – Boston Bruins",
+   "sub": "Climate Pledge",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
    ]
   },
