@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:50:00Z",
+ "updated": "2026-12-23T03:55:00Z",
  "events": [
   {
    "s": "f1",
@@ -6411,136 +6411,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-12-09T00:00:00Z",
-   "title": "Montréal Canadiens – Vegas Golden Knights",
-   "sub": "Centre Bell",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-   ],
-   "res": {
-    "head": "Montréal Canadiens 3 – 5 Vegas Golden Knights"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T00:00:00Z",
-   "title": "Ottawa Senators – Anaheim Ducks",
-   "sub": "Canadian Tire Centre",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
-   ],
-   "res": {
-    "head": "Ottawa Senators 6 – 1 Anaheim Ducks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T00:00:00Z",
-   "title": "Florida Panthers – Boston Bruins",
-   "sub": "Amerant",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
-   ],
-   "res": {
-    "head": "Florida Panthers 7 – 3 Boston Bruins"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T00:00:00Z",
-   "title": "Carolina Hurricanes – New York Rangers",
-   "sub": "Lenovo Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ],
-   "res": {
-    "head": "Carolina Hurricanes 6 – 0 New York Rangers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T00:00:00Z",
-   "title": "Winnipeg Jets – Philadelphia Flyers",
-   "sub": "Canada Life",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ],
-   "res": {
-    "head": "Winnipeg Jets 4 – 3 Philadelphia Flyers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T00:30:00Z",
-   "title": "Pittsburgh Penguins – Chicago Blackhawks",
-   "sub": "PPG Paints",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
-   ],
-   "res": {
-    "head": "Pittsburgh Penguins 5 – 3 Chicago Blackhawks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T01:00:00Z",
-   "title": "St. Louis Blues – Colorado Avalanche",
-   "sub": "Enterprise Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
-   ],
-   "res": {
-    "head": "St. Louis Blues 5 – 2 Colorado Avalanche"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T01:00:00Z",
-   "title": "Calgary Flames – Nashville Predators",
-   "sub": "Saddledome",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-   ],
-   "res": {
-    "head": "Calgary Flames 6 – 5 Nashville Predators"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T01:00:00Z",
-   "title": "Minnesota Wild – Edmonton Oilers",
-   "sub": "Grand Casino",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ],
-   "res": {
-    "head": "Minnesota Wild 1 – 5 Edmonton Oilers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-09T03:00:00Z",
-   "title": "San Jose Sharks – Seattle Kraken",
-   "sub": "SAP Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
-   ],
-   "res": {
-    "head": "San Jose Sharks 5 – 4 Seattle Kraken (prórroga)"
-   }
-  },
-  {
    "s": "champions",
    "start": "2026-12-09T17:45:00Z",
    "title": "Real Betis – Como",
@@ -8707,7 +8577,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Tampa Bay Lightning 1 – 2 St. Louis Blues (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -8717,7 +8590,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Islanders 5 – 2 Boston Bruins"
+   }
   },
   {
    "s": "nhl",
@@ -8727,7 +8603,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Rangers 3 – 2 New Jersey Devils"
+   }
   },
   {
    "s": "nhl",
@@ -8737,7 +8616,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Penguins 3 – 4 Buffalo Sabres"
+   }
   },
   {
    "s": "nhl",
@@ -8747,7 +8629,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Columbus Blue Jackets 4 – 3 Montréal Canadiens (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8757,7 +8642,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Detroit Red Wings 6 – 3 Toronto Maple Leafs"
+   }
   },
   {
    "s": "nhl",
@@ -8767,7 +8655,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Nashville Predators 2 – 3 Winnipeg Jets (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -8777,7 +8668,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Dallas Stars 5 – 2 Calgary Flames"
+   }
   },
   {
    "s": "nhl",
@@ -8787,7 +8681,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 3 – 9 Los Angeles Kings"
+   }
   },
   {
    "s": "nhl",
@@ -14390,6 +14287,86 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T00:00:00Z",
+   "title": "Toronto Maple Leafs – Detroit Red Wings",
+   "sub": "Scotiabank Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T00:00:00Z",
+   "title": "Tampa Bay Lightning – San Jose Sharks",
+   "sub": "International Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T00:00:00Z",
+   "title": "Washington Capitals – New York Rangers",
+   "sub": "Capital One",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T00:30:00Z",
+   "title": "New Jersey Devils – Carolina Hurricanes",
+   "sub": "Prudential",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T01:00:00Z",
+   "title": "Chicago Blackhawks – New York Islanders",
+   "sub": "United Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T01:00:00Z",
+   "title": "Nashville Predators – Winnipeg Jets",
+   "sub": "Bridgestone",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T01:00:00Z",
+   "title": "Dallas Stars – Vancouver Canucks",
+   "sub": "American Airlines",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-24T01:00:00Z",
+   "title": "Minnesota Wild – Pittsburgh Penguins",
+   "sub": "Grand Casino",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
    ]
   },
   {
