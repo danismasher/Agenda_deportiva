@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:55:00Z",
+ "updated": "2026-12-24T17:15:00Z",
  "events": [
   {
    "s": "f1",
@@ -6541,45 +6541,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-12-10T00:00:00Z",
-   "title": "New Jersey Devils – Detroit Red Wings",
-   "sub": "Prudential",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ],
-   "res": {
-    "head": "New Jersey Devils 7 – 1 Detroit Red Wings"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-10T00:30:00Z",
-   "title": "Dallas Stars – Toronto Maple Leafs",
-   "sub": "American Airlines",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ],
-   "res": {
-    "head": "Dallas Stars 3 – 0 Toronto Maple Leafs"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-10T02:30:00Z",
-   "title": "Los Angeles Kings – San Jose Sharks",
-   "sub": "Crypto.com",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ],
-   "res": {
-    "head": "Los Angeles Kings 6 – 3 San Jose Sharks"
-   }
-  },
-  {
    "s": "padel",
    "start": "2026-12-10T12:00:00Z",
    "title": "Coello / Tapia – Navarro / Di Nenno",
@@ -8694,7 +8655,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Anaheim Ducks 3 – 1 Vegas Golden Knights"
+   }
   },
   {
    "s": "nhl",
@@ -8704,7 +8668,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Kraken 2 – 5 San Jose Sharks"
+   }
   },
   {
    "s": "nfl",
@@ -14367,6 +14334,56 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-25T00:00:00Z",
+   "title": "Philadelphia Flyers – Buffalo Sabres",
+   "sub": "Xfinity Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-25T01:00:00Z",
+   "title": "Utah Mammoth – Calgary Flames",
+   "sub": "Delta Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-25T02:30:00Z",
+   "title": "Vegas Golden Knights – Florida Panthers",
+   "sub": "T-Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-25T03:00:00Z",
+   "title": "Anaheim Ducks – Seattle Kraken",
+   "sub": "Honda Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-25T03:00:00Z",
+   "title": "Los Angeles Kings – Montréal Canadiens",
+   "sub": "Crypto.com",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
    ]
   },
   {
