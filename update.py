@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 OUT = ROOT / "events.json"
 MANUAL = ROOT / "manual.json"
-UA = {"User-Agent": "agenda-deportiva/1.0 (uso personal)"}
+UA = {"User-Agent": "calendar-client/1.0"}
 NOW = datetime.now(timezone.utc)
 TODAY = NOW.date()
 ESPN = "https://site.api.espn.com/apis/site/v2/sports"
@@ -645,11 +645,54 @@ def indycar():
     return cal + rest
 
 
+def motogp_calendar():
+    out = []
+    gone = lambda x: "CANCEL" in str(x.get("status")).upper()
+    for year in (TODAY.year, TODAY.year + 1):
+        gps = [g for g in get_json(f"https://api.motogp.pulselive.com/motogp/v1/events?seasonYear={year}") or []
+               if g.get("kind") == "GP"]
+        if not gps and year == TODAY.year:
+            raise RuntimeError("calendario vacio")
+        for g in gps:
+            if gone(g):
+                continue
+            sub = ", ".join(x for x in (f'GP {(g.get("additional_name") or g["name"]).strip().title()}',
+                                        ((g.get("circuit") or {}).get("name") or "").strip()) if x)
+            for code, title, back in (("SPR", "Carrera sprint", 1), ("RAC", "Carrera", 0)):
+                # tras una bandera roja la API parte la carrera en RAC1/RAC2 o deja solo RAC2
+                bs = [b for b in g.get("broadcasts") or [] if re.fullmatch(code + r"\d*", b.get("shortname") or "")
+                      and (b.get("category") or {}).get("acronym") == "MGP"]
+                b = min((b for b in bs if not gone(b)), key=lambda b: parse(b["date_start"]), default=None)
+                if bs and not b:
+                    continue
+                if b:  # "_d" es el dia en el circuito, para casar el resultado
+                    out.append({"s": "motogp", "start": iso(parse(b["date_start"])), "title": title, "sub": sub,
+                                "_d": b["date_start"][:10]})
+                else:
+                    d = (date.fromisoformat(g["date_end"][:10]) - timedelta(days=back)).isoformat()
+                    out.append({"s": "motogp", "date": d, "tbc": True, "title": title, "sub": sub, "_d": d})
+    return out
+
+
 def motogp():
+    """Calendario oficial y, encima, los resultados de motogp.json."""
     f = ROOT / "motogp.json"
-    if not f.exists():
-        return []
-    return json.loads(f.read_text("utf-8")).get("events", [])
+    results = json.loads(f.read_text("utf-8")).get("events", []) if f.exists() else []
+    try:
+        cal = motogp_calendar()
+    except Exception as e:
+        print(f"aviso: sin calendario de MotoGP ({e}); se conserva el anterior")
+        cal = [{**e, "_d": (e.get("start") or e["date"])[:10]} for e in OLD.values() if e["s"] == "motogp"]
+    found = {(r["date"], r["title"]): r for r in results}
+    out = []
+    for e in cal:
+        d = e.pop("_d")
+        r = found.pop((d, e["title"]), None)
+        if r:
+            e["res"] = r["res"]
+        if r or d >= (TODAY - timedelta(days=3)).isoformat() or (OLD.get(ekey(e)) or {}).get("res"):
+            out.append(e)
+    return out + list(found.values())
 
 
 def padel():

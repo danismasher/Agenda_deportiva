@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Lee premierpadel.com y genera padel.json con cuartos, semifinales y finales."""
-import json, re, sys
+import json, re, sys, urllib.error, urllib.request
+from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -102,6 +103,14 @@ def court_events(tname, gender, courts):
     return out
 
 
+def winner(m, pairs):
+    """0 o 1. Manda winner_id: si hay retirada, los sets pueden dar por ganadora a la pareja que pierde."""
+    if str(m.get("winner_id")) in ("1", "2"):
+        return int(m["winner_id"]) - 1
+    d = sum((x > y) - (x < y) for x, y in pairs)
+    return 0 if d > 0 else 1 if d < 0 else None
+
+
 def padel_res(m, teams):
     if m.get("status") != "F" or len(teams) < 2:
         return None
@@ -111,11 +120,9 @@ def padel_res(m, teams):
             sc = t.get("score") or {}
             sets.append([sc.get(f"set{i}") for i in range(1, 6)])
         pairs = [(x, y) for x, y in zip(sets[0], sets[1]) if x is not None and y is not None]
-        wa = sum(1 for x, y in pairs if x > y)
-        wb = sum(1 for x, y in pairs if y > x)
-        if not pairs or wa == wb:
+        win = winner(m, pairs)
+        if not pairs or win is None:
             return None
-        win = 0 if wa > wb else 1
         txt = " ".join(f"{x}-{y}" if win == 0 else f"{y}-{x}" for x, y in pairs)
         return {"head": f"Ganan {pair(teams[win])}: {txt}"}
     except Exception:
@@ -180,7 +187,43 @@ def build(tournaments, fetch_matches):
     return events
 
 
-def main():
+def direct():
+    """post(ruta, cuerpo) con la credencial de visitante que la web da a cualquiera, sin abrir un navegador."""
+    base = {"content-type": "application/json", "user-agent": "calendar-client/1.0"}
+    token = {}
+
+    def send(url, body, headers):
+        req = urllib.request.Request(url, json.dumps(body).encode(), {**base, **headers})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.load(r)
+
+    def login(refresh):
+        token["v"] = send("https://premierpadel.com/api/api-token", {"refresh": refresh}, {})["data"]["apiToken"]
+
+    def post(path, body):
+        for last in (False, True):
+            try:
+                return send(API + path, body, {"authorization": f"Bearer {token['v']}", "language_code": "es"})
+            except urllib.error.HTTPError as e:
+                if last or e.code not in (401, 403):
+                    raise
+                login(True)
+
+    login(False)
+    return post
+
+
+@contextmanager
+def session():
+    """Lectura directa y, si la web la rechaza, con un navegador como antes."""
+    try:
+        post = direct()
+        post("getTournaments", {"year": TODAY.year, "type": "all"})  # que de credencial no garantiza que deje leer
+    except Exception as e:
+        print(f"aviso: sin lectura directa ({e!r}); se abre un navegador")
+    else:
+        yield post
+        return
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         browser = p.chromium.launch()
@@ -206,7 +249,12 @@ def main():
             if not r.ok:
                 raise RuntimeError(f"HTTP {r.status} en {path}")
             return r.json()
+        yield post
+        browser.close()
 
+
+def main():
+    with session() as post:
         tournaments = []
         for y in (TODAY.year, TODAY.year + 1):
             try:
@@ -223,7 +271,6 @@ def main():
             return post("getTournamentMatches", body)
 
         events = build(tournaments, fetch)
-        browser.close()
 
     uniq = {(e["s"], e.get("start") or e["date"], e["title"]): e for e in events}
     events = sorted(uniq.values(), key=lambda e: (e.get("start") or e["date"] + "T99"))

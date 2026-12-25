@@ -207,6 +207,28 @@ function matchGame(e,games){
   }
   return null;
 }
+// Padel y MotoGP: sus webs no se dejan leer desde el movil. live.py (GitHub) deja el marcador en la rama "directo"
+const DIRECTO=["https://api.github.com/repos/danismasher/Agenda_deportiva/contents/live.json?ref=directo","https://raw.githubusercontent.com/danismasher/Agenda_deportiva/directo/live.json"];
+let lastDir=0;
+const DIR_OLD=12*6e4; // sin noticias de GitHub en este rato, deja de darse por "en vivo"
+async function pollDirecto(now){
+  let changed=false;
+  for(const k in live)if(live[k].slow&&live[k].state==="in"&&now-live[k].at>DIR_OLD){delete live[k];changed=true}
+  const cand=ev.filter(e=>e.ts&&(e.s==="padel"||e.s==="motogp")&&!e.res&&e.ts<=now+90*6e4&&now-e.ts<LIVE_KEEP*36e5&&(live[lk(e)]||{}).state!=="post");
+  if(!cand.length||now-lastDir<85000)return {n:cand.length,changed};   // GitHub deja 60 lecturas por hora
+  lastDir=now;let j=null,none=false;
+  for(const u of DIRECTO){try{const r=await fetch(u,{signal:AbortSignal.timeout(8000),headers:u.includes("//api.")?{Accept:"application/vnd.github.raw+json"}:{}});if(r.ok){j=await r.json();break}if(r.status===404){none=true;break}}catch(_){}}
+  if(!j)return {n:cand.length,changed,fail:!none};
+  const at=Date.parse(j.updated),fresh=now-at<DIR_OLD;
+  for(const e of cand){
+    const x=(j.events||[]).find(x=>x.s===e.s&&x.title===e.title&&Math.abs(Date.parse(x.start)-e.ts)<864e5),k=lk(e),was=live[k];
+    if(!x||(x.state==="in"&&!fresh)){if(was){delete live[k];changed=true}continue}
+    if(!was||was.text!==x.text||was.detail!==x.detail||was.state!==x.state){live[k]={state:x.state,text:x.text,detail:x.detail,order:x.order||null,win:x.win,slow:true};changed=true}
+    live[k].at=at;
+  }
+  return {n:cand.length,changed};
+}
+function paint(){cal();list();if(!$("rsheet").hidden){const i=ev.findIndex(e=>lk(e)===openRes);if(i>=0)showRes(i)}}
 async function pollLive(){
   if(document.hidden||!ev.length)return;
   const now=Date.now();
@@ -215,7 +237,7 @@ async function pollLive(){
   const old=now-lastOld>300000;if(old)lastOld=now;
   const cand=pend.filter(e=>old||now-e.ts<6*36e5||(live[lk(e)]||{}).state==="in");
   const reqs=[...new Set(cand.map(e=>e.s+"|"+espnDay(e.ts)))];
-  if(!reqs.length){liveNote("Directo: ningún partido en juego ahora.");return}
+  const dirP=pollDirecto(now); // a la vez que ESPN: que uno vaya lento no frena al otro
   let changed=false,fails=0;
   await Promise.all(reqs.map(async q=>{
     const [s,day]=q.split("|");
@@ -237,11 +259,13 @@ async function pollLive(){
       });
     }catch(_){fails++}
   }));
+  if(changed)paint();
+  const dir=await dirP;if(dir.changed)paint();if(dir.fail)fails++;
+  if(!reqs.length&&!dir.n){liveNote("Directo: ningún partido en juego ahora.");return}
   const hh=new Date().toLocaleTimeString("es-ES");
-  const inPlay=cand.filter(e=>(live[lk(e)]||{}).state==="in").length;
-  if(fails===reqs.length)liveNote("Directo no disponible (no se pudo conectar con la fuente), último intento "+hh+".");
+  const inPlay=ev.filter(e=>!e.res).filter(e=>(live[lk(e)]||{}).state==="in").length;
+  if(fails&&fails===reqs.length+(dir.n?1:0))liveNote("Directo no disponible (no se pudo conectar con la fuente), último intento "+hh+".");
   else liveNote("Directo comprobado a las "+hh+" ("+(inPlay||"ninguno")+" en juego"+(fails?", con fallos parciales":"")+").");
-  if(changed){cal();list();if(!$("rsheet").hidden){const i=ev.findIndex(e=>lk(e)===openRes);if(i>=0)showRes(i)}}
 }
 const small=u=>u.replace(/^https:\/\/a\.espncdn\.com(\/.*)$/,"https://a.espncdn.com/combiner/i?img=$1&w=96&h=96");
 const crest=u=>`<img src="${small(u)}" data-o="${u}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=this.dataset.o">`;
@@ -256,8 +280,9 @@ function score(e){
   if(cols.some(c=>c.length!==2))return null;
   if(flip)cols=cols.map(([x,y])=>[y,x]);
   const inPlay=!!L&&L.state==="in";
+  if(L&&!inPlay&&L.win!=null)win=L.win; // retirada: gana quien diga la fuente, no los sets
   if(!inPlay&&win<0){const d=cols.reduce((t,[x,y])=>t+Math.sign(x-y)*(sets?1:9),0);win=d>0?0:d<0?1:-1}
-  return {cols,win,sets,inPlay,extra,detail:L?L.detail:""};
+  return {cols,win,sets,inPlay,extra,detail:L?L.detail:"",slow:!!L&&L.slow};
 }
 function teams(e,s){
   return e.title.split(" – ").map((n,i)=>`<div class="tm${s&&s.win>=0?(s.win===i?" win":" lose"):""}">${e.ic?crest(e.ic[i]):""}<span class="nm">${n}</span>${s?`<span class="sc${s.sets?" sets":""}">${s.cols.map(c=>`<span${s.sets&&+c[i]<+c[1-i]?' class="l"':""}>${c[i]}</span>`).join("")}</span>`:""}</div>`).join("");
@@ -267,7 +292,7 @@ const status=s=>!s?"":s.inPlay?`<small class="st lv"><i class="pt"></i>EN VIVO</
 function race(e){
   const L=!e.res&&live[lk(e)];
   if(L&&L.order){const q=/^Clasif/.test(e.title),inPlay=L.state==="in",o=L.order;
-    return {inPlay,detail:L.detail,order:o,label:inPlay?(q?"Más rápido":"Líder"):q?"Pole":"Ganador",name:o.length?o[0][1]:"",next:inPlay?o.slice(1,3).map(x=>x[0]+". "+x[2]).join(", "):""}}
+    return {inPlay,slow:L.slow,detail:L.detail,order:o,label:inPlay?(q?"Más rápido":"Líder"):q?"Pole":"Ganador",name:o.length?o[0][1]:"",next:inPlay?o.slice(1,3).map(x=>x[0]+". "+x[2]).join(", "):""}}
   const m=e.res&&(e.res.head||"").match(/^([^:]+): (.*)$/);
   return m?{inPlay:false,label:m[1],name:m[2],next:""}:null;
 }
@@ -331,18 +356,19 @@ hds.forEach(h=>h.onclick=()=>go(+h.dataset.i));
 pg.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
 pg.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?1:0)});
 let openRes=null;
+const auto=x=>x.slow?"Se actualiza solo, con un par de minutos de retraso.":"Se actualiza solo.";
 function showRes(i){
   const e=ev[i];if(!e||!isPast(e))return;
   openRes=lk(e);
   $("rsT").textContent=e.title;
   let b=`<div class="rsub">${S[e.s][0]}, ${fmt(e.date,{weekday:"short",day:"numeric",month:"short"})}${e.time[0]!=="–"?" "+e.time:""}${e.sub?", "+e.sub:""}</div>`;
   const s=score(e),r=!s&&!e.res&&race(e);
-  if(r){b+=`<div class="det">${r.inPlay?"En vivo"+(r.detail?", "+r.detail.toLowerCase():"")+". Se actualiza solo.":"Final. Orden provisional hasta que llegue el oficial."}</div>`+r.order.map(o=>`<div class="rr"><b>${o[0]}</b><span>${o[2]}</span><i></i></div>`).join("")}
-  else if(s){b+=teams(e,s)+`<div class="det">${s.inPlay?"En vivo"+(s.detail?", "+s.detail:"")+". Se actualiza solo.":"Final"+(s.extra?" ("+s.extra+")":"")}</div>`}
+  if(r){b+=`<div class="det">${r.inPlay?"En vivo"+(r.detail?", "+r.detail.toLowerCase():"")+". "+auto(r):"Final. Orden provisional hasta que llegue el oficial."}</div>`+r.order.map(o=>`<div class="rr"><b>${o[0]}</b><span>${o[2]}</span><i></i></div>`).join("")}
+  else if(s){b+=teams(e,s)+`<div class="det">${s.inPlay?"En vivo"+(s.detail?", "+s.detail:"")+". "+auto(s):"Final"+(s.extra?" ("+s.extra+")":"")}</div>`}
   else if(e.res){
     if(e.res.head)b+=`<div class="rhead">${e.res.head}</div>`;
     b+=(e.res.rows||[]).map(r=>`<div class="rr"><b>${r[0]}</b><span>${r[1]} <i>${r[2]||""}</i></span><i>${r[3]||""}</i></div>`).join("");
-  }else b+=`<div class="empty">${e.s==="motogp"?"Los resultados de MotoGP no se cargan automáticamente.":"Todavía no hay resultado disponible para este evento."}</div>`;
+  }else b+=`<div class="empty">Todavía no hay resultado disponible para este evento.</div>`;
   $("rsB").innerHTML=b;$("rsheet").hidden=false;
 }
 document.addEventListener("click",x=>{const c=x.target.closest(".card.past");if(c)showRes(+c.dataset.i)});

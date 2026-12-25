@@ -1,0 +1,24 @@
+name: Directo de pádel y MotoGP
+on:
+  schedule:
+    # si no hay nada cerca termina en segundos; si lo hay, se queda leyendo hasta que acaba
+    - cron: "37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: directo
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python live.py
+        env:
+          GH_TOKEN: ${{ github.token }}

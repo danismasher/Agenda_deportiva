@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:23:00Z",
+ "updated": "2026-12-25T23:44:00Z",
  "events": [
   {
    "s": "f1",
@@ -6469,7 +6469,7 @@
    "title": "Araujo / Ortega Gallego – Salazar Bengoechea / Triay Pons",
    "sub": "Cuartos de final femenino, Premier Padel Finals",
    "res": {
-    "head": "Ganan Salazar Bengoechea / Triay Pons: 3-2"
+    "head": "Ganan Araujo / Ortega Gallego: 2-3"
    }
   },
   {
@@ -14326,6 +14326,18 @@
    ]
   },
   {
+   "s": "motogp",
+   "start": "2027-03-06T09:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Thailand, Chang International Circuit"
+  },
+  {
+   "s": "motogp",
+   "start": "2027-03-07T08:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Thailand, Chang International Circuit"
+  },
+  {
    "s": "indy",
    "start": "2027-03-07T17:00:00Z",
    "title": "Carrera",
@@ -14451,6 +14463,13 @@
    "sub": "GP Bahrain"
   },
   {
+   "s": "motogp",
+   "date": "2027-03-13",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Qatar, Lusail International Circuit"
+  },
+  {
    "s": "indy",
    "start": "2027-03-14T02:00:00Z",
    "title": "Carrera",
@@ -14562,6 +14581,13 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
    ]
+  },
+  {
+   "s": "motogp",
+   "date": "2027-03-14",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Qatar, Lusail International Circuit"
   },
   {
    "s": "f1",
@@ -14701,6 +14727,13 @@
    "sub": "GP Australian"
   },
   {
+   "s": "motogp",
+   "date": "2027-04-03",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Brazil, Autódromo Internacional de Goiânia – Ayrton Senna"
+  },
+  {
    "s": "f1",
    "start": "2027-04-04T05:00:00Z",
    "title": "Carrera",
@@ -14814,6 +14847,13 @@
    ]
   },
   {
+   "s": "motogp",
+   "date": "2027-04-04",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Brazil, Autódromo Internacional de Goiânia – Ayrton Senna"
+  },
+  {
    "s": "f1",
    "start": "2027-04-09T06:30:00Z",
    "title": "Clasificación sprint",
@@ -14830,6 +14870,13 @@
    "start": "2027-04-10T06:00:00Z",
    "title": "Clasificación",
    "sub": "GP Japanese"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-04-10",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Argentina, Autódromo Oscar y Juan Gálvez"
   },
   {
    "s": "f1",
@@ -14936,6 +14983,13 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
    ]
+  },
+  {
+   "s": "motogp",
+   "date": "2027-04-11",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Argentina, Autódromo Oscar y Juan Gálvez"
   },
   {
    "s": "f1",
@@ -15157,6 +15211,20 @@
    ]
   },
   {
+   "s": "motogp",
+   "date": "2027-04-24",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP United States, Circuit Of The Americas"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-04-25",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP United States, Circuit Of The Americas"
+  },
+  {
    "s": "f1",
    "start": "2027-05-01T20:00:00Z",
    "title": "Clasificación",
@@ -15176,11 +15244,39 @@
    "eid": "202705080109"
   },
   {
+   "s": "motogp",
+   "date": "2027-05-08",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Spain, Circuito de Jerez - Ángel Nieto"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-05-09",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Spain, Circuito de Jerez - Ángel Nieto"
+  },
+  {
    "s": "indy",
    "start": "2027-05-15T18:00:00Z",
    "title": "Carrera",
    "sub": "GP Indianapolis (Road Course)",
    "eid": "202705154000"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-05-15",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP France, Le Mans"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-05-16",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP France, Le Mans"
   },
   {
    "s": "f1",
@@ -15207,11 +15303,25 @@
    "sub": "GP Canadian"
   },
   {
+   "s": "motogp",
+   "date": "2027-05-29",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Italy, Autodromo Internazionale del Mugello"
+  },
+  {
    "s": "indy",
    "start": "2027-05-30T16:00:00Z",
    "title": "Carrera",
    "sub": "Indianapolis 500",
    "eid": "202705300106"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-05-30",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Italy, Autodromo Internazionale del Mugello"
   },
   {
    "s": "f1",
@@ -15245,6 +15355,20 @@
    "eid": "202706060120"
   },
   {
+   "s": "motogp",
+   "date": "2027-06-12",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Catalonia, Circuit de Barcelona-Catalunya"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-06-13",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Catalonia, Circuit de Barcelona-Catalunya"
+  },
+  {
    "s": "indy",
    "start": "2027-06-14T00:00:00Z",
    "title": "Carrera",
@@ -15264,6 +15388,13 @@
    "sub": "GP Portuguese"
   },
   {
+   "s": "motogp",
+   "date": "2027-06-26",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Netherlands, TT Circuit Assen"
+  },
+  {
    "s": "indy",
    "start": "2027-06-27T18:00:00Z",
    "title": "Carrera",
@@ -15276,6 +15407,13 @@
    "title": "Carrera",
    "sub": "GP Mid-Ohio",
    "eid": "202706270119"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-06-27",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Netherlands, TT Circuit Assen"
   },
   {
    "s": "f1",
@@ -15308,10 +15446,31 @@
    "sub": "GP Austrian"
   },
   {
+   "s": "motogp",
+   "date": "2027-07-10",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Germany, Sachsenring"
+  },
+  {
    "s": "f1",
    "start": "2027-07-11T13:00:00Z",
    "title": "Carrera",
    "sub": "GP Austrian"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-07-11",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Germany, Sachsenring"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-07-17",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Czechia, CREDITAS Autodrom Brno"
   },
   {
    "s": "indy",
@@ -15319,6 +15478,13 @@
    "title": "Carrera",
    "sub": "GP Barcelona",
    "eid": "202707185826"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-07-18",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Czechia, CREDITAS Autodrom Brno"
   },
   {
    "s": "f1",
@@ -15352,11 +15518,25 @@
    "eid": "202708010790"
   },
   {
+   "s": "motogp",
+   "date": "2027-08-14",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Great Britain, Silverstone Circuit"
+  },
+  {
    "s": "indy",
    "start": "2027-08-15T16:00:00Z",
    "title": "Carrera",
    "sub": "GP Ontario",
    "eid": "202708154264"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-08-15",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Great Britain, Silverstone Circuit"
   },
   {
    "s": "indy",
@@ -15366,11 +15546,25 @@
    "eid": "202708284252"
   },
   {
+   "s": "motogp",
+   "date": "2027-08-28",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Austria, Red Bull Ring - Spielberg"
+  },
+  {
    "s": "indy",
    "start": "2027-08-29T17:00:00Z",
    "title": "Carrera",
    "sub": "GP Milwaukee Race 2",
    "eid": "202708294253"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-08-29",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Austria, Red Bull Ring - Spielberg"
   },
   {
    "s": "f1",
@@ -15410,10 +15604,38 @@
    "sub": "GP Spanish"
   },
   {
+   "s": "motogp",
+   "date": "2027-09-11",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP San Marino, Misano World Circuit Marco Simoncelli"
+  },
+  {
    "s": "f1",
    "start": "2027-09-12T13:00:00Z",
    "title": "Carrera",
    "sub": "GP Spanish"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-09-12",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP San Marino, Misano World Circuit Marco Simoncelli"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-09-18",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Aragon, MotorLand Aragón"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-09-19",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Aragon, MotorLand Aragón"
   },
   {
    "s": "f1",
@@ -15434,10 +15656,24 @@
    "sub": "GP Turkish"
   },
   {
+   "s": "motogp",
+   "date": "2027-10-02",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Portugal, Autódromo Internacional do Algarve"
+  },
+  {
    "s": "f1",
    "start": "2027-10-03T12:00:00Z",
    "title": "Carrera",
    "sub": "GP Turkish"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-10-03",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Portugal, Autódromo Internacional do Algarve"
   },
   {
    "s": "f1",
@@ -15452,10 +15688,31 @@
    "sub": "GP Singapore"
   },
   {
+   "s": "motogp",
+   "date": "2027-10-16",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Japan, Mobility Resort Motegi"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-10-17",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Japan, Mobility Resort Motegi"
+  },
+  {
    "s": "f1",
    "start": "2027-10-23T21:00:00Z",
    "title": "Clasificación",
    "sub": "GP United States"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-10-23",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Malaysia, Petronas Sepang International Circuit"
   },
   {
    "s": "f1",
@@ -15464,16 +15721,37 @@
    "sub": "GP United States"
   },
   {
+   "s": "motogp",
+   "date": "2027-10-24",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Malaysia, Petronas Sepang International Circuit"
+  },
+  {
    "s": "f1",
    "start": "2027-10-30T21:00:00Z",
    "title": "Clasificación",
    "sub": "GP Mexico City"
   },
   {
+   "s": "motogp",
+   "date": "2027-10-30",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Indonesia, Pertamina Mandalika International Circuit"
+  },
+  {
    "s": "f1",
    "start": "2027-10-31T20:00:00Z",
    "title": "Carrera",
    "sub": "GP Mexico City"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-10-31",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Indonesia, Pertamina Mandalika International Circuit"
   },
   {
    "s": "f1",
@@ -15500,6 +15778,20 @@
    "sub": "GP São Paulo"
   },
   {
+   "s": "motogp",
+   "date": "2027-11-13",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Australia, Adelaide Street Circuit"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-11-14",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Australia, Adelaide Street Circuit"
+  },
+  {
    "s": "f1",
    "start": "2027-11-20T04:00:00Z",
    "title": "Clasificación",
@@ -15510,6 +15802,20 @@
    "start": "2027-11-21T04:00:00Z",
    "title": "Carrera",
    "sub": "GP Las Vegas"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-11-27",
+   "tbc": true,
+   "title": "Carrera sprint",
+   "sub": "GP Valencia, Circuit Ricardo Tormo"
+  },
+  {
+   "s": "motogp",
+   "date": "2027-11-28",
+   "tbc": true,
+   "title": "Carrera",
+   "sub": "GP Valencia, Circuit Ricardo Tormo"
   },
   {
    "s": "f1",
