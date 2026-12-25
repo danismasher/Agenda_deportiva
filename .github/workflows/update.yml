@@ -1,7 +1,8 @@
 name: Actualizar eventos
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # el directo lo lee la app de ESPN; esto solo trae calendario y resultados definitivos
+    - cron: "17 2-23/3 * * *"
   workflow_dispatch:
 permissions:
   contents: write

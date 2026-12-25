@@ -313,38 +313,37 @@ def f1():
 
 
 # ---------- ESPN (NFL, LaLiga, Champions, tenis) ----------
-def scoreboard(path, d, e):
-    """Eventos entre las fechas d y e. Si ESPN rechaza el rango, pide dia a dia."""
-    try:
-        data = get_json(f"{ESPN}/{path}/scoreboard?dates={d:%Y%m%d}-{e:%Y%m%d}&limit=300") or {}
-        return data.get("events", [])
-    except HttpFail as err:
-        if err.code != 400 or d == e:
-            raise
-    out, day, total, fails, last = [], d, 0, 0, None
-    while day <= e:
-        total += 1
-        try:
-            data = get_json(f"{ESPN}/{path}/scoreboard?dates={day:%Y%m%d}&limit=300") or {}
-            out += data.get("events", [])
-        except HttpFail as err:
-            fails, last = fails + 1, err
-        day += timedelta(days=1)
-        time.sleep(0.3)
-    if fails == total:
-        raise last
-    return out
+def scoreboard(path, dates):
+    data = get_json(f"{ESPN}/{path}/scoreboard?dates={dates}&limit=500") or {}
+    return data.get("events", [])
 
 
-def espn_events(path, days, step):
+def espn_events(path, days):
+    """Eventos de la ventana, pedidos por meses (AAAAMM). Si ESPN rechaza un mes, se pide dia a dia."""
     seen = {}
     d, end = WSTART, TODAY + timedelta(days=days)
     while d <= end:
-        e = min(d + timedelta(days=step - 1), end)
-        for ev in scoreboard(path, d, e):
+        nxt = (d.replace(day=1) + timedelta(days=32)).replace(day=1)
+        try:
+            evs = scoreboard(path, f"{d:%Y%m}")
+        except HttpFail as err:
+            if err.code != 400:
+                raise
+            evs, ok, last = [], False, err
+            while d < nxt and d <= end:
+                try:
+                    evs += scoreboard(path, f"{d:%Y%m%d}")
+                    ok = True
+                except HttpFail as e:
+                    last = e
+                d += timedelta(days=1)
+                time.sleep(0.3)
+            if not ok:
+                raise last
+        for ev in evs:
             seen[ev["id"]] = ev
-        d = e + timedelta(days=1)
-        time.sleep(0.5)
+        d = nxt
+        time.sleep(0.3)
     return list(seen.values())
 
 
@@ -437,9 +436,9 @@ def team_logo(team):
     return (u or "").replace("http://", "https://")
 
 
-def matches(path, sport, days, step):
+def matches(path, sport, days):
     out = []
-    for ev in espn_events(path, days, step):
+    for ev in espn_events(path, days):
         comp = ev["competitions"][0]
         t = {c["homeAway"]: c["team"]["displayName"] for c in comp["competitors"]}
         if "home" not in t or "away" not in t:
@@ -508,7 +507,7 @@ def nhl():
         print("aviso: la API oficial de la NHL no devolvió partidos; se usa ESPN")
     except Exception as e:
         print(f"aviso: API oficial de la NHL no disponible ({e}); se usa ESPN")
-    return matches("hockey/nhl", "nhl", 60, 7)
+    return matches("hockey/nhl", "nhl", 60)
 
 
 def short(name):
@@ -534,7 +533,7 @@ def tennis_res(c, names):
 
 def tennis(days=21):
     out, seen = [], set()
-    for ev in espn_events("tennis/atp", days, 7):
+    for ev in espn_events("tennis/atp", days):
         tname = ev.get("name") or ev.get("shortName") or ""
         comps = []
         for g in ev.get("groupings") or []:
@@ -587,10 +586,10 @@ def padel():
 
 SOURCES = {
     "f1": f1,
-    "nfl": lambda: matches("football/nfl", "nfl", 100, 7),
+    "nfl": lambda: matches("football/nfl", "nfl", 100),
     "nhl": nhl,
-    "laliga": lambda: matches("soccer/esp.1", "laliga", 100, 7),
-    "champions": lambda: matches("soccer/uefa.champions", "champions", 100, 7),
+    "laliga": lambda: matches("soccer/esp.1", "laliga", 100),
+    "champions": lambda: matches("soccer/uefa.champions", "champions", 100),
     "tenis": tennis,
     "padel": padel,
     "motogp": motogp,

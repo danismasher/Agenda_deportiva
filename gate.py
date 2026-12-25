@@ -12,7 +12,7 @@ today = now.date().isoformat()
 def decide():
     if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
         return True, "ejecucion manual"
-    if now.hour in (5, 17) and now.minute < 20:
+    if now.hour in (5, 6, 7, 17, 18, 19):
         return True, "pasada diaria programada"
     try:
         events = json.loads((ROOT / "events.json").read_text("utf-8")).get("events", [])
@@ -28,7 +28,7 @@ def decide():
             # 72 h: GitHub retrasa el cron varias horas y con menos margen se perdian resultados
             if now - timedelta(hours=72) <= dt <= now + timedelta(minutes=15):
                 return True, f"evento en curso o recien terminado: {e['s']} {e['title'][:40]}"
-        elif e.get("date") == today and now.minute < 10:
+        elif e.get("date") == today:
             return True, f"evento de hoy sin hora ni resultado: {e['s']}"
     return False, "nada en curso"
 
