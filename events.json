@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:31:00Z",
+ "updated": "2026-12-25T21:42:00Z",
  "events": [
   {
    "s": "f1",
@@ -8382,7 +8382,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
-   ]
+   ],
+   "res": {
+    "head": "Philadelphia Eagles 13 – 17 Houston Texans"
+   }
   },
   {
    "s": "nfl",
@@ -8392,7 +8395,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Bears 21 – 19 Green Bay Packers"
+   }
   },
   {
    "s": "nfl",
