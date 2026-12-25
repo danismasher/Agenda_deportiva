@@ -19,7 +19,7 @@ OLD = {}    # eventos de la ejecucion anterior, por clave
 
 
 def ekey(e):
-    return (e["s"], e.get("start") or e.get("date"), e["title"])
+    return (e["s"], e.get("start") or e.get("date"), e["title"], e.get("eid"))
 
 
 class HttpFail(Exception):
@@ -263,6 +263,31 @@ def f1_result(year, rd, kind, cache):
     return {"head": f'{label}: {d0.get("givenName", "")} {d0.get("familyName", "")}', "rows": rows}
 
 
+F1_TYPES = {"Qual": "Clasificación", "SS": "Clasificación sprint", "SR": "Carrera sprint", "Race": "Carrera"}
+GP_LONG = ("Saudi Arabian", "United States", "Las Vegas", "Mexico City", "São Paulo", "Abu Dhabi", "Emilia Romagna",
+           "South African")
+
+
+def off(comp):
+    """Sesion cancelada o aplazada segun ESPN."""
+    return ((comp.get("status") or {}).get("type") or {}).get("name") in ("STATUS_CANCELED", "STATUS_POSTPONED")
+
+
+def f1_espn(year):
+    """Calendario provisional de ESPN, para cuando Jolpica aun no ha publicado el año."""
+    out = {}
+    for month in range(1, 13):
+        for ev in scoreboard("racing/f1", f"{year}{month:02d}"):
+            name = (ev.get("name") or "").replace(" Grand Prix", "").strip()  # viene con patrocinador delante
+            gp = next((g for g in GP_LONG if name.endswith(g)), name.split()[-1] if name else "")
+            for c in ev.get("competitions") or []:
+                title = F1_TYPES.get((c.get("type") or {}).get("abbreviation"))
+                if title and c.get("date") and not off(c):
+                    out[c["id"]] = {"s": "f1", "start": iso(parse(c["date"])), "title": title, "sub": f"GP {gp}"}
+        time.sleep(0.3)
+    return list(out.values())
+
+
 def f1():
     out, cache, ocache = [], {}, {}
     now = datetime.now(timezone.utc)
@@ -272,6 +297,11 @@ def f1():
             continue
         races = sorted(data["MRData"]["RaceTable"]["Races"], key=lambda r: int(r["round"]))
         if not races:
+            try:
+                out += f1_espn(year)
+            except Exception as e:
+                print(f"aviso: sin calendario F1 {year} en ESPN: {e}")
+                out += [e for e in OLD.values() if e["s"] == "f1" and (e.get("start") or "")[:4] == str(year)]
             continue
         try:
             official = f1_official_index(year)
@@ -563,11 +593,56 @@ def tennis(days=21):
     return out
 
 
+def gp_name(name):
+    m = re.search(r"Grand Prix of (.+)$", name or "", re.I)
+    return f"GP {m.group(1).strip()}" if m else (name or "").strip()
+
+
+def espn_race_res(comp):
+    """Resultado de una carrera segun ESPN: solo el orden, sin equipos ni tiempos."""
+    if not is_done(comp):
+        return None
+    cs = sorted((c for c in comp.get("competitors") or [] if c.get("order") and c.get("athlete")), key=lambda c: c["order"])
+    rows = [[str(c["order"]), short(c["athlete"]["displayName"]), "", ""] for c in cs]
+    return {"head": f'Ganador: {cs[0]["athlete"]["displayName"]}', "rows": rows} if rows else None
+
+
+def same_race(a, b):
+    """Cuantos de los cinco primeros coinciden, puesto a puesto (los dias no valen: hay jornadas dobles)."""
+    return sum(norm(x[1]).split()[-1:] == norm(y[1]).split()[-1:] for x, y in zip(a["rows"][:5], b["rows"][:5]))
+
+
 def indycar():
+    """Carreras de ESPN (con hora) y, encima, los resultados oficiales de indycar.json, que solo traen el dia."""
     f = ROOT / "indycar.json"
-    if not f.exists():
-        return []
-    return json.loads(f.read_text("utf-8")).get("events", [])
+    results = json.loads(f.read_text("utf-8")).get("events", []) if f.exists() else []
+    known = [e for e in OLD.values() if e["s"] == "indy" and e.get("start")]
+    try:
+        cal = [e for e in known if e["start"][:10] < WSTART.isoformat()]
+        for ev in espn_events("racing/irl", 330):
+            for c in (ev.get("competitions") or [])[:1]:
+                if off(c):
+                    continue
+                item = {"s": "indy", "start": iso(parse(c.get("date") or ev["date"])), "title": "Carrera",
+                        "sub": gp_name(ev.get("name")), "eid": str(c["id"])}
+                res = espn_race_res(c)
+                if res:
+                    item["res"] = res
+                cal.append(item)
+    except Exception as e:
+        print(f"aviso: sin calendario de IndyCar en ESPN ({e}); se conserva el anterior")
+        cal = known
+    cal = list({e["eid"]: e for e in cal}.values())
+    rest = []
+    for r in results:
+        near = [e for e in cal if r["title"] == "Carrera" and e.get("res")
+                and abs((parse(e["start"]).date() - date.fromisoformat(r["date"])).days) <= 2]
+        best = max(near, key=lambda e: same_race(e["res"], r["res"]), default=None)
+        if best and same_race(best["res"], r["res"]) >= 3:
+            best["res"] = r["res"]
+        else:
+            rest.append(r)
+    return cal + rest
 
 
 def motogp():
@@ -652,7 +727,7 @@ def main():
         key = e.get("start") or e.get("date")
         if key[:10] < keep_from:
             continue
-        uniq[(e["s"], key, e["title"])] = e
+        uniq[ekey(e)] = e
     ordered = sorted(uniq.values(), key=lambda e: ((e.get("start") or e["date"] + "T99"), e["s"]))
     for e in ordered:
         o = OLD.get(ekey(e))

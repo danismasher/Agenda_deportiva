@@ -94,6 +94,7 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.01em}
 .win1{font-size:17px;margin-top:3px;color:var(--mu)}
 .win1 strong{color:var(--tx)}
 #rsB .tm{font-size:21px;padding:5px 0}
+#rsB .det{margin-bottom:10px}
 @media (max-width:375px){.card{gap:10px;padding:14px 12px}.time{font-size:27px;min-width:66px}.tm{font-size:18px}}
 .chev{margin-left:auto;color:var(--mu);font-size:28px;line-height:1}
 #rsheet .shBox{max-height:85vh;overflow:auto}
@@ -128,7 +129,7 @@ h1{font-size:28px;font-weight:700;letter-spacing:-.01em}
 const S={f1:["F1","#e10600","🏎️"],indy:["IndyCar","#ff4a5a","🏁"],motogp:["MotoGP","#e5239d","🏍️"],nfl:["NFL","#1e3a8a","🏈"],nhl:["NHL","#aab3bd","🏒"],tenis:["Tenis","#4d9a0b","🎾"],padel:["Pádel","#2563eb","🏓"],laliga:["LaLiga","#ff6f5e","⚽"],champions:["Champions","#ffffff","🏆"]};
 const key=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 let ev=[];
-const toEv=r=>{if(r.tbc||!r.start)return{date:r.date,time:"–:–",s:r.s,title:r.title,sub:r.res?(r.sub||""):(r.sub?r.sub+", ":"")+"hora por confirmar",res:r.res};const d=new Date(r.start);return{date:key(d),time:String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"),s:r.s,title:r.title,sub:r.sub||"",nb:!!r.nb,ts:d.getTime(),res:r.res,ic:r.ic}};
+const toEv=r=>{if(r.tbc||!r.start)return{date:r.date,time:"–:–",s:r.s,title:r.title,sub:r.res?(r.sub||""):(r.sub?r.sub+", ":"")+"hora por confirmar",res:r.res};const d=new Date(r.start);return{date:key(d),time:String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0"),s:r.s,title:r.title,sub:r.sub||"",nb:!!r.nb,ts:d.getTime(),res:r.res,ic:r.ic,eid:r.eid}};
 let noteBase="";
 const liveNote=m=>{$("note").textContent=(noteBase?noteBase+". ":"")+m};
 function setData(j){ev=(j.events||[]).filter(r=>S[r.s]).map(toEv).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));ev.forEach((e,i)=>e.id=i);$("note").textContent=j.updated?"Datos actualizados el "+new Date(j.updated).toLocaleString("es-ES",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"";noteBase=$("note").textContent}
@@ -151,10 +152,13 @@ const vis=()=>ev.filter(e=>!hidden.has(e.s)&&(!only||e.s===only)&&(!tm[e.s]||!tm
 const isPast=e=>e.ts?e.ts<Date.now():e.date<today;
 // ---- resultados en directo (ESPN, leidos desde el movil mientras la app esta abierta) ----
 const ESPN="https://site.api.espn.com/apis/site/v2/sports/";
-const LIVE_PATH={laliga:"soccer/esp.1",champions:"soccer/uefa.champions",nfl:"football/nfl",nhl:"hockey/nhl",tenis:"tennis/atp"};
+const LIVE_PATH={laliga:"soccer/esp.1",champions:"soccer/uefa.champions",nfl:"football/nfl",nhl:"hockey/nhl",tenis:"tennis/atp",f1:"racing/f1",indy:"racing/irl"};
+const F1_TYPE={"Carrera":"Race","Clasificación":"Qual","Carrera sprint":"SR","Clasificación sprint":"SS"};
+// ESPN deja a veces una carrera "en curso" horas despues de acabar: pasado este margen (horas) ya no se da por viva
+const maxLive=e=>e.s==="f1"?(e.title==="Carrera"?3.5:1.75):e.s==="indy"?6:10;
 const LIVE_KEEP=48; // horas que se sigue buscando el resultado si events.json aun no lo trae
 let live={},lastOld=0;
-const lk=e=>e.s+"|"+e.ts+"|"+e.title;
+const lk=e=>e.s+"|"+e.ts+"|"+e.title+"|"+(e.eid||"");
 // ESPN agrupa los partidos por dia de Nueva York y rechaza (400) los rangos de fechas: se pide dia a dia
 const espnDay=ms=>new Date(ms).toLocaleDateString("en-CA",{timeZone:"America/New_York"}).replace(/-/g,"");
 const lw=s=>norm(s||"").replace(/[^a-z0-9 ]/g,"").trim().split(/\s+/).pop();
@@ -182,6 +186,17 @@ function parseGames(s,j){
   }
   return out;
 }
+// Carreras: el orden en pista y la vuelta de cada sesion. El estado del fin de semana no sirve (copia el de la primera sesion)
+function parseRaces(j){
+  const out=[];
+  for(const ev of j.events||[])for(const c of ev.competitions||[]){
+    const st=c.status||{},ty=st.type||{};
+    const order=(c.competitors||[]).filter(x=>x.order>0&&x.athlete).sort((a,b)=>a.order-b.order).map(x=>[x.order,x.athlete.displayName||"",x.athlete.shortName||x.athlete.displayName||""]);
+    out.push({type:(c.type||{}).abbreviation,eid:String(c.id),t:Date.parse(c.date),state:ty.state,done:!!ty.completed,order,lap:st.period||0});
+  }
+  return out;
+}
+const matchRace=(e,rs)=>rs.find(r=>e.s==="indy"?r.eid===e.eid:r.type===F1_TYPE[e.title]&&Math.abs(r.t-e.ts)<24*36e5);
 function matchGame(e,games){
   const [a,b]=e.title.split(" – ");
   for(const g of games){
@@ -207,13 +222,16 @@ async function pollLive(){
     try{
       const r=await fetch(`${ESPN}${LIVE_PATH[s]}/scoreboard?dates=${day}&limit=300`);
       if(!r.ok)throw 0;
-      const games=parseGames(s,await r.json());
+      const racing=s==="f1"||s==="indy",j=await r.json(),games=racing?parseRaces(j):parseGames(s,j);
       cand.filter(e=>e.s===s&&espnDay(e.ts)===day).forEach(e=>{
-        const m=matchGame(e,games);if(!m||(m.g.state!=="in"&&!(m.g.state==="post"&&m.g.done)))return; // un aplazado es "post" sin completar
+        const g=racing&&matchRace(e,games),m=racing?g&&{g}:matchGame(e,games);
+        if(m&&m.g.state==="in"&&now-e.ts>maxLive(e)*36e5){if(live[lk(e)]){delete live[lk(e)];changed=true}return}
+        if(!m||(m.g.state!=="in"&&!(m.g.state==="post"&&m.g.done)))return; // un aplazado es "post" sin completar
         let text;
-        if(s==="tenis"){const w=m.rev?1:0;text=(m.g.ls[w]||[]).map((x,i)=>x+"-"+((m.g.ls[1-w]||[])[i]??"")).join(" ")||"–"}
+        if(racing){if(m.g.state==="post"&&!g.order.length)return;text=g.order.map(o=>o[1]).join("|")}
+        else if(s==="tenis"){const w=m.rev?1:0;text=(m.g.ls[w]||[]).map((x,i)=>x+"-"+((m.g.ls[1-w]||[])[i]??"")).join(" ")||"–"}
         else text=m.rev?m.g.sc[1]+" – "+m.g.sc[0]:m.g.sc[0]+" – "+m.g.sc[1];
-        const v={state:m.g.state,text,detail:m.g.state==="in"?m.g.detail:"Final"};
+        const v={state:m.g.state,text,detail:m.g.state!=="in"?"Final":!racing?m.g.detail:g.lap&&/^Carrera/.test(e.title)?"Vuelta "+g.lap:"",order:racing?g.order:null};
         const was=live[lk(e)];
         if(!was||was.text!==v.text||was.detail!==v.detail||was.state!==v.state){live[lk(e)]=v;changed=true}
       });
@@ -223,7 +241,7 @@ async function pollLive(){
   const inPlay=cand.filter(e=>(live[lk(e)]||{}).state==="in").length;
   if(fails===reqs.length)liveNote("Directo no disponible (no se pudo conectar con la fuente), último intento "+hh+".");
   else liveNote("Directo comprobado a las "+hh+" ("+(inPlay||"ninguno")+" en juego"+(fails?", con fallos parciales":"")+").");
-  if(changed){cal();list()}
+  if(changed){cal();list();if(!$("rsheet").hidden){const i=ev.findIndex(e=>lk(e)===openRes);if(i>=0)showRes(i)}}
 }
 const small=u=>u.replace(/^https:\/\/a\.espncdn\.com(\/.*)$/,"https://a.espncdn.com/combiner/i?img=$1&w=96&h=96");
 const crest=u=>`<img src="${small(u)}" data-o="${u}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src=this.dataset.o">`;
@@ -245,10 +263,18 @@ function teams(e,s){
   return e.title.split(" – ").map((n,i)=>`<div class="tm${s&&s.win>=0?(s.win===i?" win":" lose"):""}">${e.ic?crest(e.ic[i]):""}<span class="nm">${n}</span>${s?`<span class="sc${s.sets?" sets":""}">${s.cols.map(c=>`<span${s.sets&&+c[i]<+c[1-i]?' class="l"':""}>${c[i]}</span>`).join("")}</span>`:""}</div>`).join("");
 }
 const status=s=>!s?"":s.inPlay?`<small class="st lv"><i class="pt"></i>EN VIVO</small>${s.detail?`<small class="st ck">${s.detail}</small>`:""}`:`<small class="st">Final${s.extra?"<br>"+s.extra:""}</small>`;
-const winner=e=>{const m=e.res&&(e.res.head||"").match(/^(Ganador|Pole): (.*)$/);return m?`<div class="win1">${m[1]}: <strong>${m[2]}</strong></div>`:""};
+// Carreras: quien va primero (en vivo) o quien gano, y los dos siguientes mientras esta en vivo
+function race(e){
+  const L=!e.res&&live[lk(e)];
+  if(L&&L.order){const q=/^Clasif/.test(e.title),inPlay=L.state==="in",o=L.order;
+    return {inPlay,detail:L.detail,order:o,label:inPlay?(q?"Más rápido":"Líder"):q?"Pole":"Ganador",name:o.length?o[0][1]:"",next:inPlay?o.slice(1,3).map(x=>x[0]+". "+x[2]).join(", "):""}}
+  const m=e.res&&(e.res.head||"").match(/^([^:]+): (.*)$/);
+  return m?{inPlay:false,label:m[1],name:m[2],next:""}:null;
+}
+const winner=r=>r&&r.name?`<div class="win1">${r.label}: <strong>${r.name}</strong></div>${r.next?`<div class="win1">${r.next}</div>`:""}`:"";
 function card(e){
-  const s=score(e),p=isPast(e);
-  return `<div class="card${p?" past":""}${s&&s.inPlay?" live":""}" data-i="${e.id}" style="--c:${S[e.s][1]}"><div class="time">${e.nb&&!s?'<small class="nb">No antes de</small>':""}${e.time}${status(s)}</div><div class="body">${e.title.includes(" – ")?teams(e,s):`<b>${e.title}</b>${winner(e)}`}<div class="meta"><span class="badge${DK.has(e.s)?" dk":""}">${S[e.s][0]}</span><span class="det">${e.sub}</span>${p?'<span class="chev">›</span>':""}</div></div></div>`;
+  const vs=e.title.includes(" – "),r=vs?null:race(e),s=vs?score(e):r,p=isPast(e);
+  return `<div class="card${p?" past":""}${s&&s.inPlay?" live":""}" data-i="${e.id}" style="--c:${S[e.s][1]}"><div class="time">${e.nb&&!s?'<small class="nb">No antes de</small>':""}${e.time}${status(s)}</div><div class="body">${vs?teams(e,s):`<b>${e.title}</b>${winner(r)}`}<div class="meta"><span class="badge${DK.has(e.s)?" dk":""}">${S[e.s][0]}</span><span class="det">${e.sub}</span>${p?'<span class="chev">›</span>':""}</div></div></div>`;
 }
 function chips(){$("chips").innerHTML=Object.entries(S).map(([k,[n,c,i]])=>`<button class="chip ${hidden.has(k)?"off":(!only||only===k?"on":"")}${DK.has(k)?" dk":""}${tm[k]&&tm[k].size?" ft":""}" style="--c:${c}" data-k="${k}">${n}</button>`).join("")}
 function cal(){
@@ -304,12 +330,15 @@ function go(i){if(i<0||i>1||i===pi)return;pi=i;pg.dataset.p=i;pg.style.setProper
 hds.forEach(h=>h.onclick=()=>go(+h.dataset.i));
 pg.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY},{passive:true});
 pg.addEventListener("touchend",e=>{const dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?1:0)});
+let openRes=null;
 function showRes(i){
   const e=ev[i];if(!e||!isPast(e))return;
+  openRes=lk(e);
   $("rsT").textContent=e.title;
   let b=`<div class="rsub">${S[e.s][0]}, ${fmt(e.date,{weekday:"short",day:"numeric",month:"short"})}${e.time[0]!=="–"?" "+e.time:""}${e.sub?", "+e.sub:""}</div>`;
-  const s=score(e);
-  if(s){b+=teams(e,s)+`<div class="det">${s.inPlay?"En vivo"+(s.detail?", "+s.detail:"")+". Se actualiza solo.":"Final"+(s.extra?" ("+s.extra+")":"")}</div>`}
+  const s=score(e),r=!s&&!e.res&&race(e);
+  if(r){b+=`<div class="det">${r.inPlay?"En vivo"+(r.detail?", "+r.detail.toLowerCase():"")+". Se actualiza solo.":"Final. Orden provisional hasta que llegue el oficial."}</div>`+r.order.map(o=>`<div class="rr"><b>${o[0]}</b><span>${o[2]}</span><i></i></div>`).join("")}
+  else if(s){b+=teams(e,s)+`<div class="det">${s.inPlay?"En vivo"+(s.detail?", "+s.detail:"")+". Se actualiza solo.":"Final"+(s.extra?" ("+s.extra+")":"")}</div>`}
   else if(e.res){
     if(e.res.head)b+=`<div class="rhead">${e.res.head}</div>`;
     b+=(e.res.rows||[]).map(r=>`<div class="rr"><b>${r[0]}</b><span>${r[1]} <i>${r[2]||""}</i></span><i>${r[3]||""}</i></div>`).join("");

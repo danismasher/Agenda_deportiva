@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:42:00Z",
+ "updated": "2026-12-25T23:23:00Z",
  "events": [
   {
    "s": "f1",
@@ -5488,6 +5488,19 @@
    }
   },
   {
+   "s": "nfl",
+   "start": "2026-12-04T01:15:00Z",
+   "title": "Los Angeles Rams – Kansas City Chiefs",
+   "sub": "SoFi",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+   ],
+   "res": {
+    "head": "Los Angeles Rams 10 – 17 Kansas City Chiefs"
+   }
+  },
+  {
    "s": "laliga",
    "start": "2026-12-04T20:00:00Z",
    "title": "Alavés – Espanyol",
@@ -6125,6 +6138,19 @@
    }
   },
   {
+   "s": "nfl",
+   "start": "2026-12-07T01:20:00Z",
+   "title": "Pittsburgh Steelers – Houston Texans",
+   "sub": "Acrisure",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+   ],
+   "res": {
+    "head": "Pittsburgh Steelers 13 – 10 Houston Texans"
+   }
+  },
+  {
    "s": "nhl",
    "start": "2026-12-07T18:00:00Z",
    "title": "New York Islanders – Colorado Avalanche",
@@ -6148,6 +6174,19 @@
    ],
    "res": {
     "head": "Sevilla 6 – 1 Málaga"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-12-08T01:15:00Z",
+   "title": "Seattle Seahawks – Dallas Cowboys",
+   "sub": "Lumen Field",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+   ],
+   "res": {
+    "head": "Seattle Seahawks 36 – 10 Dallas Cowboys"
    }
   },
   {
@@ -6431,6 +6470,19 @@
    "sub": "Cuartos de final femenino, Premier Padel Finals",
    "res": {
     "head": "Ganan Salazar Bengoechea / Triay Pons: 3-2"
+   }
+  },
+  {
+   "s": "nfl",
+   "start": "2026-12-11T01:15:00Z",
+   "title": "New England Patriots – Minnesota Vikings",
+   "sub": "Gillette",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+   ],
+   "res": {
+    "head": "New England Patriots 9 – 10 Minnesota Vikings"
    }
   },
   {
@@ -14274,6 +14326,13 @@
    ]
   },
   {
+   "s": "indy",
+   "start": "2027-03-07T17:00:00Z",
+   "title": "Carrera",
+   "sub": "GP St. Petersburg",
+   "eid": "202703070104"
+  },
+  {
    "s": "laliga",
    "start": "2027-03-07T20:00:00Z",
    "title": "Alavés – Athletic Club",
@@ -14372,6 +14431,37 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
    ]
+  },
+  {
+   "s": "f1",
+   "start": "2027-03-12T15:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Bahrain"
+  },
+  {
+   "s": "f1",
+   "start": "2027-03-13T12:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Bahrain"
+  },
+  {
+   "s": "f1",
+   "start": "2027-03-13T16:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Bahrain"
+  },
+  {
+   "s": "indy",
+   "start": "2027-03-14T02:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Phoenix",
+   "eid": "202703130103"
+  },
+  {
+   "s": "f1",
+   "start": "2027-03-14T15:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Bahrain"
   },
   {
    "s": "laliga",
@@ -14474,6 +14564,25 @@
    ]
   },
   {
+   "s": "f1",
+   "start": "2027-03-20T17:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Saudi Arabian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-03-21T16:30:00Z",
+   "title": "Carrera",
+   "sub": "GP Arlington",
+   "eid": "202703214263"
+  },
+  {
+   "s": "f1",
+   "start": "2027-03-21T18:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Saudi Arabian"
+  },
+  {
    "s": "laliga",
    "start": "2027-03-21T18:00:00Z",
    "title": "Atlético Madrid – Getafe",
@@ -14574,6 +14683,37 @@
    ]
   },
   {
+   "s": "f1",
+   "start": "2027-04-02T05:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Australian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-03T01:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Australian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-03T05:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Australian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-04T05:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Australian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-04-04T17:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Alabama",
+   "eid": "202704040752"
+  },
+  {
    "s": "laliga",
    "start": "2027-04-04T18:00:00Z",
    "title": "Athletic Club – Racing Santander",
@@ -14672,6 +14812,752 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
    ]
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-09T06:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Japanese"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-10T02:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Japanese"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-10T06:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Japanese"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-11T06:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Japanese"
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Alavés – Real Betis",
+   "sub": "Mendizorrotza",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Atlético Madrid – Levante",
+   "sub": "Metropolitano",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Celta Vigo – Elche",
+   "sub": "Balaídos",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Espanyol – Málaga",
+   "sub": "RCDE Stadium",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Osasuna – Real Madrid",
+   "sub": "El Sadar",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Racing Santander – Barcelona",
+   "sub": "Sardineros",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Rayo Vallecano – Real Sociedad",
+   "sub": "Vallecas",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Sevilla – Deportivo",
+   "sub": "Sánchez Pizjuán",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Valencia – Getafe",
+   "sub": "Mestalla",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-11T18:00:00Z",
+   "title": "Villarreal – Athletic Club",
+   "sub": "La Cerámica",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   ]
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-17T08:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Chinese"
+  },
+  {
+   "s": "f1",
+   "start": "2027-04-18T07:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Chinese"
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Alavés – Rayo Vallecano",
+   "sub": "Mendizorrotza",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Atlético Madrid – Sevilla",
+   "sub": "Metropolitano",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Barcelona – Espanyol",
+   "sub": "Camp Nou",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Deportivo – Celta Vigo",
+   "sub": "Riazor",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Elche – Osasuna",
+   "sub": "Martínez Valero",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Getafe – Real Madrid",
+   "sub": "Coliseum",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Levante – Villarreal",
+   "sub": "Ciutat de València",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Málaga – Valencia",
+   "sub": "La Rosaleda",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Real Betis – Athletic Club",
+   "sub": "La Cartuja",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-18T18:00:00Z",
+   "title": "Real Sociedad – Racing Santander",
+   "sub": "Reale Arena",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+   ]
+  },
+  {
+   "s": "indy",
+   "start": "2027-04-18T21:30:00Z",
+   "title": "Carrera",
+   "sub": "GP Long Beach",
+   "eid": "202704180502"
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Athletic Club – Deportivo",
+   "sub": "San Mamés",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Celta Vigo – Barcelona",
+   "sub": "Balaídos",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Espanyol – Real Sociedad",
+   "sub": "RCDE Stadium",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Getafe – Real Betis",
+   "sub": "Coliseum",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Osasuna – Alavés",
+   "sub": "El Sadar",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/96.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Racing Santander – Málaga",
+   "sub": "Sardineros",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/99.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Real Madrid – Elche",
+   "sub": "Bernabéu",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Sevilla – Levante",
+   "sub": "Sánchez Pizjuán",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Valencia – Rayo Vallecano",
+   "sub": "Mestalla",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
+   ]
+  },
+  {
+   "s": "laliga",
+   "start": "2027-04-21T18:00:00Z",
+   "title": "Villarreal – Atlético Madrid",
+   "sub": "La Cerámica",
+   "ic": [
+    "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+   ]
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-01T20:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Miami"
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-02T20:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Miami"
+  },
+  {
+   "s": "indy",
+   "start": "2027-05-08T19:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Kansas",
+   "eid": "202705080109"
+  },
+  {
+   "s": "indy",
+   "start": "2027-05-15T18:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Indianapolis (Road Course)",
+   "eid": "202705154000"
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-21T20:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Canadian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-22T16:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Canadian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-22T20:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Canadian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-05-23T19:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Canadian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-05-30T16:00:00Z",
+   "title": "Carrera",
+   "sub": "Indianapolis 500",
+   "eid": "202705300106"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-04T14:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Monaco"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-05T10:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Monaco"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-05T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Monaco"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-06T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Monaco"
+  },
+  {
+   "s": "indy",
+   "start": "2027-06-06T16:30:00Z",
+   "title": "Carrera",
+   "sub": "GP Detroit",
+   "eid": "202706060120"
+  },
+  {
+   "s": "indy",
+   "start": "2027-06-14T00:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Illinois",
+   "eid": "202706130785"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-19T15:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Portuguese"
+  },
+  {
+   "s": "f1",
+   "start": "2027-06-20T14:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Portuguese"
+  },
+  {
+   "s": "indy",
+   "start": "2027-06-27T18:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Road America",
+   "eid": "202706270111"
+  },
+  {
+   "s": "indy",
+   "start": "2027-06-27T18:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Mid-Ohio",
+   "eid": "202706270119"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-02T15:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP British"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-03T11:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP British"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-03T15:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP British"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-04T14:00:00Z",
+   "title": "Carrera",
+   "sub": "GP British"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-10T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Austrian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-11T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Austrian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-07-18T15:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Barcelona",
+   "eid": "202707185826"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-24T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Belgian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-25T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Belgian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-07-31T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Hungarian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-08-01T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Hungarian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-08-01T16:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Portland",
+   "eid": "202708010790"
+  },
+  {
+   "s": "indy",
+   "start": "2027-08-15T16:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Ontario",
+   "eid": "202708154264"
+  },
+  {
+   "s": "indy",
+   "start": "2027-08-28T19:30:00Z",
+   "title": "Carrera",
+   "sub": "GP Milwaukee Race 1",
+   "eid": "202708284252"
+  },
+  {
+   "s": "indy",
+   "start": "2027-08-29T17:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Milwaukee Race 2",
+   "eid": "202708294253"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-03T14:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Italian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-04T10:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Italian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-04T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Italian"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-05T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Italian"
+  },
+  {
+   "s": "indy",
+   "start": "2027-09-05T18:30:00Z",
+   "title": "Carrera",
+   "sub": "GP Monterey",
+   "eid": "202709051784"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-11T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Spanish"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-12T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Spanish"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-25T12:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Azerbaijan"
+  },
+  {
+   "s": "f1",
+   "start": "2027-09-26T11:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Azerbaijan"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-02T13:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Turkish"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-03T12:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Turkish"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-09T13:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Singapore"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-10T12:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Singapore"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-23T21:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP United States"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-24T20:00:00Z",
+   "title": "Carrera",
+   "sub": "GP United States"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-30T21:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Mexico City"
+  },
+  {
+   "s": "f1",
+   "start": "2027-10-31T20:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Mexico City"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-05T18:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP São Paulo"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-06T14:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP São Paulo"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-06T18:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP São Paulo"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-07T17:00:00Z",
+   "title": "Carrera",
+   "sub": "GP São Paulo"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-20T04:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Las Vegas"
+  },
+  {
+   "s": "f1",
+   "start": "2027-11-21T04:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Las Vegas"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-03T17:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Qatar"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-04T14:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Qatar"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-04T18:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Qatar"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-05T16:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Qatar"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-10T13:30:00Z",
+   "title": "Clasificación sprint",
+   "sub": "GP Abu Dhabi"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-11T10:00:00Z",
+   "title": "Carrera sprint",
+   "sub": "GP Abu Dhabi"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-11T14:00:00Z",
+   "title": "Clasificación",
+   "sub": "GP Abu Dhabi"
+  },
+  {
+   "s": "f1",
+   "start": "2027-12-12T13:00:00Z",
+   "title": "Carrera",
+   "sub": "GP Abu Dhabi"
   }
  ]
 }
