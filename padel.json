@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-22T23:50:00Z",
+ "updated": "2026-12-25T02:31:00Z",
  "events": [
-  {
-   "s": "padel",
-   "start": "2026-12-10T12:00:00Z",
-   "title": "Coello / Tapia – Navarro / Di Nenno",
-   "sub": "Cuartos de final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Coello / Tapia: 6-1 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-10T12:00:00Z",
-   "title": "Yanguas / Guerrero – Stupaczuk / Sanz",
-   "sub": "Cuartos de final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Stupaczuk / Sanz: 6-2 6-4"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-10T12:00:00Z",
-   "title": "Josemaria Martin / Gonzalez Fernandez – Guinart España / Alonso De Villa",
-   "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 3-6 6-0 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-10T12:00:00Z",
-   "title": "Araujo / Ortega Gallego – Salazar Bengoechea / Triay Pons",
-   "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Salazar Bengoechea / Triay Pons: 3-2"
-   }
-  },
   {
    "s": "padel",
    "start": "2026-12-11T12:00:00Z",
