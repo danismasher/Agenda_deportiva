@@ -25,7 +25,8 @@ def decide():
             continue
         if e.get("start"):
             dt = datetime.strptime(e["start"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-            if now - timedelta(hours=8) <= dt <= now + timedelta(minutes=15):
+            # 72 h: GitHub retrasa el cron varias horas y con menos margen se perdian resultados
+            if now - timedelta(hours=72) <= dt <= now + timedelta(minutes=15):
                 return True, f"evento en curso o recien terminado: {e['s']} {e['title'][:40]}"
         elif e.get("date") == today and now.minute < 10:
             return True, f"evento de hoy sin hora ni resultado: {e['s']}"

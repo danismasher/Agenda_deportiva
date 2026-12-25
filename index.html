@@ -135,10 +135,11 @@ const isPast=e=>e.ts?e.ts<Date.now():e.date<today;
 // ---- resultados en directo (ESPN, leidos desde el movil mientras la app esta abierta) ----
 const ESPN="https://site.api.espn.com/apis/site/v2/sports/";
 const LIVE_PATH={laliga:"soccer/esp.1",champions:"soccer/uefa.champions",nfl:"football/nfl",nhl:"hockey/nhl",tenis:"tennis/atp"};
-const LIVE_WIN={laliga:3.3,champions:3.3,nfl:4.6,nhl:3.7,tenis:8};
+const LIVE_KEEP=48; // horas que se sigue buscando el resultado si events.json aun no lo trae
 let live={};
 const lk=e=>e.s+"|"+e.ts+"|"+e.title;
-const ymd=ms=>new Date(ms).toISOString().slice(0,10).replace(/-/g,"");
+// ESPN agrupa los partidos por dia de Nueva York y rechaza (400) los rangos de fechas: se pide dia a dia
+const espnDay=ms=>new Date(ms).toLocaleDateString("en-CA",{timeZone:"America/New_York"}).replace(/-/g,"");
 const lw=s=>norm(s||"").replace(/[^a-z0-9 ]/g,"").trim().split(/\s+/).pop();
 const vtx=v=>v&&typeof v==="object"?String(v.displayValue??v.value??""):(v==null?"":String(v));
 function liveDetail(s,st){
@@ -154,13 +155,13 @@ function parseGames(s,j){
     const names=ps.map(p=>(p.athlete&&p.athlete.displayName)||(p.team&&p.team.displayName)||"");
     const ls=ps.map(p=>(p.linescores||[]).map(x=>vtx(x.value).replace(/\.0$/,"")));
     const st=c.status||{},ty=st.type||{};
-    out.push({names,t:Date.parse(c.date||c.startDate||""),state:ty.state,ls,detail:ty.shortDetail||(ls[0].length?"Set "+ls[0].length:"")})};
+    out.push({names,t:Date.parse(c.date||c.startDate||""),state:ty.state,done:!!ty.completed,ls,detail:ty.shortDetail||(ls[0].length?"Set "+ls[0].length:"")})};
   for(const ev of j.events||[]){
     if(s==="tenis"){(ev.groupings||[]).forEach(g=>(g.competitions||[]).forEach(addT));(ev.competitions||[]).forEach(addT);continue}
     const c=(ev.competitions||[])[0];if(!c)continue;
     const cs=c.competitors||[],hm=cs.find(x=>x.homeAway==="home"),aw=cs.find(x=>x.homeAway==="away");if(!hm||!aw)continue;
     const st=ev.status||c.status||{},ty=st.type||{};
-    out.push({names:[hm.team.displayName,aw.team.displayName],t:Date.parse(ev.date),state:ty.state,sc:[vtx(hm.score),vtx(aw.score)],detail:liveDetail(s,st)});
+    out.push({names:[hm.team.displayName,aw.team.displayName],t:Date.parse(ev.date),state:ty.state,done:!!ty.completed,sc:[vtx(hm.score),vtx(aw.score)],detail:liveDetail(s,st)});
   }
   return out;
 }
@@ -177,17 +178,18 @@ function matchGame(e,games){
 async function pollLive(){
   if(document.hidden||!ev.length)return;
   const now=Date.now();
-  const cand=ev.filter(e=>e.ts&&LIVE_PATH[e.s]&&!e.res&&e.ts<=now+10*60000&&now-e.ts<LIVE_WIN[e.s]*36e5);
-  const sports=[...new Set(cand.map(e=>e.s))];
-  if(!sports.length){liveNote("Directo: ningún partido en juego ahora.");return}
+  const cand=ev.filter(e=>e.ts&&LIVE_PATH[e.s]&&!e.res&&e.ts<=now+10*60000&&now-e.ts<LIVE_KEEP*36e5&&(live[lk(e)]||{}).state!=="post");
+  const reqs=[...new Set(cand.map(e=>e.s+"|"+espnDay(e.ts)))];
+  if(!reqs.length){liveNote("Directo: ningún partido en juego ahora.");return}
   let changed=false,fails=0;
-  await Promise.all(sports.map(async s=>{
+  await Promise.all(reqs.map(async q=>{
+    const [s,day]=q.split("|");
     try{
-      const r=await fetch(`${ESPN}${LIVE_PATH[s]}/scoreboard?dates=${ymd(now-864e5)}-${ymd(now+864e5)}&limit=300`);
+      const r=await fetch(`${ESPN}${LIVE_PATH[s]}/scoreboard?dates=${day}&limit=300`);
       if(!r.ok)throw 0;
       const games=parseGames(s,await r.json());
-      cand.filter(e=>e.s===s).forEach(e=>{
-        const m=matchGame(e,games);if(!m||(m.g.state!=="in"&&m.g.state!=="post"))return;
+      cand.filter(e=>e.s===s&&espnDay(e.ts)===day).forEach(e=>{
+        const m=matchGame(e,games);if(!m||(m.g.state!=="in"&&!(m.g.state==="post"&&m.g.done)))return; // un aplazado es "post" sin completar
         let text;
         if(s==="tenis"){const w=m.rev?1:0;text=(m.g.ls[w]||[]).map((x,i)=>x+"-"+((m.g.ls[1-w]||[])[i]??"")).join(" ")||"–"}
         else text=m.rev?m.g.sc[1]+" – "+m.g.sc[0]:m.g.sc[0]+" – "+m.g.sc[1];
@@ -198,8 +200,9 @@ async function pollLive(){
     }catch(_){fails++}
   }));
   const hh=new Date().toLocaleTimeString("es-ES");
-  if(fails===sports.length)liveNote("Directo no disponible (no se pudo conectar con la fuente), último intento "+hh+".");
-  else liveNote("Directo comprobado a las "+hh+" ("+cand.length+" en juego"+(Object.keys(live).length?"":", sin coincidencias")+").");
+  const inPlay=cand.filter(e=>(live[lk(e)]||{}).state==="in").length;
+  if(fails===reqs.length)liveNote("Directo no disponible (no se pudo conectar con la fuente), último intento "+hh+".");
+  else liveNote("Directo comprobado a las "+hh+" ("+(inPlay||"ninguno")+" en juego"+(fails?", con fallos parciales":"")+").");
   if(changed){cal();list()}
 }
 const liveTag=e=>{const L=!e.res&&live[lk(e)];return L?`<span class="lv${L.state==="in"?"":" fin"}">${L.state==="in"?'<i class="pt"></i>EN VIVO':"FINAL"}&nbsp;${L.text}${L.state==="in"&&L.detail?",&nbsp;"+L.detail:""}</span>`:""};
