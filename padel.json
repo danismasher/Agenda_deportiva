@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-25T02:31:00Z",
+ "updated": "2026-12-26T08:37:00Z",
  "events": [
-  {
-   "s": "padel",
-   "start": "2026-12-11T12:00:00Z",
-   "title": "Lebron / Augsburger – Tello / Arce Simo",
-   "sub": "Cuartos de final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Lebron / Augsburger: 6-4 7-6"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-11T12:00:00Z",
-   "title": "Libaak / Alfonso – Galan / Chingotto",
-   "sub": "Cuartos de final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Galan / Chingotto: 6-0 6-2"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-11T12:00:00Z",
-   "title": "Fernandez Sanchez / Calvo Santamaria – Virseda / Osoro Ulrich",
-   "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Fernandez Sanchez / Calvo Santamaria: 6-1 6-0"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-11T12:00:00Z",
-   "title": "Icardo Alcorisa / Jensen – Sanchez Fallada / Ustero Prieto",
-   "sub": "Cuartos de final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Icardo Alcorisa / Jensen: 6-4 3-6 6-4"
-   }
-  },
   {
    "s": "padel",
    "start": "2026-12-12T10:00:00Z",

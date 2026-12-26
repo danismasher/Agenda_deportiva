@@ -1,149 +1,6 @@
 {
- "updated": "2026-12-25T23:44:00Z",
+ "updated": "2026-12-26T08:37:00Z",
  "events": [
-  {
-   "s": "f1",
-   "start": "2026-09-26T11:00:00Z",
-   "title": "Carrera",
-   "sub": "GP Azerbaijan",
-   "res": {
-    "head": "Ganador: George Russell",
-    "rows": [
-     [
-      "1",
-      "G. Russell",
-      "Mercedes",
-      "1:38:02.143"
-     ],
-     [
-      "2",
-      "M. Verstappen",
-      "Red Bull Racing",
-      "+0.196s"
-     ],
-     [
-      "3",
-      "I. Hadjar",
-      "Red Bull Racing",
-      "+10.704s"
-     ],
-     [
-      "4",
-      "C. Leclerc",
-      "Ferrari",
-      "+14.136s"
-     ],
-     [
-      "5",
-      "K. Antonelli",
-      "Mercedes",
-      "+14.512s"
-     ],
-     [
-      "6",
-      "L. Hamilton",
-      "Ferrari",
-      "+22.382s"
-     ],
-     [
-      "7",
-      "A. Lindblad",
-      "Racing Bulls",
-      "+31.159s"
-     ],
-     [
-      "8",
-      "E. Ocon",
-      "Haas F1 Team",
-      "+31.189s"
-     ],
-     [
-      "9",
-      "O. Bearman",
-      "Haas F1 Team",
-      "+31.929s"
-     ],
-     [
-      "10",
-      "C. Sainz",
-      "Williams",
-      "+32.416s"
-     ],
-     [
-      "11",
-      "N. Hulkenberg",
-      "Audi",
-      "+33.231s"
-     ],
-     [
-      "12",
-      "L. Lawson",
-      "Racing Bulls",
-      "+34.013s"
-     ],
-     [
-      "13",
-      "O. Piastri",
-      "McLaren",
-      "+36.401s"
-     ],
-     [
-      "14",
-      "S. Perez",
-      "Cadillac",
-      "+41.400s"
-     ],
-     [
-      "15",
-      "G. Bortoleto",
-      "Audi",
-      "+44.230s"
-     ],
-     [
-      "16",
-      "V. Bottas",
-      "Cadillac",
-      "DNF"
-     ],
-     [
-      "NC",
-      "F. Colapinto",
-      "Alpine",
-      "DNF"
-     ],
-     [
-      "NC",
-      "P. Gasly",
-      "Alpine",
-      "DNF"
-     ],
-     [
-      "NC",
-      "L. Norris",
-      "McLaren",
-      "DNF"
-     ],
-     [
-      "NC",
-      "A. Albon",
-      "Williams",
-      "DNF"
-     ],
-     [
-      "NC",
-      "F. Alonso",
-      "Aston Martin",
-      "DNF"
-     ],
-     [
-      "NC",
-      "L. Stroll",
-      "Aston Martin",
-      "DNF"
-     ]
-    ]
-   }
-  },
   {
    "s": "f1",
    "start": "2026-10-03T08:00:00Z",
@@ -6535,58 +6392,6 @@
    }
   },
   {
-   "s": "nhl",
-   "start": "2026-12-12T00:00:00Z",
-   "title": "Detroit Red Wings – New York Rangers",
-   "sub": "Little Caesars",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ],
-   "res": {
-    "head": "Detroit Red Wings 4 – 5 New York Rangers (prórroga)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-12T00:00:00Z",
-   "title": "Philadelphia Flyers – Calgary Flames",
-   "sub": "Xfinity Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg"
-   ],
-   "res": {
-    "head": "Philadelphia Flyers 4 – 0 Calgary Flames"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-12T00:00:00Z",
-   "title": "Carolina Hurricanes – New York Islanders",
-   "sub": "Lenovo Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ],
-   "res": {
-    "head": "Carolina Hurricanes 3 – 2 New York Islanders (prórroga)"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-12T03:00:00Z",
-   "title": "San Jose Sharks – Los Angeles Kings",
-   "sub": "SAP Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-   ],
-   "res": {
-    "head": "San Jose Sharks 5 – 2 Los Angeles Kings"
-   }
-  },
-  {
    "s": "padel",
    "start": "2026-12-12T10:00:00Z",
    "title": "Coello / Tapia – Stupaczuk / Sanz",
@@ -8460,7 +8265,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
-   ]
+   ],
+   "res": {
+    "head": "Denver Broncos 20 – 24 Buffalo Bills"
+   }
   },
   {
    "s": "nfl",
@@ -8470,7 +8278,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Seahawks 20 – 13 Los Angeles Rams"
+   }
   },
   {
    "s": "nfl",
@@ -14223,6 +14034,76 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T00:00:00Z",
+   "title": "New York Islanders – Philadelphia Flyers",
+   "sub": "UBS Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T00:00:00Z",
+   "title": "New York Rangers – Washington Capitals",
+   "sub": "MSG",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T00:00:00Z",
+   "title": "Columbus Blue Jackets – New Jersey Devils",
+   "sub": "Nationwide",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T00:30:00Z",
+   "title": "Buffalo Sabres – Ottawa Senators",
+   "sub": "KeyBank",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T01:00:00Z",
+   "title": "Chicago Blackhawks – Los Angeles Kings",
+   "sub": "United Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T02:00:00Z",
+   "title": "Utah Mammoth – Florida Panthers",
+   "sub": "Delta Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-02-27T02:00:00Z",
+   "title": "Vegas Golden Knights – Anaheim Ducks",
+   "sub": "T-Mobile Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg"
    ]
   },
   {
