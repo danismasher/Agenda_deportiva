@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:46:00Z",
+ "updated": "2026-12-27T23:48:00Z",
  "events": [
   {
    "s": "f1",
@@ -8343,7 +8343,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-   ]
+   ],
+   "res": {
+    "head": "Atlanta Falcons 9 – 26 Tampa Bay Buccaneers"
+   }
   },
   {
    "s": "nfl",
@@ -8353,7 +8356,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-   ]
+   ],
+   "res": {
+    "head": "Miami Dolphins 20 – 22 Los Angeles Chargers"
+   }
   },
   {
    "s": "nfl",
@@ -8363,7 +8369,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
-   ]
+   ],
+   "res": {
+    "head": "New Orleans Saints 41 – 16 Arizona Cardinals"
+   }
   },
   {
    "s": "nfl",
@@ -8373,7 +8382,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
-   ]
+   ],
+   "res": {
+    "head": "New York Jets 34 – 0 New England Patriots"
+   }
   },
   {
    "s": "nfl",
@@ -8383,7 +8395,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-   ]
+   ],
+   "res": {
+    "head": "Pittsburgh Steelers 6 – 16 Carolina Panthers"
+   }
   },
   {
    "s": "nfl",
@@ -8393,7 +8408,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-   ]
+   ],
+   "res": {
+    "head": "Baltimore Ravens 23 – 20 Cleveland Browns"
+   }
   },
   {
    "s": "nhl",
@@ -8403,7 +8421,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Blackhawks 3 – 1 Philadelphia Flyers"
+   }
   },
   {
    "s": "nfl",
