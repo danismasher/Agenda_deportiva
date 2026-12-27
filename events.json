@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:33:00Z",
+ "updated": "2026-12-27T11:46:00Z",
  "events": [
   {
    "s": "f1",
@@ -8200,7 +8200,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 5 – 2 New York Islanders"
+   }
   },
   {
    "s": "nhl",
@@ -8223,7 +8226,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Montréal Canadiens 3 – 2 Toronto Maple Leafs (prórroga)"
+   }
   },
   {
    "s": "nhl",
@@ -8233,7 +8239,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Carolina Hurricanes 8 – 2 Pittsburgh Penguins"
+   }
   },
   {
    "s": "nhl",
@@ -8243,7 +8252,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Nashville Predators 3 – 1 Detroit Red Wings"
+   }
   },
   {
    "s": "nhl",
@@ -8253,7 +8265,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Wild 2 – 3 Winnipeg Jets"
+   }
   },
   {
    "s": "nfl",
@@ -8263,7 +8278,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-   ]
+   ],
+   "res": {
+    "head": "Minnesota Vikings 10 – 17 Washington Commanders"
+   }
   },
   {
    "s": "nhl",
@@ -8273,7 +8291,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Washington Capitals 6 – 4 Columbus Blue Jackets"
+   }
   },
   {
    "s": "nhl",
@@ -8283,7 +8304,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Calgary Flames 2 – 1 Vancouver Canucks"
+   }
   },
   {
    "s": "nhl",
@@ -8293,7 +8317,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Los Angeles Kings 4 – 0 Utah Mammoth"
+   }
   },
   {
    "s": "nhl",
@@ -8303,7 +8330,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "San Jose Sharks 4 – 3 Vegas Golden Knights (penaltis)"
+   }
   },
   {
    "s": "nfl",
