@@ -1,42 +1,6 @@
 {
- "updated": "2026-12-27T02:33:00Z",
+ "updated": "2026-12-28T09:45:00Z",
  "events": [
-  {
-   "s": "padel",
-   "start": "2026-12-13T10:00:00Z",
-   "title": "Stupaczuk / Sanz – Galan / Chingotto",
-   "sub": "Final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Galan / Chingotto: 7-5 6-4"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-13T10:00:00Z",
-   "title": "Coello / Tapia – Lebron / Augsburger",
-   "sub": "Final masculino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Lebron / Augsburger: 7-5 6-7 7-6"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-13T10:00:00Z",
-   "title": "Araujo / Ortega Gallego – Icardo Alcorisa / Jensen",
-   "sub": "Final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Icardo Alcorisa / Jensen: 6-3 6-1"
-   }
-  },
-  {
-   "s": "padel",
-   "start": "2026-12-13T10:00:00Z",
-   "title": "Josemaria Martin / Gonzalez Fernandez – Fernandez Sanchez / Calvo Santamaria",
-   "sub": "Final femenino, Premier Padel Finals",
-   "res": {
-    "head": "Ganan Josemaria Martin / Gonzalez Fernandez: 6-4 6-2"
-   }
-  },
   {
    "s": "padel",
    "date": "2027-02-19",
