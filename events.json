@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:30:00Z",
+ "updated": "2026-12-30T12:47:00Z",
  "events": [
   {
    "s": "f1",
@@ -8499,7 +8499,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Chicago Blackhawks 2 – 5 Vegas Golden Knights"
+   }
   },
   {
    "s": "nhl",
@@ -8509,7 +8512,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Calgary Flames 5 – 1 San Jose Sharks"
+   }
   },
   {
    "s": "nhl",
@@ -8519,7 +8525,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Colorado Avalanche 5 – 3 St. Louis Blues"
+   }
   },
   {
    "s": "nhl",
@@ -8529,7 +8538,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Utah Mammoth 5 – 2 New Jersey Devils"
+   }
   },
   {
    "s": "nhl",
@@ -8539,7 +8551,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Seattle Kraken 3 – 1 Philadelphia Flyers"
+   }
   },
   {
    "s": "nhl",
@@ -8549,7 +8564,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Anaheim Ducks 2 – 5 Toronto Maple Leafs"
+   }
   },
   {
    "s": "nhl",
