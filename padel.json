@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:45:00Z",
+ "updated": "2026-12-31T03:41:00Z",
  "events": [
   {
    "s": "padel",
@@ -21,6 +21,27 @@
    "tbc": true,
    "title": "Final",
    "sub": "Abu Dhabi P1 (fecha estimada)"
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-05",
+   "tbc": true,
+   "title": "Cuartos de final",
+   "sub": "Gijón P2 (fecha estimada)"
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-06",
+   "tbc": true,
+   "title": "Semifinal",
+   "sub": "Gijón P2 (fecha estimada)"
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-07",
+   "tbc": true,
+   "title": "Final",
+   "sub": "Gijón P2 (fecha estimada)"
   }
  ]
 }

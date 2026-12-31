@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:47:00Z",
+ "updated": "2026-12-31T03:41:00Z",
  "events": [
   {
    "s": "f1",
@@ -6855,58 +6855,6 @@
   },
   {
    "s": "nhl",
-   "start": "2026-12-17T00:30:00Z",
-   "title": "Philadelphia Flyers – New York Rangers",
-   "sub": "Xfinity Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ],
-   "res": {
-    "head": "Philadelphia Flyers 4 – 2 New York Rangers"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-17T02:00:00Z",
-   "title": "Colorado Avalanche – New York Islanders",
-   "sub": "Ball Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
-   ],
-   "res": {
-    "head": "Colorado Avalanche 5 – 3 New York Islanders"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-17T02:00:00Z",
-   "title": "Anaheim Ducks – Vancouver Canucks",
-   "sub": "Honda Center",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg"
-   ],
-   "res": {
-    "head": "Anaheim Ducks 4 – 2 Vancouver Canucks"
-   }
-  },
-  {
-   "s": "nhl",
-   "start": "2026-12-17T03:00:00Z",
-   "title": "Vegas Golden Knights – San Jose Sharks",
-   "sub": "T-Mobile Arena",
-   "ic": [
-    "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-   ],
-   "res": {
-    "head": "Vegas Golden Knights 3 – 4 San Jose Sharks (penaltis)"
-   }
-  },
-  {
-   "s": "nhl",
    "start": "2026-12-18T00:00:00Z",
    "title": "Boston Bruins – St. Louis Blues",
    "sub": "TD Garden",
@@ -8577,7 +8525,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "New York Islanders 2 – 4 Washington Capitals"
+   }
   },
   {
    "s": "nhl",
@@ -8587,7 +8538,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Florida Panthers 4 – 3 Buffalo Sabres (penaltis)"
+   }
   },
   {
    "s": "nhl",
@@ -8597,7 +8551,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Boston Bruins 1 – 4 Edmonton Oilers"
+   }
   },
   {
    "s": "nhl",
@@ -14303,10 +14260,104 @@
    ]
   },
   {
+   "s": "nhl",
+   "start": "2027-03-03T23:30:00Z",
+   "title": "Toronto Maple Leafs – Seattle Kraken",
+   "sub": "Scotiabank Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T00:00:00Z",
+   "title": "New York Rangers – Boston Bruins",
+   "sub": "MSG",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T00:00:00Z",
+   "title": "Washington Capitals – Carolina Hurricanes",
+   "sub": "Capital One",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T01:00:00Z",
+   "title": "Dallas Stars – Minnesota Wild",
+   "sub": "American Airlines",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T01:30:00Z",
+   "title": "Calgary Flames – Edmonton Oilers",
+   "sub": "Saddledome",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T03:00:00Z",
+   "title": "Vancouver Canucks – Chicago Blackhawks",
+   "sub": "Rogers Arena",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T03:00:00Z",
+   "title": "Los Angeles Kings – Tampa Bay Lightning",
+   "sub": "Crypto.com",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
+   ]
+  },
+  {
+   "s": "nhl",
+   "start": "2027-03-04T03:00:00Z",
+   "title": "San Jose Sharks – Columbus Blue Jackets",
+   "sub": "SAP Center",
+   "ic": [
+    "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+    "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
+   ]
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-05",
+   "tbc": true,
+   "title": "Cuartos de final",
+   "sub": "Gijón P2 (fecha estimada)"
+  },
+  {
    "s": "motogp",
    "start": "2027-03-06T09:00:00Z",
    "title": "Carrera sprint",
    "sub": "GP Thailand, Chang International Circuit"
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-06",
+   "tbc": true,
+   "title": "Semifinal",
+   "sub": "Gijón P2 (fecha estimada)"
   },
   {
    "s": "motogp",
@@ -14420,6 +14471,13 @@
     "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
     "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
    ]
+  },
+  {
+   "s": "padel",
+   "date": "2027-03-07",
+   "tbc": true,
+   "title": "Final",
+   "sub": "Gijón P2 (fecha estimada)"
   },
   {
    "s": "f1",
