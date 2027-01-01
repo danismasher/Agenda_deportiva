@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:47:00Z",
+ "updated": "2027-01-01T13:37:00Z",
  "events": [
   {
    "s": "tenis",
@@ -6003,7 +6003,10 @@
    "ic": [
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-   ]
+   ],
+   "res": {
+    "head": "Cincinnati Bengals 37 – 30 Baltimore Ravens"
+   }
   },
   {
    "s": "nhl",
@@ -6013,7 +6016,10 @@
    "ic": [
     "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
     "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-   ]
+   ],
+   "res": {
+    "head": "Dallas Stars 4 – 5 New York Rangers"
+   }
   },
   {
    "s": "nhl",
